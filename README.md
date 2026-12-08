@@ -2,13 +2,13 @@
 
 A version of Blender built for one job: **drop a song in, get a 3D audio visualizer out.**
 
-*This build: 28 November 2026 (v56: **nothing in the view that a render leaves out** - the meshes the lattice, the Menger sponge and the gyroid are built from, and three simulations' helpers, stood in the app's view white and still, under the 16 presets that use them and under whatever was put on after them, while no render had them; they are out of the views now, in every preset and in files saved before, and all 498 presets were checked for anything else the view is given that a render is not: nothing but two lamps parked a kilometre out of sight, which light nothing; a render is the same picture as before. 498 presets. v55: **the clean-up before the presets were finished** - every one of the 498 presets put on a song, every control of its Preset Settings turned and the frame rendered before and after; **Preset Settings** rebuilt from what that found: only what can change the picture is listed, every stage knob, **Shape & Motion** for every visualizer of every preset with the inputs that count for nothing greyed, the whole picture turned where no colour is a knob, the controls that tested quiet folded away; the **Mixxer tab** opening as three screens where it was twelve - Mixxer, Presets, Preset Settings, the other panels closed - with **Render Frame** and **Render MP4 with the song** as buttons; five sliders that stopped short of their own presets' values widened, and Its Own on Black Hole Hall bringing back the colours it was made in; nothing that does something removed. 498 presets. v54: **Modular 5** - audio-reactive techniques as patches: two new modules, the **Chaos** (points thrown through the same few maps until they lie on their fractal) and the **Automaton** (cellular automata seeded by the song), three patches of each - **Fractal Flame**, **Clifford Dust**, **Julia Dust**, **Life Bar**, **Brain Storm**, **Rule 30**; three more pictures on the Screen - **Twister**, **Vector Monitor**, **Arrow Field**; and the Screen's **time slip** (every point reading the song at its own moment, by rings or in blocks) on three of your Modular 3 keeps - **Slipped Traces**, **Echo Hex**, **Spiral Radar**. Every clip's beat sync measured before review. 498 presets. v53: **Modular 4** - **Pulsar Ridges** and **Sonar Rings** re-timed so they land on the beat; six more pictures on the Screen, signals and data: **Signal Waterfall**, **Strip Chart**, **Collider**, **Constellation**, **Terminal**, **Eye Diagram** (the Screen's new **History** lets a picture draw the song's recent past); the Cloner's wire mesh (**Line Along** rows, columns or both, the grid's **Fly**, **Light Fade**, **Light Now**, **Delay Offset**) and three patches of it - **Wire Terrain**, **Wire Tunnel**, **Polar Web**; and three more remixes: **Holo Tunnel**, **Sorted Traces**, **Static Panels**. Every clip's beat sync measured before review. 486 presets. v52: **Modular 3** - six more pictures on the Screen, instruments and data: **Radar Sweep**, **Lissajous Scope**, **Circuit Traces**, **Hex HUD**, **Data Wall**, **Warp Grid**; the Cloner's new shape, the **Line** (with **Line Fill**, Band By **Middle Out** and **Taper**), and three patches of it - **Pulsar Ridges**, **Line Tunnel**, **Sonar Rings**; and three more remixes: **Rolling HUD**, **Rising Core**, **Moshed Wave**. 474 presets. v51: **Modular 2** - the Cloner's new options (a **Tube** of clones lining a tunnel, bands **Across** or **Around**, rows **Delayed by Depth** like a spectrogram, frames with any number of **Sides**, an **Orbit** each clone goes round a beat behind its neighbour) and four patches built on them - **Spectrum Tube**, **Spectrogram**, **Wave Dots**, **Hex Twist** - four more pictures on the Screen - **Polar Tunnel**, **Metaball Lines**, **Kaleido Fractal**, **Matrix Rain** - and four more remixes: **Sorted Storm**, **Sorted Twist**, **Moshed Canyon**, **Crushed Wisp**; Tile Turn dropped. 462 presets. And 15 more **Color Corrections**, 93 now, in a new kind, **Codes & Signals** (ASCII, ASCII Colour, Matrix Code, Anaglyph 3D, Interlaced, Rolling Shutter, Camera Sensor, LiDAR, Scanner Drag, Hologram, Packet Loss, and four more pixel sorts: Rising Sort, Sideways Sort, Melt, Sort Glitch), made of nine new Visual FX; Colour E-Paper and Cracked Screen dropped. v50: **Modular** - patches, not models: two new modules, the **Cloner** (plain shapes on a grid, on rings or down a tunnel, moved by the song through stacked effectors that spread out across them) and the **Screen** (a shader drawing on the song), and eight presets made of them - **Cube Wave**, **Twist Tunnel**, **Phase Rings**, **Tile Turn**, **Plasma Lines**, **Moire**, **Video Synth**, **Raster Bars** - and three remixes of favourites with screen effects on the beat: **Moshed Corners**, **Sorted Corona**, **E-Ink Harmonograph**; **Iris Wall** just its lenses, nothing glowing; **Press Line** built heavy and industrial; Clockwork and Strandbeest dropped. 451 presets. And 15 more **Color Corrections**, 80 now, in two new kinds: **Screens** (Laptop LCD, E-Ink, E-Ink Sketch, Colour E-Paper, Plasma TV, Stadium Screen, LED Sign, Cracked Screen) and **Glitches** (Overcompressed, Deep Fried, Datamosh, Bit Crush, Pixel Sort, Corrupt File, Glitch Pop), made of ten new Visual FX. v49: **Song Machines 6** - five more machines on the song's grid: **Clockwork** (a watch movement ticking a tooth on every beat, its hands counting the bars), **Press Line** (three presses striking exactly on the kick, the snare and the hats, sparks off every strike, the conveyor stepping on the beat), **Strandbeest** (Jansen's walking linkage on the spot, a foot landing on every beat and half beat), **Music Box** (the song's hits as pins on a turning drum, each plucking its tooth as the hit sounds) and **Wave Machine** (pulses in from either end on the kick and the snare, the bass a standing wave); **Harmonograph One Bar** and **Two Bars**, the reset hard on the downbeat; **Iris Wall** in one colour, every iris a detailed lens; **Gimbal** landing every step on its beat. Two new rooms. 442 presets. And 17 **CRT Color Corrections**, 65 now - Trinitron, Arcade Cabinet, Living Room TV, Composite Video, Bad Reception, Degauss, 50s Television, Green Terminal, Mac Classic, Vector Monitor, Projection TV, CCTV, 16-Bit Console, Broadcast Monitor, Neon CRT, Vertical Hold, Office Monitor - made of eight new Visual FX of the tube; **X-Ray** rebuilt as a radiograph; five dropped. v48: **Song Machines 5** - every move starting on the beat: **Flip Dots** (a flip-disc board clattering between patterns of the song: an EQ on the 16ths, kick rings, the beat counted in big digits, wipes, a checker, a pinwheel), **Ripple Tank** (every kick, snare and hat a drop falling to land on its hit, the rings crossing the bass's waves), **Harmonograph** (decaying figures drawn in light, their loops on the beat, a bead a beat), **Iris Wall** (fifteen camera irises opening with their bands, snapping on the 16ths, blinking shut on the downbeat) and **Gimbal** (rings inside rings counting the beats in binary); **Pendulum Wave** hanging in the dark from out of shot, flashing and pushed on the beat; **Beat Cube** snapping onto the beat; Pipe Dream and Speaker Wall dropped. Three new rooms. 435 presets. And 26 more **Color Corrections**, 53 now: cross process, day for night, neon noir, vaporwave, X-ray, blacklight, a heatmap, a holographic foil, home-computer palettes and teletext, and a new Graphic kind - stained glass, mosaic, an LED wall, engraving, cel shading, pop art, blueprint, neon lines - made of thirteen new Visual FX; eight dropped. v47: **Song Machines 4** - four machines locked to the beat grid: **Pendulum Wave** (sixteen pendulums drifting into waves and lining up again on every phrase), **Pipe Dream** (a ball machine landing a ball on every kick, snare, hat and bass note exactly as it sounds), **Beat Cube** (a cube puzzle turning a slice a beat, scrambled and solved again every other bar) and **Speaker Wall** (cones thrown out by their stems, rings of light on the beat, a smoke ring of dust off every kick); two beat versions each of Laser Knots and Ferro Sphere: **Beat Lasers**, **Knot Turns**, **Pulse Sphere**, **Clock Sphere**; the Accretion Disc without its jets; Chladni Plate, Tesla Coil and Hit Galaxy dropped. Two new rooms. 432 presets. And **Color Corrections**: 35 one-click grades for the whole picture, from basic grades to VHS, film, false colour, oil paint, watercolour and dithers, made of ten new Visual FX. v46: **Song Machines 3** - four more machines, each a thing the music plays: **Chladni Plate** (sand on a vibrating plate, every bar the note playing picking its figure), **Tesla Coil** (lightning struck afresh every frame, a burst of arcs on every kick, striking the cage on the snare), **Accretion Disc** (a black hole whose disc is the spectrum ring by ring, orbiting at Kepler's speeds, its far side lensed into a halo) and **Kinetic Rain** (a kinetic sculpture of 524 drops on wires, each ring on its band, every kick a wave); a variant of each of the six you kept: **Wave Tunnel**, **Laser Knots**, **Ferro Sphere**, **Hit Galaxy**, **Glasswing**, **Gold Ink**; **Stem River** more audio reactive (its Reaction: crests racing away on every hit, the bands jumping and flashing, the light rushing as each stem is loud). Three new rooms. Voice Brush and Step City Corners dropped. 427 presets. v45: **Song Machines 2** - five more machines, each reading something of the song no preset read before: **Ferro Bass** (ferrofluid on a magnet, its spikes standing up with the bass, each ring on its own band so the bassline moves them in and out, every kick a ripple), **Stem River** (the mix shared out between its stems as a river flown over, each band as wide as its stem's share), **Voice Brush** (the voice painted as a sumi-e stroke along a scroll, climbing with its brightness, lifting between phrases, running dry in long ones), **Sound Knots** (each stem's sound wave drawn as a knot of light, its phase portrait) and **Kick Sunflower** (every kick of the song a floret on the golden angle, full grown as the song ends, its sections in rings); and a variant of each of the four you kept: **Step City Corners**, **Suminagashi Paper**, **Morpho Wings**, **Stem Tunnel**. Five new rooms. Tempo Orrery dropped. 419 presets. v44: **Song Machines** - five presets that each read a part of the music no preset read before: **Step City** (the drum pattern as a city, a building for every sixteenth as tall as the hit on it, the bars to come standing ahead in neon), **Tempo Orrery** (the beat clock as an orrery, each ring lit by what played since its planet last came round), **Stem Ranges** (the four stems as four mountain ranges, each rising with its own), **Suminagashi** (every hit a ring of ink spreading on dark water, the voice a ring at every syllable) and **Stereo Wings** (stained-glass wings as wide as the sound is); five new rooms to light them. Your Fusion Blends notes: **Azulejo Tunnel** straight with its tiles' ground see-through, **Damask Tunnel** (Damask Corners without its turns) and **Maki-e Corners** (Maki-e Canyon taking Ring Corners' turns). 411 presets. v43: **Fusion Blends** - your favourites drawn the way the Fusions draw, one scene each: Ring Corners' wall a leaded stained-glass window, a damask, or three walls of tiles burning away on the hits; Isoline Canyon in gold dust on black lacquer or cut from sheets of paper; HUD Tunnel Open in cloisonne; Data Wisp's fibres in soap film; the corona's wisps along the Hopf fibration; Core Ring on an engine-turned dial; Ring Rush coiled into a nautilus spiral. Preset Settings shows each one's technique. Blocks Corners straight and wide; Cloisonne Ring, Lacquer Corona and Sierra Canyon gone. 404 presets. v42: **Fusion Mixes** - your favourites with the Fusions in them: Ring Corners with Veil's veils or Blocks' halls through its walls, Hyperspace Storm down Nautilus' well or into Halo, Corona Burst round Lacquer or a Leadlight rose window, Isoline Canyon over Sierra's ranges, Data Wisp in Membrane's soap film, a Papercut portal at the end of HUD Tunnel Open, Core Ring round a Cloisonne heart; Jacquard, Azulejo and Rosette through the blue CRT, the Instant Dither and wo1fs' kaleidoscope; Quasi's shifts on the kicks, Rhombs' tiles fading in. 397 presets. v41: **FX Playlist Fusions** - the second FX Playlist package's 30 presets, each a first-list favourite's motion in a new look (Veil, Halo, Blocks, Prism, Traps, Papercut and 24 more), in a group of their own after FX Playlist, played on the song's beats like the rest. 384 presets. v40: **FX Playlist, round 2** - your notes on the FX Playlist presets: **Circuit Pulse**'s pulses running its traces on the beat (its ring gone), **Flip Wall**'s tiles changing colour on the beat, **Speaker Build** exploding on the kicks, **Net Wave**'s ripples going out on them, **Truchet**'s turns and **Formation Pulse** on the beat; every FX Playlist preset on the song's own beats and bar lines (the FX Drive on Mixxer's beat grid, with a kick of its own); four presets gone; five combos of your favourites (**Fractal Rooms**, **Gyroid Portal**, **Julia Window**, **Crystal Whorl**, **Black Hole Hall**); and the six simulations you kept as presets (**Cryo Tube**, **Dry Ice / Mist**, **Melt**, **Fill a Shape with Smoke**, **Spooky Smoke**, **Coffee Steam**), baked the first time they are used and starting again on the bar lines. 354 presets. v39: **FX Playlist** - the 85 audio-reactive presets of another Claude's batch (FX Playlist Presets 1.15, rebuilt from YouTube VFX tutorials) as Mixxer presets, each whole as it was made - its own camera, world, light, grade and glow - and played by the song: Mixxer makes the fifteen FX Drive values they move by (level, bass, mid, high, beat, phase, count, eight bands) from every song. 347 presets. v38: **your round-11 notes, the variations, and the Instant Dither**: **Layered Type** as his frame - 5 over 2 in bands of colour out past the frame, closing in chevrons; the **Volumetric Shockwave** one dome at a time on a dark square; the **Gradient Capsules** clean and white-lit; the hologram's white lens gone; the **4D Julia** smooth and half white; **Monkey Pentagon** his clean five-lobed rosette (the dark rays were the cut-away copies' shadows), and the rosettes taking your own models; the **Symbiote**'s arms held between the two shapes, pumping on the beat; the **Pixel Sort Hand** the thumbnail's hand with his painting; **Lens Wires** in tall plumes; the twisted corridors' fighting spins fixed; **Memory Scatter** on the beat; the meteors on the beat with no dust; **Memory Kaleidoscope** flying forward (a new Visual FX, **Zoom Flow**); four presets gone. The variations: two new Looks, **Fractal Tiles** (Fractal Tunnel, Fractal Corners, Fractal Sphere, Fractal Field, Neon Fractal Tunnel, Onion Loop) and **Hologram Corners** (Hologram Corners, Hologram Loop); **Storm Tunnel**, **Tornado** and **Eye of the Storm** from Flash Flight's cloud; the clouds and the wires on the blue CRT; **Memory Scan**; **Bloodshot Pair**. And Krysidian's **Instant Dither** as a Visual FX with thirteen chains, on twelve of the presets you rated highest. 262 presets. v37: **your round-10 notes, the extras, and Bad Normals' shots**: **Point Cloud Scan** with finer dots and any 3D model of yours dropped on the viewport; **Lightning in the Clouds** with no bolts, only the light; the **Tesseract HUD Tunnel** wrecked, tiles missing and hanging loose; **Bloodshot Raw**'s veins real vessels; **Four Doors** shut, the maze never folding back through you; the moon's craters bigger and its meteors round with fading tails; **Memory Smear** with your own picture, and four mixes with other effects; **Flash Flight** and six cloud flights by day and night; his other skies (**Fast Sky**, **Contrails**, **Overcast Sky**, **Dawn Sky**); seven presets gone. Every one of the shots you sent from Bad Normals' page made an audio-reactive preset, on eleven new Looks: **SDF Morph**, **Symbiote**, **4D Julia**, **Projector Hologram**, **Shockwave**, **Layered Type**, **Kaleido City** (six rosettes), **Text Trail**, **Glass Flower**, **Gradient Art**, **Pixel Sort Hand**, with **Particle Orb**, **Fractal Ball** and **Onion Dome** on his Looks already here. 238 presets. v36: **your round-9 notes, and Cinematic Cookie's shots**: **Lightning** out of a realistic thick storm cloud (Neb Motion's storm bank) and **Lightning Clouds** flown through it, the bolts half hidden in the cloud and lighting it from within on every strike; **Bloodshot**'s veins reaching right up to the iris, and **Bloodshot Raw** without their glow; **Four Doors** a whole floor of the found tape's hall - a door in each of a bay's four walls - turning left or right into the next hall on the bar; **Tape Corners** at one even speed round the corners, a bit quicker; Fusion Core gone. The variants: **Winding Tunnel** (the light tunnel turning and rising and falling), **Tesseract Green CRT**, **Tesseract Blue CRT** and **Tesseract HUD Tunnel** (tesseracts flown through inside a cylinder of HUDs). Every one of the fourteen shots you sent from Cinematic Cookie's page made an audio-reactive preset, on eleven new Looks: **Memory Smear**, **Memory Sea**, **Memory Scatter** (and **Light Rays**), **Light Burst**, **Line World**, **Point Scan**, **Wire Tangle** (Wire Panorama, Lens Wires), **Moon Surface**, **Volumetric Sky**, **Painted Town** and **Particle Vortex**, the **Abstract Light Tunnel** as **Hyperspace Tunnel** - with variants of each; a new Visual FX, **Light Rays**, and three chains. 211 presets. v35: **your round-8 notes, and the artists studied least**: **Contour City** without the floor that caught the light; **Lightning** struck on the hits like the real thing - a new bolt on every kick and snare, the leader down in a frame or two, three return strokes 55 and 120 ms apart, then dark, the sky flashing with each strike; **Door Hall** without the figure, **Found Tape** without side doors, **Red Cut** without bone piles, the whole **Bloodshot** eye in the frame; the **Scope Wall**'s sets showing audio inspectors - a spectrum analyser with peak holds, LED meters, a spectrogram, a goniometer - and only two with static, fine-grained; **Impact Lattice** in place of Impact Greeble; Steel Kaleido, Amber Blaster, Ember Smoke and Amber Radar gone. The variants: **Lightning Clouds** (bolts out to the sides of clouds you fly through), **Four Doors** (the found tape mirrored into the four corners), **Tape Corners** (right-angle turns on the beat). Seven new Looks from the artists with the fewest presets: **Tesseract** and **Fusion Core** (Neb Motion: Wire Tesseract, Nested Tesseracts, Fusion Core, Ice Core), **Hair Tunnel** (Cinematic Cookie: Light Tunnel, Amber Tunnel, Wire Abstract), **LED Cathedral** (Eduard_ov: G6 Cathedral, Gold Cathedral), **Industrial Shaft** (Max Hay: Industrial Shaft, Emergency Shaft), **Dungeon** (XVNI: Dungeon Walk, Spirit Torches) and **Hologram Globe** (CGMatter: Hologram Globe, Alert Globe); two new rigs (**Neon Finish**, **Two Tones**) and a chain (**XVNI Dither**). 178 presets. v34: **your round-7 notes, the variants you asked for, two new Looks**: the **Bone Tunnel** a dirt hole under the earth now - a narrow lumpy burrow wandering at random, roots hanging from its roof, no rings of light, shaken on the kick, a torch riding with you; **Red Cut** without the LED rings, grungy; the **Lightning Tree** one main channel with branches and twigs off it (no broom of tips), the leader stepping down faint and the channel flashing as it lands; the **Plasma Bridge** seen from under one end, bursting open on the kick, snapping to a new shape on the beat, thrown sideways on the snare, each filament flung out as its band gets loud; the **Door Hall** with real doorways - partitions with stepped architraves, plinths and cornices, wainscot, side doors ajar, bulbs on cords carrying the music, a checker tile floor - no glowing edges, the light washing in from the left and right off screen on the hits (Door Hall, Surveillance and Found Tape, the last two without the figure); **Contour City** and **Rings** on a dull muted blue CRT; the **TV Wall** and **Scope Wall** seen from a camera swinging across them; Rising Heat, Sideways Glitch, Red Pulse, Ember Arc, Broadcast Warp and Storm Tree gone. The variants: green and amber **old HUD** displays (Melt Down HUD and Scope, Domes Radar, Sphere HUD, Blaster HUD and Amber), **Corona Tunnel**, **Warp** and **Spiral** on a muted blue tube and **Ember Smoke** in heavy fog, the impact star **clashing** with Ducky 3D's 3D tunnels (Impact Greeble, Hex and HUD - a preset can stack Looks now), **real eyes** (Real Eye, Blue Eye, Bloodshot), **Glyph Corners** (right-angle turns on the beat over a hologram floor), wo1fs' **Kaleido** on the other artists' (Shock, Hex, Corona, Lightning Kaleido) and their **Visual Mix** on other tunnels (Mix Rings, Hex, Lattice). New Looks: **Corona Tunnel** (Iago Mota) and **Radar Scope** (an old radar HUD: Radar, Amber Radar). Five new Visual FX chains: **Muted Blue CRT**, **Green HUD CRT**, **Amber HUD CRT**, **Kaleido Tube**, **Kaleido Six**. 164 presets. v33: **a large addition - fifty-three presets, sixteen Looks, wo1fs' look**: your
-round-6 notes (the clouds, fog and haze cranked up on HUD Clouds, Storm Bolts, Storm Data, Tile Fog and Tile Haze -
+*This build: 28 November 2026 (v56: **nothing in the view that a render leaves out** - the meshes the lattice, the Menger sponge and the gyroid are built from, and three simulations' helpers, stood in the app's view white and still, under the 16 presets that use them and under whatever was put on after them, while no render had them; they are out of the views now, in every preset and in files saved before, and all 498 presets were checked for anything else the view is given that a render is not: nothing but two lamps parked a kilometre out of sight, which light nothing; a render is the same picture as before. 498 presets. v55: **the clean-up before the presets were finished** - every one of the 498 presets put on a song, every control of its Preset Settings turned and the frame rendered before and after; **Preset Settings** rebuilt from what that found: only what can change the picture is listed, every stage knob, **Shape & Motion** for every visualizer of every preset with the inputs that count for nothing greyed, the whole picture turned where no colour is a knob, the controls that tested quiet folded away; the **Mixxer tab** opening as three screens where it was twelve - Mixxer, Presets, Preset Settings, the other panels closed - with **Render Frame** and **Render MP4 with the song** as buttons; five sliders that stopped short of their own presets' values widened, and Its Own on Black Hole Hall bringing back the colours it was made in; nothing that does something removed. 498 presets. v54: **Modular 5** - audio-reactive techniques as patches: two new modules, the **Chaos** (points thrown through the same few maps until they lie on their fractal) and the **Automaton** (cellular automata seeded by the song), three patches of each - **Fractal Flame**, **Clifford Dust**, **Julia Dust**, **Life Bar**, **Brain Storm**, **Rule 30**; three more pictures on the Screen - **Twister**, **Vector Monitor**, **Arrow Field**; and the Screen's **time slip** (every point reading the song at its own moment, by rings or in blocks) on three of the Modular 3 presets kept in review - **Slipped Traces**, **Echo Hex**, **Spiral Radar**. Every clip's beat sync measured before review. 498 presets. v53: **Modular 4** - **Pulsar Ridges** and **Sonar Rings** re-timed so they land on the beat; six more pictures on the Screen, signals and data: **Signal Waterfall**, **Strip Chart**, **Collider**, **Constellation**, **Terminal**, **Eye Diagram** (the Screen's new **History** lets a picture draw the song's recent past); the Cloner's wire mesh (**Line Along** rows, columns or both, the grid's **Fly**, **Light Fade**, **Light Now**, **Delay Offset**) and three patches of it - **Wire Terrain**, **Wire Tunnel**, **Polar Web**; and three more remixes: **Holo Tunnel**, **Sorted Traces**, **Static Panels**. Every clip's beat sync measured before review. 486 presets. v52: **Modular 3** - six more pictures on the Screen, instruments and data: **Radar Sweep**, **Lissajous Scope**, **Circuit Traces**, **Hex HUD**, **Data Wall**, **Warp Grid**; the Cloner's new shape, the **Line** (with **Line Fill**, Band By **Middle Out** and **Taper**), and three patches of it - **Pulsar Ridges**, **Line Tunnel**, **Sonar Rings**; and three more remixes: **Rolling HUD**, **Rising Core**, **Moshed Wave**. 474 presets. v51: **Modular 2** - the Cloner's new options (a **Tube** of clones lining a tunnel, bands **Across** or **Around**, rows **Delayed by Depth** like a spectrogram, frames with any number of **Sides**, an **Orbit** each clone goes round a beat behind its neighbour) and four patches built on them - **Spectrum Tube**, **Spectrogram**, **Wave Dots**, **Hex Twist** - four more pictures on the Screen - **Polar Tunnel**, **Metaball Lines**, **Kaleido Fractal**, **Matrix Rain** - and four more remixes: **Sorted Storm**, **Sorted Twist**, **Moshed Canyon**, **Crushed Wisp**; Tile Turn dropped. 462 presets. And 15 more **Color Corrections**, 93 now, in a new kind, **Codes & Signals** (ASCII, ASCII Colour, Matrix Code, Anaglyph 3D, Interlaced, Rolling Shutter, Camera Sensor, LiDAR, Scanner Drag, Hologram, Packet Loss, and four more pixel sorts: Rising Sort, Sideways Sort, Melt, Sort Glitch), made of nine new Visual FX; Colour E-Paper and Cracked Screen dropped. v50: **Modular** - patches, not models: two new modules, the **Cloner** (plain shapes on a grid, on rings or down a tunnel, moved by the song through stacked effectors that spread out across them) and the **Screen** (a shader drawing on the song), and eight presets made of them - **Cube Wave**, **Twist Tunnel**, **Phase Rings**, **Tile Turn**, **Plasma Lines**, **Moire**, **Video Synth**, **Raster Bars** - and three remixes of favourites with screen effects on the beat: **Moshed Corners**, **Sorted Corona**, **E-Ink Harmonograph**; **Iris Wall** just its lenses, nothing glowing; **Press Line** built heavy and industrial; Clockwork and Strandbeest dropped. 451 presets. And 15 more **Color Corrections**, 80 now, in two new kinds: **Screens** (Laptop LCD, E-Ink, E-Ink Sketch, Colour E-Paper, Plasma TV, Stadium Screen, LED Sign, Cracked Screen) and **Glitches** (Overcompressed, Deep Fried, Datamosh, Bit Crush, Pixel Sort, Corrupt File, Glitch Pop), made of ten new Visual FX. v49: **Song Machines 6** - five more machines on the song's grid: **Clockwork** (a watch movement ticking a tooth on every beat, its hands counting the bars), **Press Line** (three presses striking exactly on the kick, the snare and the hats, sparks off every strike, the conveyor stepping on the beat), **Strandbeest** (Jansen's walking linkage on the spot, a foot landing on every beat and half beat), **Music Box** (the song's hits as pins on a turning drum, each plucking its tooth as the hit sounds) and **Wave Machine** (pulses in from either end on the kick and the snare, the bass a standing wave); **Harmonograph One Bar** and **Two Bars**, the reset hard on the downbeat; **Iris Wall** in one colour, every iris a detailed lens; **Gimbal** landing every step on its beat. Two new rooms. 442 presets. And 17 **CRT Color Corrections**, 65 now - Trinitron, Arcade Cabinet, Living Room TV, Composite Video, Bad Reception, Degauss, 50s Television, Green Terminal, Mac Classic, Vector Monitor, Projection TV, CCTV, 16-Bit Console, Broadcast Monitor, Neon CRT, Vertical Hold, Office Monitor - made of eight new Visual FX of the tube; **X-Ray** rebuilt as a radiograph; five dropped. v48: **Song Machines 5** - every move starting on the beat: **Flip Dots** (a flip-disc board clattering between patterns of the song: an EQ on the 16ths, kick rings, the beat counted in big digits, wipes, a checker, a pinwheel), **Ripple Tank** (every kick, snare and hat a drop falling to land on its hit, the rings crossing the bass's waves), **Harmonograph** (decaying figures drawn in light, their loops on the beat, a bead a beat), **Iris Wall** (fifteen camera irises opening with their bands, snapping on the 16ths, blinking shut on the downbeat) and **Gimbal** (rings inside rings counting the beats in binary); **Pendulum Wave** hanging in the dark from out of shot, flashing and pushed on the beat; **Beat Cube** snapping onto the beat; Pipe Dream and Speaker Wall dropped. Three new rooms. 435 presets. And 26 more **Color Corrections**, 53 now: cross process, day for night, neon noir, vaporwave, X-ray, blacklight, a heatmap, a holographic foil, home-computer palettes and teletext, and a new Graphic kind - stained glass, mosaic, an LED wall, engraving, cel shading, pop art, blueprint, neon lines - made of thirteen new Visual FX; eight dropped. v47: **Song Machines 4** - four machines locked to the beat grid: **Pendulum Wave** (sixteen pendulums drifting into waves and lining up again on every phrase), **Pipe Dream** (a ball machine landing a ball on every kick, snare, hat and bass note exactly as it sounds), **Beat Cube** (a cube puzzle turning a slice a beat, scrambled and solved again every other bar) and **Speaker Wall** (cones thrown out by their stems, rings of light on the beat, a smoke ring of dust off every kick); two beat versions each of Laser Knots and Ferro Sphere: **Beat Lasers**, **Knot Turns**, **Pulse Sphere**, **Clock Sphere**; the Accretion Disc without its jets; Chladni Plate, Tesla Coil and Hit Galaxy dropped. Two new rooms. 432 presets. And **Color Corrections**: 35 one-click grades for the whole picture, from basic grades to VHS, film, false colour, oil paint, watercolour and dithers, made of ten new Visual FX. v46: **Song Machines 3** - four more machines, each a thing the music plays: **Chladni Plate** (sand on a vibrating plate, every bar the note playing picking its figure), **Tesla Coil** (lightning struck afresh every frame, a burst of arcs on every kick, striking the cage on the snare), **Accretion Disc** (a black hole whose disc is the spectrum ring by ring, orbiting at Kepler's speeds, its far side lensed into a halo) and **Kinetic Rain** (a kinetic sculpture of 524 drops on wires, each ring on its band, every kick a wave); a variant of each of the six kept in review: **Wave Tunnel**, **Laser Knots**, **Ferro Sphere**, **Hit Galaxy**, **Glasswing**, **Gold Ink**; **Stem River** more audio reactive (its Reaction: crests racing away on every hit, the bands jumping and flashing, the light rushing as each stem is loud). Three new rooms. Voice Brush and Step City Corners dropped. 427 presets. v45: **Song Machines 2** - five more machines, each reading something of the song no preset read before: **Ferro Bass** (ferrofluid on a magnet, its spikes standing up with the bass, each ring on its own band so the bassline moves them in and out, every kick a ripple), **Stem River** (the mix shared out between its stems as a river flown over, each band as wide as its stem's share), **Voice Brush** (the voice painted as a sumi-e stroke along a scroll, climbing with its brightness, lifting between phrases, running dry in long ones), **Sound Knots** (each stem's sound wave drawn as a knot of light, its phase portrait) and **Kick Sunflower** (every kick of the song a floret on the golden angle, full grown as the song ends, its sections in rings); and a variant of each of the four kept in review: **Step City Corners**, **Suminagashi Paper**, **Morpho Wings**, **Stem Tunnel**. Five new rooms. Tempo Orrery dropped. 419 presets. v44: **Song Machines** - five presets that each read a part of the music no preset read before: **Step City** (the drum pattern as a city, a building for every sixteenth as tall as the hit on it, the bars to come standing ahead in neon), **Tempo Orrery** (the beat clock as an orrery, each ring lit by what played since its planet last came round), **Stem Ranges** (the four stems as four mountain ranges, each rising with its own), **Suminagashi** (every hit a ring of ink spreading on dark water, the voice a ring at every syllable) and **Stereo Wings** (stained-glass wings as wide as the sound is); five new rooms to light them. From the Fusion Blends review: **Azulejo Tunnel** straight with its tiles' ground see-through, **Damask Tunnel** (Damask Corners without its turns) and **Maki-e Corners** (Maki-e Canyon taking Ring Corners' turns). 411 presets. v43: **Fusion Blends** - favourite presets drawn the way the Fusions draw, one scene each: Ring Corners' wall a leaded stained-glass window, a damask, or three walls of tiles burning away on the hits; Isoline Canyon in gold dust on black lacquer or cut from sheets of paper; HUD Tunnel Open in cloisonne; Data Wisp's fibres in soap film; the corona's wisps along the Hopf fibration; Core Ring on an engine-turned dial; Ring Rush coiled into a nautilus spiral. Preset Settings shows each one's technique. Blocks Corners straight and wide; Cloisonne Ring, Lacquer Corona and Sierra Canyon gone. 404 presets. v42: **Fusion Mixes** - favourite presets with the Fusions in them: Ring Corners with Veil's veils or Blocks' halls through its walls, Hyperspace Storm down Nautilus' well or into Halo, Corona Burst round Lacquer or a Leadlight rose window, Isoline Canyon over Sierra's ranges, Data Wisp in Membrane's soap film, a Papercut portal at the end of HUD Tunnel Open, Core Ring round a Cloisonne heart; Jacquard, Azulejo and Rosette through the blue CRT, the Instant Dither and wo1fs' kaleidoscope; Quasi's shifts on the kicks, Rhombs' tiles fading in. 397 presets. v41: **FX Playlist Fusions** - the second FX Playlist package's 30 presets, each a first-list favourite's motion in a new look (Veil, Halo, Blocks, Prism, Traps, Papercut and 24 more), in a group of their own after FX Playlist, played on the song's beats like the rest. 384 presets. v40: **FX Playlist, round 2** - review notes on the FX Playlist presets: **Circuit Pulse**'s pulses running its traces on the beat (its ring gone), **Flip Wall**'s tiles changing colour on the beat, **Speaker Build** exploding on the kicks, **Net Wave**'s ripples going out on them, **Truchet**'s turns and **Formation Pulse** on the beat; every FX Playlist preset on the song's own beats and bar lines (the FX Drive on Mixxer's beat grid, with a kick of its own); four presets gone; five combos of favourite presets (**Fractal Rooms**, **Gyroid Portal**, **Julia Window**, **Crystal Whorl**, **Black Hole Hall**); and the six simulations kept in review as presets (**Cryo Tube**, **Dry Ice / Mist**, **Melt**, **Fill a Shape with Smoke**, **Spooky Smoke**, **Coffee Steam**), baked the first time they are used and starting again on the bar lines. 354 presets. v39: **FX Playlist** - the 85 audio-reactive presets of a separately made pack (FX Playlist Presets 1.15, rebuilt from YouTube VFX tutorials) as Mixxer presets, each whole as it was made - its own camera, world, light, grade and glow - and played by the song: Mixxer makes the fifteen FX Drive values they move by (level, bass, mid, high, beat, phase, count, eight bands) from every song. 347 presets. v38: **round-11 review notes, the variations, and the Instant Dither**: **Layered Type** as his frame - 5 over 2 in bands of colour out past the frame, closing in chevrons; the **Volumetric Shockwave** one dome at a time on a dark square; the **Gradient Capsules** clean and white-lit; the hologram's white lens gone; the **4D Julia** smooth and half white; **Monkey Pentagon** his clean five-lobed rosette (the dark rays were the cut-away copies' shadows), and the rosettes taking your own models; the **Symbiote**'s arms held between the two shapes, pumping on the beat; the **Pixel Sort Hand** the thumbnail's hand with his painting; **Lens Wires** in tall plumes; the twisted corridors' fighting spins fixed; **Memory Scatter** on the beat; the meteors on the beat with no dust; **Memory Kaleidoscope** flying forward (a new Visual FX, **Zoom Flow**); four presets gone. The variations: two new Looks, **Fractal Tiles** (Fractal Tunnel, Fractal Corners, Fractal Sphere, Fractal Field, Neon Fractal Tunnel, Onion Loop) and **Hologram Corners** (Hologram Corners, Hologram Loop); **Storm Tunnel**, **Tornado** and **Eye of the Storm** from Flash Flight's cloud; the clouds and the wires on the blue CRT; **Memory Scan**; **Bloodshot Pair**. And Krysidian's **Instant Dither** as a Visual FX with thirteen chains, on twelve of the highest-rated presets. 262 presets. v37: **round-10 review notes, the extras, and Bad Normals' shots**: **Point Cloud Scan** with finer dots and any 3D model of yours dropped on the viewport; **Lightning in the Clouds** with no bolts, only the light; the **Tesseract HUD Tunnel** wrecked, tiles missing and hanging loose; **Bloodshot Raw**'s veins real vessels; **Four Doors** shut, the maze never folding back through you; the moon's craters bigger and its meteors round with fading tails; **Memory Smear** with your own picture, and four mixes with other effects; **Flash Flight** and six cloud flights by day and night; his other skies (**Fast Sky**, **Contrails**, **Overcast Sky**, **Dawn Sky**); seven presets gone. Every one of the shots picked from Bad Normals' page made an audio-reactive preset, on eleven new Looks: **SDF Morph**, **Symbiote**, **4D Julia**, **Projector Hologram**, **Shockwave**, **Layered Type**, **Kaleido City** (six rosettes), **Text Trail**, **Glass Flower**, **Gradient Art**, **Pixel Sort Hand**, with **Particle Orb**, **Fractal Ball** and **Onion Dome** on his Looks already here. 238 presets. v36: **round-9 review notes, and Cinematic Cookie's shots**: **Lightning** out of a realistic thick storm cloud (Neb Motion's storm bank) and **Lightning Clouds** flown through it, the bolts half hidden in the cloud and lighting it from within on every strike; **Bloodshot**'s veins reaching right up to the iris, and **Bloodshot Raw** without their glow; **Four Doors** a whole floor of the found tape's hall - a door in each of a bay's four walls - turning left or right into the next hall on the bar; **Tape Corners** at one even speed round the corners, a bit quicker; Fusion Core gone. The variants: **Winding Tunnel** (the light tunnel turning and rising and falling), **Tesseract Green CRT**, **Tesseract Blue CRT** and **Tesseract HUD Tunnel** (tesseracts flown through inside a cylinder of HUDs). Every one of the fourteen shots picked from Cinematic Cookie's page made an audio-reactive preset, on eleven new Looks: **Memory Smear**, **Memory Sea**, **Memory Scatter** (and **Light Rays**), **Light Burst**, **Line World**, **Point Scan**, **Wire Tangle** (Wire Panorama, Lens Wires), **Moon Surface**, **Volumetric Sky**, **Painted Town** and **Particle Vortex**, the **Abstract Light Tunnel** as **Hyperspace Tunnel** - with variants of each; a new Visual FX, **Light Rays**, and three chains. 211 presets. v35: **round-8 review notes, and the artists studied least**: **Contour City** without the floor that caught the light; **Lightning** struck on the hits like the real thing - a new bolt on every kick and snare, the leader down in a frame or two, three return strokes 55 and 120 ms apart, then dark, the sky flashing with each strike; **Door Hall** without the figure, **Found Tape** without side doors, **Red Cut** without bone piles, the whole **Bloodshot** eye in the frame; the **Scope Wall**'s sets showing audio inspectors - a spectrum analyser with peak holds, LED meters, a spectrogram, a goniometer - and only two with static, fine-grained; **Impact Lattice** in place of Impact Greeble; Steel Kaleido, Amber Blaster, Ember Smoke and Amber Radar gone. The variants: **Lightning Clouds** (bolts out to the sides of clouds you fly through), **Four Doors** (the found tape mirrored into the four corners), **Tape Corners** (right-angle turns on the beat). Seven new Looks from the artists with the fewest presets: **Tesseract** and **Fusion Core** (Neb Motion: Wire Tesseract, Nested Tesseracts, Fusion Core, Ice Core), **Hair Tunnel** (Cinematic Cookie: Light Tunnel, Amber Tunnel, Wire Abstract), **LED Cathedral** (Eduard_ov: G6 Cathedral, Gold Cathedral), **Industrial Shaft** (Max Hay: Industrial Shaft, Emergency Shaft), **Dungeon** (XVNI: Dungeon Walk, Spirit Torches) and **Hologram Globe** (CGMatter: Hologram Globe, Alert Globe); two new rigs (**Neon Finish**, **Two Tones**) and a chain (**XVNI Dither**). 178 presets. v34: **round-7 review notes, the requested variants, two new Looks**: the **Bone Tunnel** a dirt hole under the earth now - a narrow lumpy burrow wandering at random, roots hanging from its roof, no rings of light, shaken on the kick, a torch riding with you; **Red Cut** without the LED rings, grungy; the **Lightning Tree** one main channel with branches and twigs off it (no broom of tips), the leader stepping down faint and the channel flashing as it lands; the **Plasma Bridge** seen from under one end, bursting open on the kick, snapping to a new shape on the beat, thrown sideways on the snare, each filament flung out as its band gets loud; the **Door Hall** with real doorways - partitions with stepped architraves, plinths and cornices, wainscot, side doors ajar, bulbs on cords carrying the music, a checker tile floor - no glowing edges, the light washing in from the left and right off screen on the hits (Door Hall, Surveillance and Found Tape, the last two without the figure); **Contour City** and **Rings** on a dull muted blue CRT; the **TV Wall** and **Scope Wall** seen from a camera swinging across them; Rising Heat, Sideways Glitch, Red Pulse, Ember Arc, Broadcast Warp and Storm Tree gone. The variants: green and amber **old HUD** displays (Melt Down HUD and Scope, Domes Radar, Sphere HUD, Blaster HUD and Amber), **Corona Tunnel**, **Warp** and **Spiral** on a muted blue tube and **Ember Smoke** in heavy fog, the impact star **clashing** with Ducky 3D's 3D tunnels (Impact Greeble, Hex and HUD - a preset can stack Looks now), **real eyes** (Real Eye, Blue Eye, Bloodshot), **Glyph Corners** (right-angle turns on the beat over a hologram floor), wo1fs' **Kaleido** on the other artists' (Shock, Hex, Corona, Lightning Kaleido) and their **Visual Mix** on other tunnels (Mix Rings, Hex, Lattice). New Looks: **Corona Tunnel** (Iago Mota) and **Radar Scope** (an old radar HUD: Radar, Amber Radar). Five new Visual FX chains: **Muted Blue CRT**, **Green HUD CRT**, **Amber HUD CRT**, **Kaleido Tube**, **Kaleido Six**. 164 presets. v33: **a large addition - fifty-three presets, sixteen Looks, wo1fs' look**: the
+round-6 review notes (the clouds, fog and haze cranked up on HUD Clouds, Storm Bolts, Storm Data, Tile Fog and Tile Haze -
 the fog glowing of its own; Lattice Ember darker; Isoline Peaks faster; a **gritty CRT** on Isoline Peaks and Ember;
 the Fibre HUD's fibres in the HUD's blue and waving on the beat; Greeble Pulse's blocks each shifting at its own
 moment, standing out of wider walls; Isoline Gates' HUD a disc in the middle of the frame shooting square cells out on
 every beat; Crackle Plates reworked in CRT blue on smoked see-through glass with HUD marks; Shard Clouds in wo1fs'
-steel tube; HUD Gates, Crackle Ice, Shard Rings, Storm Neon and Wisp Ember gone) and the variants you asked for: Ring
+steel tube; HUD Gates, Crackle Ice, Shard Rings, Storm Neon and Wisp Ember gone) and the requested variants: Ring
 Corners' motion down a **Bone Tunnel** (dirt, stones and bone piles), a **Cloud Tunnel** and a **HUD Cylinder**;
 the Isoline Canyon's CRT outline on other things - **Contour Shards** flying at you, **Contour City**, **Rings**,
 **Lattice**, **Hex** and **Contour Bolts**; Hyperspace Storm with **HUD tiles flying at the screen** (Storm HUD),
@@ -35,10 +35,10 @@ every colour the scene is made of - each visualizer's, the lights', the haze's -
 **Saturation** and **Glow** over all of them at once (the accent swatches gone), the effects that make the preset
 move and shine, and a customizer for the terrain, the tiles, the crackle, the shards and the ring tunnel's corners;
 the presets and Looks **by kind** (Tunnels, HUDs, Terrain, Orbs & Cores, Rings, Cables & Lines, Waveforms, Scenes)
-instead of by artist; your round-5 notes: Greeble Pulse without its glowing cubes and lit again, the Isoline Canyon
+instead of by artist; the round-5 review notes: Greeble Pulse without its glowing cubes and lit again, the Isoline Canyon
 without its bottom layer, Ring Corners and Ring Loop opaque with their corners fast and on the beat, the tiles on CRT
-screens (Tile Surge with HUD readouts), Hyperspace Storm's rays on a CRT with the clouds in front; the variants and
-fusions you asked for - Fibre HUD (the cables fused with the HUD), HUD Gates, HUD Clouds, Lattice Coil, Lattice Ember,
+screens (Tile Surge with HUD readouts), Hyperspace Storm's rays on a CRT with the clouds in front; the requested variants and
+fusions - Fibre HUD (the cables fused with the HUD), HUD Gates, HUD Clouds, Lattice Coil, Lattice Ember,
 Lattice Isolines (the lattice wound with the isoline land), Isoline Gates, Isoline Vortex, Dunes, Peaks and Ember,
 Wisp Ember, Violet and Cloud, Storm Data, Bolts and Neon, Tile Haze, Fog and Clouds - and two more of Ducky 3D's
 tutorials: **Crackle Plates** and **Shard Rings**; HUD Fly-Through gone. 96 presets. v31: **pick by picture, and one
@@ -48,27 +48,27 @@ artist or section, searched by words, small or large, or **List** for the button
 has **Presets** and **Looks** sections of the same moving tiles (a click builds one; Command-Z takes it back);
 **Mixxer.app carries its stem splitter and beat tracker** (PyTorch, Demucs' three models, Beat This! and their
 weights: 1.3 GB), so a copy sent to another Mac splits and analyses songs with nothing to install, and turns on that
-Mac's GPU the first time it opens; your round-4 notes: the Cable Bundle smoother (400 points a cable, the kick's
+Mac's GPU the first time it opens; the round-4 review notes: the Cable Bundle smoother (400 points a cable, the kick's
 bulge eased) with its light born in view so the dashes land on the hits, HUD Tunnel and HUD Tunnel Open lit on the
 beat, the Isoline Terrain pulsing and lifting on the hits, Data Wisp's strands moving with the hits while their light
-stays put, Greeble Pulse's bricks shifting on the beat inside still cubes like a Rubik's cube, and the variants you
-asked for - Lattice Twist (the whole mesh wrung on the beat, in fog), Hyperspace Storm (dark storm clouds, lightning
+stays put, Greeble Pulse's bricks shifting on the beat inside still cubes like a Rubik's cube, and the requested
+variants - Lattice Twist (the whole mesh wrung on the beat, in fog), Hyperspace Storm (dark storm clouds, lightning
 for beams), Ring Corners and Ring Loop (faster, round sharp 90° corners, a full loop), Ring Fog, HUD Fly-Through
 (straight through the walls), Isoline Tunnel and Isoline Canyon - and Wavy Tiles and Tile Surge from another of Ducky
 3D's tutorials; Glitch Warp, Greeble Shift and Hyperspace Ember gone; and Command-Z after the first thing you do on a
 new song undoes just that (the song's build is an undo step of its own: before, it went back to the empty drop zone).
-73 presets. v30: **your round-3 notes, and more
+73 presets. v30: **round-3 review notes, and more
 of Ducky 3D's tutorials**: three new Looks from his tutorials, each with the music driving the light through it - HUD
 Tunnel (see-through HUD walls drawn only by
 masks, each wall a moment of the song), Cable Bundle (his fake-simulation cables waving like cloth, every hit a dash
 of light racing down the glass ones) and Isoline Terrain (a land drawn only by contour lines whose ridges are the
-song still to come, arriving under you as they play); the variations your notes asked for - Glitch Fisheye, Glitch
+song still to come, arriving under you as they play); the variations the review notes asked for - Glitch Fisheye, Glitch
 Lens and Glitch Warp, Glitch Cylinder and Glitch Pulse, Data Drift and Data Wisp (thinner strands always moving,
 the kick's push smoothed), Lattice Ice (no red lines), Hyperspace Clouds, Rush and Ember, Greeble Pulse and Greeble
 Shift (the cubes moved by the music), Ring Rush and Ring Surge (faster to the hole), Menger Drift and Gyroid Drift
 (always turning, the beat on top) - and HUD Tunnel Open and Cable Wave; Core Ring's camera orbiting it all the
 time, the kicks pushing it on (the camera's **Kick turn**); Streak Tunnel centred on the camera; a preset's colour
-knobs from #rrggbb. 66 presets. v29: **more like the ones you loved** (your notes on Cable Throat, Core Bloom and Glitch
+knobs from #rrggbb. 66 presets. v29: **more like the favourites** (review notes on Cable Throat, Core Bloom and Glitch
 Panels): six tunnels where the song drives the light down the tunnel like the Cable Throat's cables - Lattice Tunnel,
 Streak Tunnel, Hyperspace, Greeble Tube, Ring Tunnel and Hex Tunnel - every hit born as light at the front on the
 frame of the hit and racing away into the depth; three pieces lit from within like Core Bloom - Data Bloom and
@@ -76,12 +76,12 @@ CGMatter's Menger Lantern and Gyroid Core; Glitch Panels iterated (each panel dr
 speed from the tempo) with three new versions: Glitch Grid (small panels), Glitch Wall (panels bigger than the frame)
 and Glitch Tunnel; Core Ring without the board under it, its camera tilted off the vertical so it no longer jerks; the
 tunnels' own lights through Tunnel Lights' options; every preset starting from the house camera; the Warp Tunnel's
-Start working on any song. 44 presets. v28: **one technique each, the music in it** (your note on Shock Corona and
+Start working on any song. 44 presets. v28: **one technique each, the music in it** (a review note on Shock Corona and
 Vortex Ring): Ducky 3D's presets are each one of his techniques alone in his own light - no set round it, no second
 visualizer, no effects, no Visual FX - with the song wired into the technique itself: eleven new ones on nine new
 Looks (Spiky Ball, Circuit Board, Core Ring, Glitch Panels, Vortex Strands, Plasma Orb, Network Sphere, Ring Cascade,
 Core Bloom) and his Crackle Ring and Op-Art Ring, lit by six new rigs of his (Black Void, Soft Pools, Sun Key, Concert
-Key, Core Light, Orb Studio); Cable Throat is the set alone, its glowing cables carrying the waveform as light; your
+Key, Core Light, Orb Studio); Cable Throat is the set alone, its glowing cables carrying the waveform as light; the
 review's changes: Laser Corridor all one red, Kaleidoscope Cube (the cube alone), Temple Floor (the floor alone),
 Music Rings with more and smaller beads, Grave Rows without the headstones, the Paleblood Skyline's spires spaced out
 round the moon and its camera down at the railing, a Blood Moon preset of its own with a cold halo instead of the
@@ -128,12 +128,12 @@ one (bar 1's kept), in every grid mode, a tempo map part by part, a tempo you ty
 exactly (before, Mixxer tracked the song again near the new tempo: x2 on Wraith's 174 gave 177 BPM in 15 parts); a BPM
 camera whose first bar falls before the song after a tempo change is planned from that bar line (a cut shot there
 used to vanish). v20: **BPM Cameras**, the Music Catalogue's 35 camera shots built from the song's own
-beats (the lab's engine 1.3, as you approved it), in the library's BPM Cameras section and on the camera lines: every
+beats (the lab's engine 1.3, as approved in review), in the library's BPM Cameras section and on the camera lines: every
 change in motion on a beat at any tempo, through tempo changes and 7/8 bars, cuts clean on the frame nearest their
 beat, **Energy** their only pace knob, the fisheye ones in Cycles only; **Auto Shots With** Machine Shots (as before),
 BPM Cameras or both in turn; the camera tracks' previews come back after Command-Z. v19: the **library** under the monitor (the Shots view) has three sections across its
 top: **Lights**, **BPM Cameras** and **Cameras** (every camera shot, as before); a **Lights** track under the camera tracks for **Beat Lights**, the beat-synced white lights
-you reviewed (23 templates, 3 kits, paces 60 / 120 / 240), dragged on from the library like shots, each block with its
+from the Beat Lights lab (23 templates, 3 kits, paces 60 / 120 / 240), dragged on from the library like shots, each block with its
 pace, trigger, energy, colour and power, all on one flash cap; nine **drum presets** on top of them (Kick Pump, Kick
 Flash, Snare Backlight, Kick & Snare, Snare Strobe, Hat Sparkle, Tom Run, Crash Blinder, Full Drums); the light
 lines are a **layers panel** like the camera lines (groups you open, close, mute and move, headers you click, drag
@@ -243,12 +243,11 @@ Mixxer.app is all another Mac needs: send the app alone.
   2.2 GB, in `Contents/Resources/mixxer_runtime`. So a Mac without them imports, splits and analyses a song straight
   away, with nothing to download or install.
 - **Sending it**: zip it in the Finder (right-click › **Compress "Mixxer"**) and AirDrop the zip, or copy the app to
-  a drive. On the other Mac, drag Mixxer.app into Applications. It needs an Apple-silicon Mac (M1 or later), like
-  this one.
+  a drive. On the other Mac, drag Mixxer.app into Applications. It needs an Apple-silicon Mac (M1 or later).
 - **The first time it opens**: macOS stops an app that came from another Mac and isn't from the App Store ("Apple
   could not verify ..."). Click **Done**, then **System Settings › Privacy & Security › Open Anyway** (once). Or, in
   Terminal: `xattr -dr com.apple.quarantine /Applications/Mixxer.app`. Mixxer then sets itself up: its own
-  preferences (the Apple GPU on, as here), that Mac's GPU for Cycles, and links to the packed model weights in its own
+  preferences (the Apple GPU on), that Mac's GPU for Cycles, and links to the packed model weights in its own
   folder (`~/Library/Application Support/Mixxer/runtime`). That Mac's Blender and its settings are not touched.
 - **Your own runtime wins**: on a Mac that already has Mixxer's runtime installed (from an earlier Mixxer), Mixxer
   uses that one; the packed one is used where none is installed, or where one is missing a part.
@@ -410,10 +409,10 @@ v27's, below) and none is one of Mixxer's older Looks, sets or Visual FX chains;
 **rig** with the house stage off. Everything is built from the song's baked data and simple drivers, so a preset
 plays, scrubs and renders exactly, follows a new song, and nothing runs at render time. Hover a button for what it
 is and whose light it uses; the one built last stays pressed in. Since v39 the group **FX Playlist** holds
-another Claude's 85 audio-reactive presets, each whole as it was made and played by the song (see *FX Playlist*
+the 85 audio-reactive presets of a separately made pack, each whole as it was made and played by the song (see *FX Playlist*
 below), since v41 the group **FX Playlist Fusions** holds the second package's 30 (see *FX Playlist Fusions*),
-since v42 the group **Fusion Mixes** holds your favourites with a Fusion in them (see *Fusion Mixes*), since v43
-the group **Fusion Blends** holds your favourites drawn the way a Fusion draws (see *Fusion Blends*), since v44
+since v42 the group **Fusion Mixes** holds favourite presets with a Fusion in them (see *Fusion Mixes*), since v43
+the group **Fusion Blends** holds favourite presets drawn the way a Fusion draws (see *Fusion Blends*), since v44
 the group **Song Machines** holds presets that each read a part of the music no preset read before (see *Song
 Machines*), and since v50 the last group, **Modular**, holds patches of two modules - plain shapes cloned and moved
 by the song, and a screen a shader draws the song on - and remixes of favourites with screen effects (see
@@ -428,28 +427,28 @@ by the song, and a screen a shader draws the song on - and remixes of favourites
   brought (one you picked yourself stays). Any other set brings the house stage back.
 - v26's twenty presets were all rebuilt: Pixel Melt, Ember Corridor, Wormhole and Aurora are gone, Manga Impact and
   Halftone Print became Warp Manga and Speed Print, and the other fourteen kept their names with new insides.
-- v28 (your review): Twist Frames, Hex Sun, Spark Orb and Storm Rings are gone; Monitor Room is just its cube
+- v28 (the review): Twist Frames, Hex Sun, Spark Orb and Storm Rings are gone; Monitor Room is just its cube
   (**Kaleidoscope Cube**), Temple Hall just its floor (**Temple Floor**), the old Blood Moon is **Paleblood Skyline**
   and **Blood Moon** is the moon alone; eleven Ducky 3D presets are new. 32 in all.
-- v29 (your review, round 2): twelve more - six tunnels, Glitch Grid, Glitch Wall, Glitch Tunnel and Data Bloom (Ducky
-  3D), Menger Lantern and Gyroid Core (CGMatter); Glitch Panels and Core Ring changed as you asked. 44 in all. Every
+- v29 (review round 2): twelve more - six tunnels, Glitch Grid, Glitch Wall, Glitch Tunnel and Data Bloom (Ducky
+  3D), Menger Lantern and Gyroid Core (CGMatter); Glitch Panels and Core Ring changed as the review asked. 44 in all. Every
   preset now starts from the house camera's settings, so a setting the last one changed (the Core Ring's camera high
   above, without punch or zoom) doesn't stay behind.
-- v30 (your review, round 3): twenty-two more - seventeen variations your notes asked for, each listed right after
+- v30 (review round 3): twenty-two more - seventeen variations the review notes asked for, each listed right after
   the preset the note was on, and five on three new Looks from Ducky 3D's tutorials (HUD Tunnel, HUD Tunnel Open,
-  Cable Bundle, Cable Wave, Isoline Terrain); Core Ring and Streak Tunnel changed as you asked. 66 in all.
-- v31 (your review, round 4): ten more - eight your notes asked for, each listed right after the preset the
+  Cable Bundle, Cable Wave, Isoline Terrain); Core Ring and Streak Tunnel changed as the review asked. 66 in all.
+- v31 (review round 4): ten more - eight the review notes asked for, each listed right after the preset the
   note was on (Lattice Twist, Hyperspace Storm, Ring Corners, Ring Loop, Ring Fog, HUD Fly-Through, Isoline Tunnel,
   Isoline Canyon), and Wavy Tiles and Tile Surge on a new Look from another of Ducky 3D's tutorials; Glitch Warp,
   Greeble Shift and Hyperspace Ember gone; Cable Bundle, Cable Wave, HUD Tunnel, HUD Tunnel Open, Isoline Terrain,
-  Data Wisp and Greeble Pulse changed as you asked. 73 in all.
-- v32 (your review, round 5): twenty-four more - twenty your notes asked for, each listed right after the preset the
+  Data Wisp and Greeble Pulse changed as the review asked. 73 in all.
+- v32 (review round 5): twenty-four more - twenty the review notes asked for, each listed right after the preset the
   note was on (Tile Haze, Tile Fog, Tile Clouds; Storm Data, Storm Bolts, Storm Neon; Wisp Ember, Wisp Violet, Wisp
   Cloud; Lattice Coil, Lattice Ember, Lattice Isolines; HUD Gates, HUD Clouds, Fibre HUD; Isoline Dunes, Peaks and
   Ember; Isoline Vortex, Isoline Gates), and Crackle Plates, Crackle Ice, Shard Rings and Shard Clouds on two new
   Looks from his tutorials; HUD Fly-Through gone; Greeble Pulse, Isoline Canyon, Ring Corners, Ring Loop, Wavy Tiles,
-  Tile Surge and Hyperspace Storm changed as you asked. 96 in all.
-- v33 (your review, round 6, and the night's batch): thirty-four more - the variants your notes asked for (Bone
+  Tile Surge and Hyperspace Storm changed as the review asked. 96 in all.
+- v33 (review round 6, and the night's batch): thirty-four more - the variants the review notes asked for (Bone
   Tunnel, Cloud Tunnel, HUD Cylinder after Ring Corners; Contour Shards, City, Rings, Lattice, Hex and Bolts after
   the Isoline Canyon's kin; Storm HUD, Glitch, Impact and Kaleido after Hyperspace Storm; Alien Body after Lattice
   Isolines), **wo1fs** as an artist (Field Cage, Steel Storm, Cyanide Coil, Red Cut, Dead Channel, Steel Kaleido,
@@ -457,31 +456,31 @@ by the song, and a screen a shader draws the song on - and remixes of favourites
   Plasma Bridge, Ember Arc, Corona Burst, Ember Corona, Ice Vortex; Lightning Tree, Storm Tree, Ice Bloom; Impact
   Burst, Impact Cyan, Warp Impact); HUD Gates, Crackle Ice, Shard Rings, Storm Neon and Wisp Ember gone; HUD Clouds,
   Storm Bolts, Storm Data, Tile Fog, Tile Haze, Lattice Ember, Isoline Peaks, Isoline Ember, Shard Clouds, Fibre
-  HUD, Greeble Pulse, Isoline Gates and Crackle Plates changed as you asked; and nineteen more in a second batch -
+  HUD, Greeble Pulse, Isoline Gates and Crackle Plates changed as the review asked; and nineteen more in a second batch -
   wo1fs' Glyph Street, Glyph Canyon, TV Wall, Scope Wall, Found Tape, Surveillance, Visual Mix, The Eye and Blood
   Signal; Gold Beam, Blue Wisps, Red Pulse (Iago Mota); Melt Down, Rising Heat, Sideways Glitch (Bad Normals); Fibre
   Eye, Ember Eye (MTR Animation); Red Room, Broadcast Warp (TheMathewFlames). 144 in all.
-- v34 (your review, round 7): twenty-six more - the variants your notes asked for (Melt Down HUD, Melt Down Scope,
+- v34 (review round 7): twenty-six more - the variants the review notes asked for (Melt Down HUD, Melt Down Scope,
   Domes Radar, Sphere HUD, Blaster HUD, Blaster Amber; Corona Tunnel, Corona Warp, Corona Spiral, Ember Smoke; Impact
   Greeble, Impact Hex, Impact HUD; Real Eye, Blue Eye, Bloodshot; Glyph Corners; Shock Kaleido, Hex Kaleido, Corona
   Kaleido, Lightning Kaleido; Mix Rings, Mix Hex, Mix Lattice) and Radar and Amber Radar on a new Look; Rising Heat,
   Sideways Glitch, Red Pulse, Ember Arc, Broadcast Warp and Storm Tree gone; Bone Tunnel, Red Cut, Lightning Tree,
   Plasma Bridge, Door Hall, Surveillance, Found Tape, Contour City, Contour Rings, TV Wall and Scope Wall changed as
-  you asked. 164 in all.
-- v35 (your review, round 8): nineteen more - Impact Lattice (in place of Impact Greeble), Lightning Clouds, Four Doors
-  and Tape Corners from your notes, and fifteen from the artists with the fewest presets on seven new Looks: Wire
+  the review asked. 164 in all.
+- v35 (review round 8): nineteen more - Impact Lattice (in place of Impact Greeble), Lightning Clouds, Four Doors
+  and Tape Corners from the review notes, and fifteen from the artists with the fewest presets on seven new Looks: Wire
   Tesseract, Nested Tesseracts, Fusion Core, Ice Core (Neb Motion); Light Tunnel, Amber Tunnel, Wire Abstract
   (Cinematic Cookie); G6 Cathedral, Gold Cathedral (Eduard_ov); Industrial Shaft, Emergency Shaft (Max Hay); Dungeon
   Walk, Spirit Torches (XVNI); Hologram Globe, Alert Globe (CGMatter). Steel Kaleido, Amber Blaster, Ember Smoke and
-  Amber Radar gone; Contour City, Lightning, Door Hall, Found Tape, Red Cut, Bloodshot and Scope Wall changed as you
+  Amber Radar gone; Contour City, Lightning, Door Hall, Found Tape, Red Cut, Bloodshot and Scope Wall changed as the review
   asked. 178 in all.
-- v36 (your review, round 9): thirty-four more - Bloodshot Raw, Winding Tunnel, Tesseract Green CRT, Tesseract Blue
-  CRT and Tesseract HUD Tunnel from your notes, and the fourteen shots you sent from Cinematic Cookie's page with
+- v36 (review round 9): thirty-four more - Bloodshot Raw, Winding Tunnel, Tesseract Green CRT, Tesseract Blue
+  CRT and Tesseract HUD Tunnel from the review notes, and the fourteen shots picked from Cinematic Cookie's page with
   variants, on eleven new Looks: Memory Smear, Crumbling Memory; Memory Sea, Low Pass, Cold Rooms; Memory Scatter,
   Light Rays; Light Burst, Golden Burst; Line World, Twisted Room, Wireframe Neon; Point Cloud Scan, Rising Scan; Wire
   Panorama, Lens Wires, Fisheye Wires, Streak Lens; Moon Surface, Earthrise, Red Dust; Volumetric Sky, Sun Raised,
   Night Sky; Projection Paint, Painted Night; Particle Vortex, Cyan Galaxy; Hyperspace Tunnel. Fusion Core gone;
-  Lightning, Lightning Clouds, Bloodshot, Four Doors and Tape Corners changed as you asked. 211 in all.
+  Lightning, Lightning Clouds, Bloodshot, Four Doors and Tape Corners changed as the review asked. 211 in all.
 
 ### Picking by picture: the gallery (v31)
 
@@ -537,7 +536,7 @@ turn the whole picture; a control that tested quiet in a preset is folded away u
 
 ### One technique each (v28)
 
-Your note on Shock Corona and Vortex Ring ("more like this where it takes the effect and binds it to the music") is
+The review note on Shock Corona and Vortex Ring ("more like this where it takes the effect and binds it to the music") is
 the rule for Ducky 3D's presets since v28: each is one of his techniques alone in his own light - no set round it, no
 second visualizer, no Visualizer Effects, no Visual FX - with the song wired into the technique itself, so what moves
 is the technique: the Spiky Ball's spikes shoot out on the kick, the Circuit Board's data races out of the chip on
@@ -568,7 +567,7 @@ the beat; counted apart, its dots follow the hats at 0.82, its squares the snare
 
 ### The light down the tunnel, the light from within (v29)
 
-Your notes on Cable Throat ("can u do more similar to it in the sense that the audio drives the light down the
+The review notes on Cable Throat ("can u do more similar to it in the sense that the audio drives the light down the
 tunnel?") and Core Bloom ("this one is amazing") made this round. The six new tunnels work like the Cable Throat's
 cables: the song is a **delay line** along the tunnel - the light *d* metres down shows the music of *d* ÷ *Light
 Speed* ago - so every hit is born as light at the front on the frame of the hit and races away into the depth, and
@@ -600,13 +599,13 @@ Glitch Grid 4.49 (4.5), Glitch Wall 5.99 (6) and Glitch Tunnel 4.49 (4.5), 90 % 
 of it (in v28 they surged on each beat). The Core Ring's camera now turns at most 0.04° a frame (0.9° a second; up
 to 2.4° a frame in v28).
 
-### Your round-3 notes, and three more of his tutorials (v30)
+### Round-3 review notes, and three more of his tutorials (v30)
 
-Every note you left in round 3 became a variation of the preset it was on (listed right after it) or a fix, and
+Every note left in review round 3 became a variation of the preset it was on (listed right after it) or a fix, and
 three more of Ducky 3D's tutorials became new Looks with the music driving the light through them. Measured on the
-Skrillex song (`tests/bl_v30.py`, the same on your Mac and in the cloud):
+Skrillex song (`tests/bl_v30.py`, the same on a Mac and in the cloud):
 
-| Your note on | What came of it | Measured |
+| Review note on | What came of it | Measured |
 |---|---|---|
 | **Gyroid Core**, **Menger Lantern** ("always slowly moving but the beat still drives it") | **Gyroid Drift**, **Menger Drift**: a steady turn whatever the music (**Drift**, turns a minute) and the axis slowly wandering (**Tumble**), the beat's turns and lurches on top | 9.00° and 7.20° a second with only the drift (9.00 and 7.20 set); every frame of the quiet before the drop moving |
 | **Data Bloom** ("strands a bit thinner ... move naturally regardless of beat ... more smooth") | **Data Drift**, **Data Wisp**: **Fibre Width** (0.45, 0.3), **Sway** and **Sway Speed** (a slow current through the strands, most at their tips), the drift and tumble, and **Smooth Push** (the kick's push eased over four frames either side of the hit) | the strands 45 % of the Data Bloom's surface; their tips moving 1.6 mm a frame on their own; 12 times less jerk with Smooth Push |
@@ -627,15 +626,15 @@ The three new Looks (below) are delay lines like the v29 tunnels:
 | **Cable Bundle**, **Cable Wave** | a dash of light racing down the glass cables on every hit's attack (half of them carry the kick's, half the snare's), a bulge travelling down the bundle with it on every kick | the dash at the start on the kick's attack (r 0.96), 7 m along 12 frames later (12.0, r 0.98); the bulge r 0.93, travelling with its light (r 1.00) |
 | **Isoline Terrain** | the land is the song: each stretch carries a moment, the music still to come ahead as ridges arriving under you as they play, the front flashing on the hits | what is 12 m ahead arrives under the front 48 frames later (r 0.985); the front flashing on the hits (r 0.72) |
 
-### Your round-4 notes, and another of his tutorials (v31)
+### Round-4 review notes, and another of his tutorials (v31)
 
-Every note you left in round 4 became a fix to the preset it was on or a variant listed right after it, and one more
+Every note left in review round 4 became a fix to the preset it was on or a variant listed right after it, and one more
 of Ducky 3D's tutorials became a new Look. Round 4 also taught a rule for these delay lines: light born off the edge
 of the frame reaches you late, so it reads as off the beat. The fixes start the light where you can see it (**Light
 From**) or add a pulse that lands on the frame of the hit everywhere at once. Measured on the Skrillex song
-(`tests/bl_v31.py`, the same on your Mac and in the cloud):
+(`tests/bl_v31.py`, the same on a Mac and in the cloud):
 
-| Your note on | What came of it | Measured |
+| Review note on | What came of it | Measured |
 |---|---|---|
 | **Cable Bundle** ("some of the parts look a bit sharp ... a bit off from the beat") | smoother: 400 points a cable (220 before), 10 sides a cable (6), the kick's bulge eased over three frames (**Bulge Soft**); its light born 7 m along the cables, at the edge of the frame (**Light From**), so each dash and its bulge appear on the hit; Cable Wave the same | the sharpest bend 0.0161 (0.0499 unsoftened); the light in view up +0.035 on the hit's frame (born off-frame: ±0.001 then, its peak 12 frames late) |
 | **HUD Tunnel Open** ("ensure its on beat") | every wall in sight lit by the same moment, the hit's (**Light From** 40 m; HUD Tunnel 24 m), only the far walls in the haze trailing it | the hit's spread over the walls within 40 m: 0.0000 (and 24 m for HUD Tunnel) |
@@ -647,7 +646,7 @@ From**) or add a pulse that lands on the frame of the hit everywhere at once. Me
 | **Lattice Ice** ("all the mesh twist with the beat ... fog") | **Lattice Twist**: the whole tunnel wrung one way on a beat and back on the next (**Beat Twist**, **Kick Twist**, **Twist Ease**), in pale fog | the far end −30.0° on one beat, +20.9° on the next |
 | **Hyperspace Clouds** ("dark and moody like on earth and the beams are sort of like lightning") | **Hyperspace Storm**: dark storm clouds lit from inside by three lightning lights (kick, snare, kick), jagged bolts among the streaks struck anew on every kick (**Bolts**, **Jag**, **Bolt Flash**) | 3 lightning lights; the bolts up to 0.54 m off the streaks' lines |
 | **Ring Rush** ("faster and has corners that turn at 90° ... a full cube loop ... clouds/fog") | **Ring Corners** (round a square loop, a sharp 90° corner after every straight), **Ring Loop** (the same on end: up, over, down and back), **Ring Fog** (through banks of mist lit by the rings) | mid-corner the rings 26.9 m off the line on the turn's side (3.0 m the other) |
-| **Glitch Warp**, **Greeble Shift**, **Hyperspace Ember** | gone, as you said | |
+| **Glitch Warp**, **Greeble Shift**, **Hyperspace Ember** | gone, as the review asked | |
 
 The new Look, from another of his tutorials:
 
@@ -657,13 +656,13 @@ The new Look, from another of his tutorials:
 
 Each costs 3 to 17 ms a frame on the Mac (the Cable Bundle the most) and builds in under 0.05 s.
 
-### Your round-5 notes, the fusions, and two more of his tutorials (v32)
+### Round-5 review notes, the fusions, and two more of his tutorials (v32)
 
 Every note of round 5 became a fix to its preset or presets listed right after it; where a note asked to fuse two
 looks ("fuse this cable style with the hud style", "intertwine this with the crt terrain", "fuse more presets like
 this") the fusion is a Look of its own with both visualizers in it. Measured on the Skrillex song (`tests/bl_v32.py`):
 
-| Your note on | What came of it | Measured |
+| Review note on | What came of it | Measured |
 |---|---|---|
 | **Greeble Pulse** ("remove the glowing ... cubes and sort of redo the lighting") | no glowing windows at all (none lit, none on the hit or in the drop), dark grey metal, lit by the tunnel's own lights, brighter | windows 0 / 0 / 0 |
 | **Isoline Canyon** ("move the very bottom most layer of the repeating cubes and then just have the terrain") | the dotted floor under the land gone (**Floor** 0) | 0 floor elements |
@@ -684,12 +683,12 @@ The two new Looks, from his tutorials:
 | **Crackle Plates**, **Crackle Ice** | his crackle plates (NOsImPUo1Vk), made by the shader alone: a plain of dark metal plates with bevelled seams, some filled with brick, flown round low under one cool light; the seams glow orange round the middle (ice blue on Crackle Ice), breathing with the bass, each seam shining with its band; every hit sends a ring of light out through the seams from the middle and flashes a new few plates | the ring brightest 0.8 m out 2 frames after the hit, 4.2 m 6 frames later |
 | **Shard Rings**, **Shard Clouds** | his shattered ring orbit (KyTXFZGgtDM): three concentric rings of dark metal tube, stacked three high, broken away at random into shards, flown round between the inner and the middle ring on a 14 mm lens, a blue light ahead and a red one behind; each ring clicks round on the beat its own way, every hit pushes the shards out and flashes a new few; Shard Clouds in a storm cloud | 61 % of each tube left (Keep 0.6); the kick pushes the shards 0.30 m out and lights 15 % of them (5 % between hits) |
 
-### Your round-6 notes, the variants, wo1fs, and more of the artists' tutorials (v33)
+### Round-6 review notes, the variants, wo1fs, and more of the artists' tutorials (v33)
 
 Every note of round 6 became a fix to its preset or a variant listed right after it; the variants that needed a
 visualizer or a surface of their own are new Looks. Measured on All Is Fair (`tests/bl_v33.py`, 90 checks):
 
-| Your note on | What came of it | Measured |
+| Review note on | What came of it | Measured |
 |---|---|---|
 | **HUD Clouds**, **Storm Bolts**, **Storm Data** ("can we crank up the clouds a lot") | all of the air cloud, in banks twice as big and lit brighter from inside, dark gaps kept between them so they keep their shape | HUD Clouds: cover 0.58, glow 0.12; the storms: air 0.16, glow 0.20 |
 | **Tile Fog**, **Tile Haze** ("crank up the fog / the haze a lot") | four and three times as thick, and glowing of their own (a grey-blue fog in slow banks, a soft blue haze), brighter on the kick - an emitter doesn't light the air in EEVEE, so the air has to | fog 0.09, haze 0.04 |
@@ -706,7 +705,7 @@ visualizer or a surface of their own are new Looks. Measured on All Is Fair (`te
 | **Lattice Isolines** ("the inside of an organic alien body ... clouds and fog ... organ colours but alien") | **Alien Body**: the webs wet pink flesh glowing from within (the lattice surface's new *Metallic*, *Flesh* and *Wet Coat*), the wire a bile-green nerve, the land rose and violet veins with green tips, in a warm red mist with drifting crimson cloud | |
 | HUD Gates, Crackle Ice, Shard Rings, Storm Neon, Wisp Ember | gone | |
 
-**wo1fs** (your channel; from the hand-off on the Desktop - their themes, style bible and scene plates, read only):
+**wo1fs** (the author's own channel; from their hand-off - their themes, style bible and scene plates, read only):
 the look in numbers (dark, dull, dead: one cold tint or only the reds, a tube filmed by a camera - about 190 scan lines,
 a grey grille, round grain, the exposure breathing - glitches as punctuation on the hits) as five Visual FX chains,
 their light as a rig, two of their places as Looks:
@@ -756,12 +755,12 @@ the music bound to the effect itself). Measured on All Is Fair (`tests/bl_v33b.p
 | **Fibre Eye**, **Ember Eye** | **Fibre Eye** (MTR Animation) | his fibre eye: an iris of hundreds of glowing fibres from the pupil to the rim, each its band round the iris; the pupil opening on every kick and with the bass; every hit a ring of light running out through the fibres; the eye looking round in jumps on the beat; its wet white veined (the ember eye: black rock, gold veins flaring on the kick) | the pupil 0.26 m on a kick, 0.20 m between; a hit's ring 0.26 m then 0.47 m off the middle |
 | **Red Room**, **Broadcast Warp** | Impact Burst, Warp Tunnel | TheMathewFlames' red room (a duotone of near black and blood red with grain, impact frames on the drop's downbeats) and broadcast CRT (colour bleed, an RGB split on the snare, grille and scan lines, a bulge, a flicker on the hats) as Visual FX | |
 
-### Your round-7 notes, the variants, and two new Looks (v34)
+### Round-7 review notes, the variants, and two new Looks (v34)
 
-Every note of round 7 became a fix to its preset or a variant listed after the presets of its artist; the six you
+Every note of round 7 became a fix to its preset or a variant listed after the presets of its artist; the six the review
 dropped are gone. Measured on All Is Fair (`tests/bl_v34.py`):
 
-| Your note on | What came of it | Measured |
+| Review note on | What came of it | Measured |
 |---|---|---|
 | **Bone Tunnel** ("more like a dirt hole under the earth rather than an edm tunnel ... the movements/turns a bit more randomized") | a narrow burrow (2 m) with no rings of light: its walls dug lumpy (**Lumps**, **Lump Size**), wandering left, right, up and down at random as you crawl it - never the same bend twice (**Wander**, **Wander Length**, **Wander Up**: the tunnel's middle a noise along it, seen from where you are, so you always look down it and the bends sweep toward you) - roots hanging from its roof and swaying on the bass (**Roots**, **Root Length**), bone piles on its floor, the cracks in the earth glowing ember as the hits race down them, the hole shaken on the kick (**Quake**), a lurch forward on every beat, a torch riding with you flickering on the kick | its middle 5.2 m off the line at the far end, 0.2 m near you; the walls' radius varies by 0.10 m round a ring; the far end moves 6.2 m in two seconds |
 | **Red Cut** ("less led lights ... more grungy") and **Red Cut** with the Drum Cam ("remove the red rings and just have the red effects on the tube") | the burrow without the rings: grey earth, roots and bone piles, only the cracks bleeding red as the hits run down them, its corners on the bar kept | |
@@ -772,9 +771,9 @@ dropped are gone. Measured on All Is Fair (`tests/bl_v34.py`):
 | **TV Wall**, **Scope Wall** ("some camera movement to induce perspective") | the camera swinging across the wall over eight bars, a little sway and a push on the kick | it moves 1.8 m over eight seconds |
 | Rising Heat, Sideways Glitch, Red Pulse, Ember Arc, Broadcast Warp, Storm Tree | gone (CRT Broadcast stays a Visual FX chain) | |
 
-The variants your notes asked for:
+The variants the review notes asked for:
 
-| Preset | From your note on | What it is |
+| Preset | From the review note on | What it is |
 |---|---|---|
 | **Melt Down HUD**, **Melt Down Scope** | Melt Down ("a green crt look as if its an old HUD display ... multiple variations") | the pixel sort on **Green HUD CRT** (a new chain: mono green phosphor in a few levels on a curved tube, the outlines glowing on the kick, every line showing); close in on **wo1fs Dead Terminal** |
 | **Domes Radar**, **Sphere HUD** | Shock Domes, Shock Sphere (the same) | the domes seen from straight above as an old radar - rings of phosphor swelling out of the core on every kick; the spheres on the green HUD |
@@ -788,12 +787,12 @@ The variants your notes asked for:
 | **Shock Kaleido**, **Hex Kaleido**, **Corona Kaleido**, **Lightning Kaleido** | Steel Kaleido ("Kaleido effects with other artists presets") | wo1fs' mirror sections on anyone's colours: **Kaleido Tube** (eight wedges snapping round on the snare, on a tube) and **Kaleido Six** (six wedges turning slowly, split into its colours on the snare) |
 | **Mix Rings**, **Mix Hex**, **Mix Lattice** | Visual Mix ("try this effect on other tunnel like presets") | wo1fs Visual Mix on Ring Corners, the hex tunnel and the lattice |
 
-### Your round-8 notes, the variants, and the artists studied least (v35)
+### Round-8 review notes, the variants, and the artists studied least (v35)
 
-Every note of round 8 became a fix to its preset or a variant listed after the presets of its artist; the four you
+Every note of round 8 became a fix to its preset or a variant listed after the presets of its artist; the four the review
 dropped are gone. Measured on All Is Fair (`tests/bl_v35.py`):
 
-| Your note on | What came of it | Measured |
+| Review note on | What came of it | Measured |
 |---|---|---|
 | **Contour City** ("some sort of floor that is reflecting the light, can we remove that floor?") | the tube open underneath: the Greeble Tube's new **Floor** (1 as before, 0 for none) takes the flat floor under the blocks away, so nothing below them catches the light | the floor's 128 faces gone, every one of them facing up |
 | **Impact Greeble** ("change it from the blue blocks to another preset") | **Impact Lattice**: the hot-pink toon star and its ink rings punched out on every kick inside Ducky 3D's lattice twist tunnel, wrung round you one way on a beat and back on the next in a cold fog | |
@@ -805,9 +804,9 @@ dropped are gone. Measured on All Is Fair (`tests/bl_v35.py`):
 | **Scope Wall** ("all the TVs playing some sort of audio inspector ... only do a few with static noise and do the regular static noise") | the sets show audio inspectors (the TV Wall's new **Spectrum**, **Meters**, **Waterfall** and **Phase** shares): a spectrum analyser of 24 bars with falling peak holds, LED meters for the kick, snare, bass and mix, a scrolling spectrogram, a stereo goniometer, and the scope; only two of the 24 sets with static, and the static fine grain now (the blocks gone) | of the 24 sets: spectrum, meters, waterfall, phase and scope; 2 with static |
 | Steel Kaleido, Amber Blaster, Ember Smoke, Amber Radar | gone | |
 
-The variants your notes asked for:
+The variants the review notes asked for:
 
-| Preset | From your note on | What it is |
+| Preset | From the review note on | What it is |
 |---|---|---|
 | **Lightning Clouds** | Lightning ("adding them into clouds that we are flying through and the more or less show up on the sides") | the Lightning Tree's **Scatter**: each strike out to one side somewhere ahead, leaning over as it runs (**Scatter Width**, **Scatter Depth**, **Scatter Height**, **Lean**), in dark banks of cloud streaming toward you, the cloud round each bolt lit on the hit (the bolts from 11.9 m to the left to 9.1 m to the right) |
 | **Four Doors** | Found Tape ("the same door we are going into on all 4 corners") | the tape mirrored into the four corners of the frame, every other copy flipped so they meet face to face (the **Tile** effect's new **Mirror**; the **wo1fs Four Doors** chain) |
@@ -826,12 +825,12 @@ The artists studied least, on seven new Looks (each reads the song like the othe
 | **Dungeon Walk**, **Spirit Torches** | XVNI | his DUNGEON on a new Look, **Dungeon**: a torch-lit corridor of stone blocks under a barrel vault, arch ribs across it, a wet flagstone floor mirroring the flames, walked a step a beat with the head bobbing; the torches flickering with their bands and flaring one after another as a hit runs down the corridor, lighting the stone round them; teal spirit fire in the second; his dither (a new chain, **XVNI Dither**) (0.74 m in the first half of a beat, 0.20 in the second; the head bobbing 3 cm; each torch shows the hits of its distance / 18 m/s ago (1.00)) |
 | **Hologram Globe**, **Alert Globe** | CGMatter | his hologram network globe on a new Look, **Hologram Globe**: a boiling sphere of nodes, each its band and pushed out as it gets loud, a share of the edges drawn and re-rolled on every beat, dashed HUD rings turning round it, a faint shell of latitude and longitude, every beat a scan sweeping up it as bright as the kick; red alert on a gritty tube (3000 points of network through a beat, 2859 after the next; a scan from -0.66 m to -0.05 m in three frames) |
 
-### Your round-9 notes, the variants, and Cinematic Cookie's shots (v36)
+### Round-9 review notes, the variants, and Cinematic Cookie's shots (v36)
 
 Every note of round 9 became a fix to its preset or a variant listed after the presets of its artist; Fusion Core is
 gone (its Look stays). Measured on All Is Fair (`tests/bl_v36.py`):
 
-| Your note on | What came of it | Measured |
+| Review note on | What came of it | Measured |
 |---|---|---|
 | **Lightning** ("a cloud preset ... like a realistic thick storm cloud ... can we test that one out") | it was Neb Motion's storm cloud (his cloud_storm and Lightning cloud flight - EEVEE, so no Cycles needed): his bank of 4D noise thresholded into separate masses, stacked in height, the tops heaved up and down, thick and lit only by the lights; the bolts now come out of its base, the cloud round each bolt's top lit from within as it strikes, the sheet lightning flaring deeper in, a cold moon silvering it between the strikes (the rig's new **storm**, **moon** and **strike light**; EEVEE's volumes finer while it is on) | tile 4, 96 samples, volume shadows on; put back (8, 64) when the storm goes |
 | **Lightning Clouds** ("use the clouds i referenced ... and blend the lightning more into the clouds") | flown through the same storm bank along a channel kept clear for the camera (wandering a little ahead), the bolts out to the sides half hidden in the cloud, a light at each fresh bolt lighting the cloud round it from within and flickering with its return strokes (the Lightning Tree's new **Strike Light**, **Light At**) | no strike light in a quiet stretch; 2 just after a lone kick |
@@ -840,9 +839,9 @@ gone (its Look stays). Measured on All Is Fair (`tests/bl_v36.py`):
 | **Tape Corners** ("the speed on the corner changes be a bit smoother or faster") | one even speed into, round and out of every corner (the Door Hall's new **Even Turns**: a turn takes as long as its arc at the straights' speed - no surge), and half as fast again (0.75 bays a beat), the corners a little tighter | 1.96 beats a turn at 2.4 m a beat; the nearest bulb comes at you at 2.19 - 2.45 m a beat all the way (5 - 95 %) |
 | Fusion Core | gone (Ice Core and the Look stay) | |
 
-The variants your notes asked for:
+The variants the review notes asked for:
 
-| Preset | From your note on | What it is |
+| Preset | From the review note on | What it is |
 |---|---|---|
 | **Winding Tunnel** | Light Tunnel ("a variant of this thats a moving tunnel, having right turns and ups/downs") | the hair tunnel bent along a path that swings away to the sides and rises and falls as you race down it, the view turning with it (the Hair Tunnel's new **Wind**, **Turn**, **Rise**, **Wavelength**) (20 - 40 m ahead it swings up to 16.6 m off the straight line; the straight one 0.1 m) |
 | **Tesseract Green CRT**, **Tesseract Blue CRT** | Wire Tesseract ("the green crt and blue crt look") | the wire tesseract on the old green HUD tube and on the muted blue one |
@@ -852,7 +851,7 @@ Cinematic Cookie's shots, one preset each, on eleven new Looks (each reads the s
 render time - the two still fields too slow to work out every frame, the memory photo and the moon's craters, are
 baked once into images packed in the file):
 
-| Your shot | Preset (and its variants) | What it is |
+| Shot | Preset (and its variants) | What it is |
 |---|---|---|
 | Memory Smear | **Memory Smear** (Crumbling Memory) | his FRAGMENTS memory (3:49): a family photo - a figure in a garden, a grey roof, an orange post - pushed out along its depth and filmed from just above its projector so every pixel hangs down as a streak; the bass lifts the camera and pulls the memory apart, the kick pulls the curtains, the snare crumbles a share into drifting points |
 | Memory Sea | **Memory Sea** (Low Pass, Cold Rooms) | his aerial (6:31): a sea of tiny open-top rooms seen from high above, each lit by its own lamp, each room its band, every hit a ring of lamps spreading out across it |
@@ -867,7 +866,7 @@ baked once into images packed in the file):
 | Abstract Light Tunnel | **Hyperspace Tunnel** | his light tunnel as his render has it: thick slate-blue feathers of hair (the Hair Tunnel's new **Feathers**) packed down the tube, a few tipped pale blue, lit grey by the white disc at the end |
 | Particle Vortex | **Particle Vortex** (Cyan Galaxy) | his THOUGHT EXPERIENCE pinwheel: seven hooked ribbon blades glowing white to violet in a ball of hollow triangles, each blade as long as its band, the spin stepping on the beat, the confetti thrown out on the kick |
 
-### Your round-10 notes, the extras, and Bad Normals' shots (v37)
+### Round-10 review notes, the extras, and Bad Normals' shots (v37)
 
 Every note of round 10 became a change to its preset or new presets listed after the others of its artist; seven
 presets are gone (Memory Sea, Cold Rooms, Red Dust, Projection Paint, Painted Night, Particle Vortex, Cyan Galaxy - their
@@ -881,7 +880,7 @@ the Julia half white, half in its black folds; the monkey wholly itself at Morph
 1.90 m wide on a loud frame, 1.52 quiet; every new and changed preset built in 0.01 - 0.52 s (Particle Orb the slowest)
 and its geometry worked out in 0.001 - 0.087 s a frame (Morph Anything the slowest; the 4D Julia 0.043).
 
-| Your note on | What came of it |
+| Review note on | What came of it |
 |---|---|
 | **Point Cloud Scan** ("make the particles smaller ... drag any obj/3d mesh to use this effect on?") | the dots half the size, ninety thousand of them; and **any 3D model of yours**: drop an OBJ, FBX, glTF / GLB, STL, PLY, USD or Alembic file on the viewport (or **Load a 3D Model...** under the Look's **Your Object**) and it becomes the scan - its meshes merged, fitted into the shot, every dot the colour of the model where it sits (its colour attribute, else its material's picture at its UVs, else its material's colour). The model is kept out of the scene: only the scan shows it. The clear button puts the bust back |
 | **Lightning** ("just have light in the clouds no bolts or particles") | **Lightning in the Clouds**: no bolts, no floating dust - only the light flashing inside the storm cloud where each bolt would have struck, somewhere new each time (a new Look, **Cloud Light**: the Lightning Tree with its new **Bolts** switch off) |
@@ -900,7 +899,7 @@ and its geometry worked out in 0.001 - 0.087 s a frame (Morph Anything the slowe
 Bad Normals' shots, one preset each (and each card of the two card shots), on eleven new Looks; every one reads the song
 like the others and nothing runs at render time (his helper meshes - Suzanne, a hand - and his poster are made once):
 
-| Your shot | Preset | What it is |
+| Shot | Preset | What it is |
 |---|---|---|
 | Morph anything into anything | **Morph Anything** (Look **SDF Morph**) | Suzanne melting into a raised hand and back every four bars through their distance fields (his growth fields and smooth weld), his marble on the hand and bronze on the monkey, puffed by the kick, wobbled by the bass; **Shape A** / **Shape B** take any objects |
 | Symbiote tentacles | **Symbiote** (Look **Symbiote**) | glossy black goo reaching from a clay cube to a clay Suzanne, thrown out on the kick, writhing on the bass, twitching on the snare; **From** / **To** any objects |
@@ -922,16 +921,16 @@ picture loaded with its button. Both are read once, when you load them. A new ri
 **Studio Lights** (the view transform each piece wants - Filmic, AgX or Khronos PBR Neutral - its world, its soft area
 lights), and a light from the world all round for the rigs that ask (**VFX Point Light** and **Studio Lights**' **ambient**: his grey world lighting the 4D Julia as Cycles' does, a studio picture's light on the hand, the shockwave's floor). **238 presets.**
 
-### Your round-11 notes, the variations, and the Instant Dither (v38)
+### Round-11 review notes, the variations, and the Instant Dither (v38)
 
 Every note of round 11 became a change to its preset, or new presets listed after the others of its artist; four
 presets are gone (Glass Flower, Contrails, Line World, Tesseract Tunnel - their Looks stay). The new ones: the
-variations your notes asked for, two new Looks, and twelve of the presets you rated highest over the rounds under the
+variations the review notes asked for, two new Looks, and twelve of the highest-rated presets over the rounds under the
 new **Instant Dither**.
 
 Measured on All Is Fair (`tests/bl_v38.py`, 89 checks): the thumbnail's arm and hand made once in 9.4 s, closed (69 756 faces, no open edges), 2.66 m long; the Fractal Tunnel 226 080 points on tiles 1.5 - 3 m round the camera and 41 m down the way, its tips brighter (0.030 against 0.009 quiet) and grown deeper (1.83 m against 1.17) on a loud frame; the Fractal Sphere all round you, 3.2 - 7.1 m out; the corridor's far walls swinging 14.9 m off the line at a corner; the hologram corridor 103 680 points, open down the middle; Layered Type's bands 5.8 m across and 14.5 m up and down against a 3.2 m frame (5.3 m across on a quiet one); the monkey rosette reaching 2.29 m from its middle, the cut-away copies casting no shadow, a model of yours sized like the monkey; the Symbiote's cube 1.9 m up with the goo between it and the monkey, its arms moving 0.44 m in half a beat; 179 220 streak points on the hand; the pair of eyes 4.6 m across; the storm's tunnel, funnel and eyewall each spinning on a beat driver.
 
-| Your note on | What came of it |
+| Review note on | What came of it |
 |---|---|
 | **Layered Type** ("see if u can mess around more with this one, the thumbnail looks sick") | rebuilt like his frame: 5 over 2 set so close the 2 touches the 5, in a heavy face, sixty-five copies grown round the middle of the pair to far past the frame, so the type wears bands of colour closing in chevrons at the sides, seen from far above with a long lens; every kick a ripple running out through the bands, the bass spreading them. The Look's new **Line Spacing**, **Font** (Arial Black when the Mac has it), **Per Line**, **Bridge** (a bar across the middle under the copies, so no dark seam runs out from where the two lines' letters do not quite meet), **Kick Ripple**, **Ripple Delay**, **Bass Spread** |
 | **Volumetric Shockwave** (the same note) | like his frame: one dome at a time, a new one every two beats as strong as its kick, a bright rim where it meets the ground, on a dark square of its own in the black |
@@ -956,7 +955,7 @@ Measured on All Is Fair (`tests/bl_v38.py`, 89 checks): the thumbnail's arm and 
 | **Wire Panorama** ("a variation in the crt blue") | **Wire Panorama CRT** |
 | **Moonlit Clouds** ("looks the best/most real") | kept as it is; on the CRT and dithered |
 
-**The Instant Dither** (Visual FX, Retro): Krysidian's Instant Dither, rebuilt independently from your skill as one of
+**The Instant Dither** (Visual FX, Retro): Krysidian's Instant Dither, rebuilt independently from an instant-dither skill as one of
 Mixxer's screen effects - the picture sharpened a touch and cut into blocks (**Pixelate**, in pixels at 1080p), every
 colour channel cut to a few levels (**Color Amount**) with a 4x4 Bayer dither between them, the levels spaced as you see
 them through Mixxer's view, in its own colours or a **Palette** (red-lime-purple, one colour, four handheld greens,
@@ -964,9 +963,9 @@ grey); the kick makes the blocks bigger. Its chains: **Instant Dither**, **Fine 
 **Chunky Dither**, **Dither Palette**, **Handheld Dither**, **Ice Dither**, **Amber Dither**, **Blood Dither**,
 **Mono Dither**, **Dithered Tape**, **Dithered Red Cut**, **Dithered Blue CRT**.
 
-The dithered batch - the presets you rated highest, each as it is with a dither over it, after its artist's others:
+The dithered batch - the highest-rated presets, each as it is with a dither over it, after its artist's others:
 
-| Preset | Made from (your words) | Dither |
+| Preset | Made from (the review's words) | Dither |
 |---|---|---|
 | **Flash Flight Dither** | Flash Flight ("20/10") | Ice |
 | **Moonlit Dither** | Moonlit Clouds ("the best/most real") | Mono |
@@ -983,11 +982,11 @@ The dithered batch - the presets you rated highest, each as it is with a dither 
 
 **262 presets.**
 
-### FX Playlist: another Claude's 85 audio-reactive presets (v39)
+### FX Playlist: a separately made pack of 85 audio-reactive presets (v39)
 
 *The FX Playlist pack is not in the public copy: a build of it has none of these presets, the Fusions or the Fusion Mixes.*
 
-Another Claude rebuilt 148 YouTube VFX tutorials as Blender 5.2 presets, **FX Playlist Presets 1.15** (on this Mac in
+A separate project rebuilt 148 YouTube VFX tutorials as Blender 5.2 presets, **FX Playlist Presets 1.15** (kept in
 `~/FxPlaylistLab`, its read-me for Mixxer in `handoff/MIXXER_HANDOFF.md`). The 85 of them that are audio-reactive
 became Mixxer presets in v39, 81 since v40 dropped four; v40 added five combos of them and six of the package's
 simulations (*FX Playlist, round 2*, below). They are a group of their own, **FX Playlist**, at the end of the Presets
@@ -1044,16 +1043,16 @@ fraction of a second, and keeps them. If the sound isn't on this Mac, it works t
 
 On **Diluted 2** (50 s, 159 BPM): 119 beats, 143 a minute. These are the kicks, not every beat of the grid. `phase`
 runs from 0 to 25. (Since v40 they are the grid's 123 beats and 31 bars, and `phase` gains 0.66 a second.) Each of the 85 playing its first 30 seconds (960 x 540, with the song), plus a full-HD poster at
-20 s, is on the SSD in `renders/fxp_v39`, and on the review page *FX Playlist Review*.
+20 s, is on an external SSD in `renders/fxp_v39`, and on the review page *FX Playlist Review*.
 
 **The other 63 presets of the package aren't here.** They play their own timeline instead of listening to the music:
 
 - 12 are smoke, fire and liquid simulations that only work with a baked cache. Baked at the package's own
   resolution (64 voxels across for the smoke, 96 and 128 for the two liquids), each takes 5 to 35 s on the M4 Pro and
   20 to 191 MB, except Spooky Smoke at 816 MB (its noise detail): 1.7 GB of data for the 12. On 13 November they were
-  baked and rendered for a look, outside Mixxer, into the SSD's `renders/fxp_sims_DELETE_AFTER_REVIEW` (every file
+  baked and rendered for a look, outside Mixxer, into an external SSD's `renders/fxp_sims_DELETE_AFTER_REVIEW` (every file
   marked `NEEDS-CACHE_`, a folder to delete after the review; 9.2 GB there, because that drive keeps every small
-  file in a 1 MB block). They are in the *Needs a cache* section of the review page. Since v40 the six you kept are
+  file in a 1 MB block). They are in the *Needs a cache* section of the review page. Since v40 the six kept in review are
   Mixxer presets, baked the first time they are used (*FX Playlist, round 2*, below).
 - Some are particle and cloth pieces that only work played from their first frame.
 - 3 are stills.
@@ -1155,11 +1154,11 @@ Measured on the M4 Pro (`tests/bl_v39.py`, 20 checks). Each of the 85 builds in 
 
 **347 presets** (262 of Mixxer's own and the 85 FX Playlist).
 
-### FX Playlist, round 2: on the beat, your changes, five combos, the simulations (v40)
+### FX Playlist, round 2: on the beat, the requested changes, five combos, the simulations (v40)
 
-From your marks on the *FX Playlist Review* page (83 Keep, 4 Change, 10 Drop):
+From the marks on the *FX Playlist Review* page (83 Keep, 4 Change, 10 Drop):
 
-**Every one of them on the beat.** Seven of your notes said "seems off beat" or "out of sync". They had one cause:
+**Every one of them on the beat.** Seven of the review notes said "seems off beat" or "out of sync". They had one cause:
 the package finds its own beats (a rise of the bass) and runs its clock (`phase`) on loudness, so whatever steps on
 that clock (Truchet's turns, the Automaton's ticks, the Cymatics' changes) fell anywhere in the bar. The presets were
 made for a clock of one unit a bar. When the song has a beat grid (eight beats or more), the FX Drive now runs on the
@@ -1175,9 +1174,9 @@ beats and bar lines Mixxer tracks for it (`engine/fxdrive.py`, `grid()`):
 - **Live mode:** once the live tempo has locked on, the beat, clock and kick come from the live beat clock and kick
   hits the same way. The clock goes on from where it was when it locks on (it never steps back).
 
-**The changes you asked for** (`viz/fxp_edits.py`, made to the copies Mixxer brings in, never the package's file):
+**The requested changes** (`viz/fxp_edits.py`, made to the copies Mixxer brings in, never the package's file):
 
-| Preset | Your note | Now |
+| Preset | Review note | Now |
 |---|---|---|
 | **Circuit Pulse** | the circular light, "sync it up with the different path ways" | The ring from the middle is gone. On every beat half of the traces light up in turn, a bright pulse running each from its pad within the beat. |
 | **Flip Wall** | "instead of the white light emiting on beat, can the cubes changes colors on beat" | Every beat each tile takes the next of its colours. The beat's white ring and the sparks' white are gone. Its colours are Signal now (Mono was black, grey and white). |
@@ -1193,7 +1192,7 @@ Automaton, Beat Burst, Cymatics, Scan Hall and Glitch Slices needed nothing but 
 **Fixed:** **Preset Settings** didn't show for the FX Playlist presets (the window only looked for Mixxer's own
 visualizers, and these have none), so their colours and controls couldn't be reached. It shows for all of them now.
 
-**Five combos of your favourites** (`fxp_edits.COMBOS`). The fractal rooms (Gyroid, Pyramid, Apollonian, Sierpinski
+**Five combos of favourite presets** (`fxp_edits.COMBOS`). The fractal rooms (Gyroid, Pyramid, Apollonian, Sierpinski
 and the rest) are raymarched in their own material, from the camera, in the plane's own space. That makes each one a
 window on a world of its own: moved or scaled, it stays true, so one can sit in front of another. Another preset's
 scene comes in beside the main one, its objects placed so the main camera sees them as their own camera did, and its
@@ -1205,9 +1204,9 @@ drivers listen to the main FX Drive.
 | **Gyroid Portal** | The Gyroid swirl, with a round window in the middle into the Pyramid hall (in its own ice colours). The window opens wider on every kick and its rim is lit. |
 | **Julia Window** | Newton's basins, with Julia's field through a window in the middle that breathes on the kicks. |
 | **Crystal Whorl** | The Crystal Glass star in front of the Whorl (pushed back), lit and shaded as it was made. |
-| **Black Hole Hall** | Event Horizon's black hole hanging in the Apollonian's endless hall, in Ice (you weren't keen on the hall's colours). |
+| **Black Hole Hall** | Event Horizon's black hole hanging in the Apollonian's endless hall, in Ice (the hall's own colours weren't liked in review). |
 
-**The six simulations you kept are presets now** (`viz/fxp_sims.py`): **Cryo Tube**, **Dry Ice / Mist**, **Melt**,
+**The six simulations kept in review are presets now** (`viz/fxp_sims.py`): **Cryo Tube**, **Dry Ice / Mist**, **Melt**,
 **Fill a Shape with Smoke**, **Spooky Smoke** and **Coffee Steam**. Each comes in like the other FX Playlist presets
 (the scene whole, its camera, world, light, grade and glow) with its own engine: Cycles on the GPU for five, EEVEE for
 Dry Ice. The engine goes back when you move on.
@@ -1317,13 +1316,13 @@ slowest) and a full-HD poster 0.5 to 7.1 s (median 1.1). The gallery's moving th
 
 **384 presets** (262 of Mixxer's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions).
 
-### Fusion Mixes: your favourites with the Fusions in them (v42)
+### Fusion Mixes: favourite presets with the Fusions in them (v42)
 
-Your message after the Fusions page: "hey these look great- can u make a new batch of presets that mixes some of the
-new techniques with our old presets?" Thirteen new presets in a group of their own, **Fusion Mixes**, after FX
-Playlist Fusions in the Presets panel (ten since v43: see below). Ten are presets you rated highest over the rounds, as they were, with one Fusion's world inside them,
-mostly the Fusions you marked "looks awesome". The other three are Fusions made of geometry, put through the old
-presets' Visual FX that you asked for again and again. In the gallery each one sits with the kind of the preset it is
+This batch mixes some of the Fusions'
+new techniques with the older presets. Thirteen new presets in a group of their own, **Fusion Mixes**, after FX
+Playlist Fusions in the Presets panel (ten since v43: see below). Ten are the highest-rated presets over the rounds, as they were, with one Fusion's world inside them,
+mostly the Fusions marked "looks awesome" in review. The other three are Fusions made of geometry, put through the old
+presets' Visual FX that the reviews asked for again and again. In the gallery each one sits with the kind of the preset it is
 made from (Tunnels, Rings and so on), and its moving thumbnail is in the app like the rest.
 
 - **How a Fusion gets inside an old preset:** a Fusion's picture is worked out by its material from the camera: from
@@ -1354,13 +1353,13 @@ made from (Tunnels, Rings and so on), and its moving thumbnail is in the app lik
 | **Azulejo Dither** | the Fusion Azulejo | - | through the Instant Dither, ice |
 | **Rosette Kaleido** | the Fusion Rosette | - | through wo1fs' kaleidoscope |
 
-**v43, your marks on the Fusion Mixes page:** Cloisonne Ring, Lacquer Corona and Sierra Canyon are gone. **Blocks
+**v43, the marks on the Fusion Mixes page:** Cloisonne Ring, Lacquer Corona and Sierra Canyon are gone. **Blocks
 Corners** ("could we not have the tunnel take the turns and have the tunnel walls be a lot larger so we can see the
 rest of the blocks"): its tunnel runs straight now, three times as wide (9 m out instead of 3), its rings three
 times as far apart and twice as many points round, flown at the same metres a beat, so Blocks' halls show through
-the walls all the way down. The other ten are as they were. The Fusion Blends (below) take your note on the batch.
+the walls all the way down. The other ten are as they were. The Fusion Blends (below) take the review's note on the batch.
 
-**Two Fusions changed** (your marks on the Fusions page):
+**Two Fusions changed** (the marks on the Fusions page):
 - **Quasi** ("can we time the shifts with the drum"): its waves move on half a wavelength on every kick Mixxer hears
   in the song, not on every beat. The FX Drive has a twentieth value for it, **kstep**: the kicks counted, each step
   eased over 0.15 s, so it never jumps. In Diluted 2 the kicks come about twice a beat, so Quasi moves about twice as
@@ -1382,14 +1381,14 @@ a full-HD poster 0.6 to 2.6 s (median 1.4). The gallery's moving thumbnails took
 
 **397 presets** (262 of Mixxer's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 13 Fusion Mixes).
 
-### Fusion Blends: your favourites drawn the Fusions' way (v43)
+### Fusion Blends: favourite presets drawn the Fusions' way (v43)
 
-Your message on the Fusion Mixes: "not my favorite batch as it really is just 2 of the different ones layered on top
-of each other. instead can u try to blend the techniques learned from the 2 rather than just doing the 2 over the top
-of each other?" Ten new presets (twelve since v44) in a group of their own, **Fusion Blends** (since v44 the Song
+The Fusion Mixes were judged to be just two presets layered on top
+of each other, so this batch blends the techniques learned from the two rather than laying one over the top
+of the other. Ten new presets (twelve since v44) in a group of their own, **Fusion Blends** (since v44 the Song
 Machines come after it). Each one is a
 single scene, made the way the Fusions themselves were made (a favourite's motion with a new look): one of the
-presets you rated highest, with its structure, its flight and its music as they were, drawn the way one of the
+highest-rated presets, with its structure, its flight and its music as they were, drawn the way one of the
 Fusions draws its world. Nothing is layered: the tunnel's wall *is* the stained glass, and the canyon *is* the stack
 of paper. The techniques are Mixxer's own now (nine new Surfaces and two new visualizer kinds). Nothing of the
 Fusions' file is used, so a blend builds in a tenth of a second and plays, scrubs and renders like any other preset.
@@ -1398,12 +1397,12 @@ Fusions' file is used, so a blend builds in a tenth of a second and plays, scrub
 |---|---|---|---|
 | **Leaded Corners** | Ring Corners | Leadlight | The solid tunnel round its corners as a leaded stained-glass window. Each pane holds a rosette: a pale medallion, twelve petals in two glasses by turns and a border of deep glass, held in round lead cames. The glass is lit from behind by the music, and every kick and snare is a blaze racing away down it. |
 | **Damask Corners** | Ring Corners | Jacquard | The tunnel woven as a damask. Each ring is a pass of the weft and its spectrum the punched card: where a band is loud the warp floats along the tunnel (the figure, pale gold), and where it is quiet the weft runs round it (the ground, deep violet). A gold weft comes every 36 passes. |
-| **Damask Tunnel** (v44) | Ring Corners, straight | Jacquard | Damask Corners without its turns (your note: "can we do a version without turns"): the same damask tunnel straight ahead. Damask Corners is as it was. |
-| **Azulejo Tunnel** (Azulejo Corners until v44) | Ring Corners, straight | Azulejo | Three walls of cobalt tiles, one inside another: flowers and quatrefoils, overlapping circles, eight-pointed stars. Since v44 (your note: "no turns make grey texture transparent") the tunnel runs straight and the tiles' white ground is see-through, so each wall's painting floats over the walls behind it. Every hit is a burn racing down the tunnel that takes the inner tiles away (Pixel Burn's burn) and lets them grow back. |
+| **Damask Tunnel** (v44) | Ring Corners, straight | Jacquard | Damask Corners without its turns (the review note: "can we do a version without turns"): the same damask tunnel straight ahead. Damask Corners is as it was. |
+| **Azulejo Tunnel** (Azulejo Corners until v44) | Ring Corners, straight | Azulejo | Three walls of cobalt tiles, one inside another: flowers and quatrefoils, overlapping circles, eight-pointed stars. Since v44 (the review note: "no turns make grey texture transparent") the tunnel runs straight and the tiles' white ground is see-through, so each wall's painting floats over the walls behind it. Every hit is a burn racing down the tunnel that takes the inner tiles away (Pixel Burn's burn) and lets them grow back. |
 | **Nautilus Rings** | Ring Rush | Nautilus | The ring tunnel coiled into a logarithmic spiral, every turn half the size of the last, flown down for ever toward a light it never reaches. |
 | **Cloisonne HUD** | HUD Tunnel Open | Cloisonne | The HUD walls worked in cloisonne: gold wires on the grid lines, finer ones bent into wells within wells in the cells, and enamel in five colours glowing with the bands. |
 | **Maki-e Canyon** | Isoline Canyon | Lacquer | The canyon in black lacquer, its contour lines laid in gold dust, thick along each line and thinning between them. Flakes flash on the hits, and the heights are red lacquer. |
-| **Maki-e Corners** (v44) | Isoline Canyon, with Ring Corners' turns | Lacquer | Maki-e Canyon taking Ring Corners' turns (your note: "can we make a version like this that has turns?"): every two bars, on the beat, the canyon whips round a 90-degree corner in two beats. The corner (32 m round) is wider than the canyon (56 m across), so its inner wall never folds, and the land carries the song where the flight reaches it round the corner. Maki-e Canyon is as it was. |
+| **Maki-e Corners** (v44) | Isoline Canyon, with Ring Corners' turns | Lacquer | Maki-e Canyon taking Ring Corners' turns (the review note: "can we make a version like this that has turns?"): every two bars, on the beat, the canyon whips round a 90-degree corner in two beats. The corner (32 m round) is wider than the canyon (56 m across), so its inner wall never folds, and the land carries the song where the flight reaches it round the corner. Maki-e Canyon is as it was. |
 | **Paper Canyon** | Isoline Canyon | Papercut | The canyon as a stack of coloured paper sheets, one for every metre of height, each cut along its contour. Its cut edge shows the paper's pale core, and it throws a soft shadow on the sheet below. |
 | **Film Wisp** | Data Wisp | Membrane | Every fibre is a strand of soap film, coloured by thin-film interference, the film as thick as its band is loud. |
 | **Hopf Corona** | Corona Burst | Halo | The corona's wisps thrown along the Hopf fibration: linked circles lying on nested tori, one torus for each band (the inmost for the lows). The whole fibration turns slowly through the fourth direction. |
@@ -1433,7 +1432,7 @@ Fusions' file is used, so a blend builds in a tenth of a second and plays, scrub
   - Azulejo: the brush width, the light, the band light and (v44) the ground (1: the white ground, 0: see-through).
   The colours are in **Colour** as always, now with the sleeve's too.
 
-**Your marks on Fusion Mixes:** Cloisonne Ring, Lacquer Corona and Sierra Canyon are gone, and Blocks Corners is
+**The marks on Fusion Mixes:** Cloisonne Ring, Lacquer Corona and Sierra Canyon are gone, and Blocks Corners is
 changed (see *Fusion Mixes*).
 
 Measured on the M4 Pro (`tests/bl_v43.py`, 29 checks, 23 s). With the node groups made, each blend builds in 0.01
@@ -1456,7 +1455,7 @@ Fusion Blends).
 
 ### Song Machines: the music no preset drew before (v44)
 
-Your message: "great work, can u work on the edits and do another batch of new unique audio reactive presets". Five
+Five
 new presets in a group of their own, **Song Machines**, last in the Presets panel. Each one reads a part of the music
 that no visualizer in Mixxer read before - the drum pattern step by step, the beat clock, the four stems side by side,
 every single hit as a mark of its own, the stereo field - and builds a machine out of it, lit by a room of its own.
@@ -1493,10 +1492,10 @@ Like every preset each plays, scrubs and renders exactly from the song's baked d
   (Stem Ranges: Isoline Canyon's air), **Brass Lamp** (Tempo Orrery), **Lamp over Water** (Suminagashi) and **Light
   Box** (Stereo Wings) (see *The artists' light*).
 
-**Your marks on Fusion Blends** (see *Fusion Blends*): Azulejo Corners is **Azulejo Tunnel** now - straight, its tiles'
+**The marks on Fusion Blends** (see *Fusion Blends*): Azulejo Corners is **Azulejo Tunnel** now - straight, its tiles'
 white ground see-through (the Azulejo surface's new *Ground*), so each wall's painting floats over the walls behind
 it; **Damask Tunnel** is Damask Corners without its turns, and **Maki-e Corners** is Maki-e Canyon taking Ring
-Corners' turns, both new presets next to the ones you kept. The other nine are as they were.
+Corners' turns, both new presets next to the ones kept. The other nine are as they were.
 
 Measured on the M4 Pro (`tests/bl_v44.py`, 30 checks, 33 s), each machine against the song worked out separately in
 the test: Step City's 5,472 buildings over three frames all stand where their steps are and as tall as the hits on
@@ -1524,11 +1523,11 @@ Fusion Blends, 5 Song Machines).
 
 ### Song Machines 2: more of the music no preset drew before (v45)
 
-Your message: "can u continue building out new presets". On the Song Machines page you kept Step City, Stem Ranges,
+On the Song Machines page the review kept Step City, Stem Ranges,
 Suminagashi and Stereo Wings (and Azulejo Tunnel, Damask Tunnel and Maki-e Corners), and dropped **Tempo Orrery**: it
 is off the Presets and Looks panels now (its Look, its kind, the **Orrery** visualizer and its room, Brass Lamp, stay
-for the files that use them). Nine new presets in the Song Machines group, after the four you kept: five more
-machines, each reading something of the song Mixxer never read before, and a variant of each of the four you kept.
+for the files that use them). Nine new presets in the Song Machines group, after the four kept: five more
+machines, each reading something of the song Mixxer never read before, and a variant of each of the four kept.
 Like every preset each plays, scrubs and renders exactly from the song's baked data, and nothing runs at render time.
 
 | Machine | What it reads | What you see |
@@ -1601,13 +1600,13 @@ Fusion Blends, 13 Song Machines).
 
 ### Song Machines 3: things the music plays (v46)
 
-Your message: "can u continue making new presets". On the Song Machines 2 page you kept Ferro Bass, Kick Sunflower,
-Morpho Wings and Suminagashi Paper, and Sound Knots and Stem Tunnel ("this one is sick", both); you asked of Stem
-River "can this be more audio reactive"; and you dropped **Voice Brush** and **Step City Corners**: they are off the
+On the Song Machines 2 page the review kept Ferro Bass, Kick Sunflower,
+Morpho Wings and Suminagashi Paper, and Sound Knots and Stem Tunnel ("this one is sick", both); it asked of Stem
+River "can this be more audio reactive"; and it dropped **Voice Brush** and **Step City Corners**: they are off the
 Presets and Looks panels now (their Looks, their kinds, the **Voice Brush** visualizer, Step City's Corners and the
 Scroll Room stay for the files that use them). Stem River reacts to every hit now (below), and ten new presets follow
 the eleven kept in the Song Machines group: four more machines, each a thing the music plays, and a variant of each
-of the six you kept. Like every preset each plays, scrubs and renders exactly from the song's baked data, and nothing
+of the six kept. Like every preset each plays, scrubs and renders exactly from the song's baked data, and nothing
 runs at render time.
 
 **Stem River, more audio reactive.** Every stem's hits play on its own band now: the drums' kicks and snares, the
@@ -1710,12 +1709,10 @@ Fusion Blends, 21 Song Machines).
 
 ### Song Machines 4: on the beat; and Color Corrections (v47)
 
-Your messages: "hey can u continue building out new unique audio reactive presets", and after it "after u create this
-round of presets, can u also create a new series of "color corrections" that range from vhs filters to oil paint to
-basic color corrections dither etc". On the Song Machines 3 page you kept Stem River, Kinetic Rain, Wave Tunnel,
+On the Song Machines 3 page the review kept Stem River, Kinetic Rain, Wave Tunnel,
 Glasswing and Gold Ink, and Laser Knots and Ferro Sphere with a note on both - "can we try to make some more variants
-that are my synced to the beat"; of the Accretion Disc you asked "can u remove the blue thing going in center top
-bottom"; and you dropped **Chladni Plate**, **Tesla Coil** and **Hit Galaxy**: they are off the Presets and Looks
+that are my synced to the beat"; of the Accretion Disc it asked "can u remove the blue thing going in center top
+bottom"; and it dropped **Chladni Plate**, **Tesla Coil** and **Hit Galaxy**: they are off the Presets and Looks
 panels now (their Looks, their kinds, their visualizers and the Plate Lab and Tesla Lab rooms stay for the files that
 use them). The Accretion Disc has no jets now: they are its *Jets* knob, 0 (above 0 they come back exactly as they
 were). Eight new presets follow the eighteen kept in the Song Machines group: four machines, each locked to the beat
@@ -1736,7 +1733,7 @@ and renders exactly from the song's baked data, and nothing runs at render time.
 | **Pulse Sphere** | Ferro Sphere | Every spike on the ball stands up on every beat and melts back before the next, the downbeat tallest, the bassline's belts of spikes rising over it; the ball snaps round a sixteenth of a turn each beat. |
 | **Clock Sphere** | Ferro Sphere | A hand of spikes from pole to pole steps round the ball once a bar, a step every sixteenth note, its spikes falling back behind it, over the bassline's belts and every kick's ripple. |
 
-- **Laser Knots and Ferro Sphere have a Beat panel** (off unless a Look turns it on, so the two you kept, and files
+- **Laser Knots and Ferro Sphere have a Beat panel** (off unless a Look turns it on, so the two kept, and files
   made before, play exactly as they did): Laser Knots' *Beat Flash*, *Flash Decay*, *Downbeat*, *Step Sweep* (0: the
   figures glide on the bars; 1: they jump to a new place on every beat), *Chase* (the projectors taking turns through
   the bar), *Spin per Beat* (0.25: a quarter turn a beat, the second and fourth stems the other way), *Step Ease*;
@@ -1811,12 +1808,11 @@ Fusion Blends, 26 Song Machines).
 
 ### Song Machines 5: every move on the beat; more Color Corrections (v48)
 
-Your message: "hey great work. can u continue building out new color correction type presets and make changes to new
-audio reactive presets + a batch of new unique ones". On the Song Machines 4 page you kept the Accretion Disc, Beat
-Lasers, Knot Turns, Pulse Sphere and Clock Sphere; you asked for changes to Pendulum Wave ("can we sync a bit more to
+On the Song Machines 4 page the review kept the Accretion Disc, Beat
+Lasers, Knot Turns, Pulse Sphere and Clock Sphere; it asked for changes to Pendulum Wave ("can we sync a bit more to
 beat; overall looks great. also is it possible to have the balls hanging from something we cant see on screen? to make
 it more of a transparent/black background?") and Beat Cube ("looks great; may already be on beat but looks slightly off
-beat"); and you dropped **Pipe Dream** and **Speaker Wall**: they are off the Presets and Looks panels now (their Looks,
+beat"); and it dropped **Pipe Dream** and **Speaker Wall**: they are off the Presets and Looks panels now (their Looks,
 kinds, visualizers and the Machine Hall and Backline rooms stay for the files that use them). Five new presets follow
 the twenty-four kept in the Song Machines group, every move starting on the beat, on dark grounds. Like every preset
 each plays, scrubs and renders exactly from the song's baked data, and nothing runs at render time.
@@ -1889,9 +1885,9 @@ faces. The 30-second renders (960 x 540, EEVEE, two jobs at once) took 0.12 to 0
 the slowest, its 880 discs; the Harmonograph the quickest) and a full-HD poster 0.4 to 2.3 s. The gallery's moving
 thumbnails took 1.8 to 7.6 s each, the Looks' 2.7 to 7.9 s.
 
-**More Color Corrections.** You kept 27 of the 35 and dropped **Warm Grade**, **VHS**, **Worn Tape**, **16 mm**,
+**More Color Corrections.** The review kept 27 of the 35 and dropped **Warm Grade**, **VHS**, **Worn Tape**, **16 mm**,
 **Sepia**, **Gold**, **Pencil Sketch** and **Ink & Paper**: they are off the lists (their chains stay, so files and
-scripts that name them still work). 26 more, mostly in the kinds you kept, and a new kind, **Graphic** - 53 in all:
+scripts that name them still work). 26 more, mostly in the kinds kept, and a new kind, **Graphic** - 53 in all:
 
 | Kind | New Color Corrections |
 |---|---|
@@ -1915,10 +1911,9 @@ Fusion Blends, 29 Song Machines).
 
 ### Song Machines 6: clockwork and cathode rays (v49)
 
-Your message: "hey great work can u do another batch just like last round? for the CCs this time can u try to do some
-CRT stuff and can u render out quick test videos with the same slider effect". On the Song Machines 5 page you kept
+On the Song Machines 5 page the review kept
 Pendulum Wave, Beat Cube, Flip Dots, Ripple Tank and Harmonograph ("this looks sick, could u try some where the timing
-is more on beat for the reset"); you asked for changes to Iris Wall ("can we make one color and have the lens iris more
+is more on beat for the reset"); it asked for changes to Iris Wall ("can we make one color and have the lens iris more
 detailed. i like the concept") and Gimbal ("i like this concept a lot. the one thing is the outer most ring flipping
 that throws it off a bit, maybe it can land on beat a bit more to add a rhythm feel"). Seven new presets follow the
 twenty-nine kept in the Song Machines group. Like every preset each plays, scrubs and renders exactly from the song's
@@ -1934,7 +1929,7 @@ baked data, and nothing runs at render time.
   step and stops dead on the beat, instead of leaving from it; the bigger rings swing in longer (*Weight*: the
   outermost no longer flips over in a hurry) but still land exactly on their beat; each ring rocks back a little as it
   lands (*Bounce*) and flashes. With *Land*, *Weight* and *Bounce* at 0 it is round 20's gimbal exactly.
-- **Harmonograph One Bar** and **Harmonograph Two Bars** (new presets beside Harmonograph, which stays as you kept it):
+- **Harmonograph One Bar** and **Harmonograph Two Bars** (new presets beside Harmonograph, which stays as it was kept):
   the reset lands hard on the downbeat - a new figure every bar, or every two - the last figure flashing (*Reset
   Flash*) and swelling out (*Ghost Grow*) as it fades; and the pen draws a beat at a time (*Beat Draw*): each beat's
   stretch of line shoots out over the first third of the beat (*Draw Ease*), a bead at its end, then holds. With *Beat
@@ -1988,7 +1983,7 @@ at once) took 0.13 to 0.34 s a frame (median 0.25; Iris Wall the slowest, its le
 and a full-HD poster 0.5 to 1.6 s. The gallery's moving thumbnails took about a minute for the nine presets and the
 nine Looks.
 
-**CRT Color Corrections.** You kept 20 of the 26 and asked for X-Ray to look more like an x-ray; you dropped **Cel
+**CRT Color Corrections.** The review kept 20 of the 26 and asked for X-Ray to look more like an x-ray; it dropped **Cel
 Shade**, **Chalk on Black**, **Engraving**, **Holo Foil** and **Pointillism**: they are off the lists (their chains
 stay, so files and scripts that name them still work). 17 new ones in a new kind, **CRT** - 65 in all:
 
@@ -2033,12 +2028,12 @@ Fusion Blends, 36 Song Machines).
 
 ### Modular: patches, not models (v50)
 
-Your message: "hey good work on the color corrections- the audio reactive presets where not my favorite- lets try to
-stick with modular techniques that dont require much model building if any". Asked what that should mean, you chose
-all three: fields of simple shapes, remixes of Mixxer's own pieces, and shader and screen looks; you still wanted the
-Press Line note done, and another set of Color Corrections: screens and glitches. On the Song Machines 6 page you kept
+The Color Corrections went down better than the last audio-reactive presets, so this round sticks with modular
+techniques that need little or no model building, all three kinds of them: fields of simple shapes, remixes of
+Mixxer's own pieces, and shader and screen looks; it also does the Press Line note and another set of Color
+Corrections: screens and glitches. On the Song Machines 6 page the review kept
 Gimbal, Harmonograph One Bar ("sick") and Two Bars, Music Box and Wave Machine and all 17 CRT corrections ("nice" on
-Vertical Hold); you dropped Clockwork and Strandbeest, and asked to change Iris Wall ("can u just have the camera lens'
+Vertical Hold); it dropped Clockwork and Strandbeest, and asked to change Iris Wall ("can u just have the camera lens'
 no back covering and no glow") and Press Line ("can u add more detail into the models and make it more industrial
 looking"). Like every preset each plays, scrubs and renders exactly from the song's baked data, and nothing runs at
 render time.
@@ -2131,7 +2126,7 @@ with the same 1,024 faces. The 30-second renders (960 x 540, EEVEE, two jobs at 
 slowest, its 784 columns; Moire the quickest) and a full-HD poster 0.6 to 2.4 s. The gallery's moving thumbnails
 took 45 s for the thirteen presets and 36 s for the ten Looks.
 
-**Screens and Glitches: 15 more Color Corrections.** You kept all 17 CRT ones. Fifteen new ones in two new kinds,
+**Screens and Glitches: 15 more Color Corrections.** The review kept all 17 CRT ones. Fifteen new ones in two new kinds,
 **Screens** and **Glitches**, after CRT - 80 in all:
 
 | Color Correction | What it is |
@@ -2169,9 +2164,9 @@ Fusion Blends, 34 Song Machines, 11 Modular).
 
 ### Modular 2: more patches; codes and signals (v51)
 
-Your message: "hey great work can u do another round". On the Modular 1 page you kept Iris Wall, Press Line, Cube
+On the Modular 1 page the review kept Iris Wall, Press Line, Cube
 Wave, Twist Tunnel, Phase Rings, Plasma Lines, Moire, Video Synth, Raster Bars and the three remixes, and 13 of the 15
-screens and glitches (Pixel Sort: "sick"); you dropped Tile Turn, Colour E-Paper and Cracked Screen. So this round
+screens and glitches (Pixel Sort: "sick"); it dropped Tile Turn, Colour E-Paper and Cracked Screen. So this round
 stays modular: the Cloner gets new options and four patches built on them, the Screen four more pictures, four more
 remixes - two through pixel sorts - and 15 Color Corrections of the picture as codes and signals, four of them more
 pixel sorts. Like every preset each plays, scrubs and renders exactly from the song's baked data, and nothing runs at
@@ -2242,7 +2237,7 @@ it. The Cloner's node group (766 nodes) takes 1.5 s to make, once; then each pre
 out a frame in 0.3 to 2.7 ms; a frame of each renders lit (mean 0.08 to 0.55, 5.7 % clipped at most - Crushed Wisp on
 a kick), and a file saved with the Spectrum Tube on opens with the same 10,560 faces. The 30-second renders (960 x 540, EEVEE, two jobs at once) took 0.18 to 0.46 s a frame (median 0.24; Crushed Wisp the slowest, Data Wisp's fibres; Matrix Rain the quickest) and a full-HD poster 0.8 to 1.7 s. The gallery's moving thumbnails took 29 s for the twelve presets and 18 s for the eight Looks.
 
-**Codes & Signals: 15 more Color Corrections.** You kept 13 of the screens and glitches. Fifteen new ones in a new kind,
+**Codes & Signals: 15 more Color Corrections.** The review kept 13 of the screens and glitches. Fifteen new ones in a new kind,
 **Codes & Signals**, after Glitches - 93 in all, in ten kinds:
 
 | Color Correction | What it is |
@@ -2278,9 +2273,8 @@ Fusion Blends, 34 Song Machines, 22 Modular).
 
 ### Modular 3: instruments, data and lines (v52)
 
-Your message: "can u do another batch of new audio reactive presets? i havent reviewed the last batch yet but i will be
-away for a few hours so u have time to work". So this batch doesn't build on Modular 2's patches - they wait for your
-marks - and keeps to what you liked: modules and patches, no models; screens, CRTs and glitches; dark, techy, glowing
+Modular 2 hadn't been reviewed yet, so this batch doesn't build on its patches - they wait for their
+marks - and keeps to what was liked: modules and patches, no models; screens, CRTs and glitches; dark, techy, glowing
 data. Six more pictures on the Screen, instruments and data this time; a new shape for the Cloner, the **Line**, and
 three patches of it; and three more remixes of favourites. Like every preset each plays, scrubs and renders exactly
 from the song's baked data, and nothing runs at render time.
@@ -2361,20 +2355,20 @@ Fusion Blends, 34 Song Machines, 34 Modular).
 
 ### Modular 4: signals and wire (v53)
 
-Your message: "hey great work can u do another batch like the last". Your Modular 3 marks: ten kept - Circuit
+The Modular 3 marks: ten kept - Circuit
 Traces, Data Wall, Hex HUD, Line Tunnel ("this one looks sick"), Lissajous Scope, Moshed Wave, Radar Sweep, Rising Core
 ("great work"), Rolling HUD ("oh yo this is awesome! great work"), Warp Grid - and two to change, Pulsar Ridges and
 Sonar Rings: "this one doesnt seem to be synced to anything". So this round re-times those two, then makes a fourth
 batch like the third: six more pictures on the Screen, three patches of the Cloner's new wire mesh, three more remixes
 of favourites. And from now on every new preset's beat sync is measured before it goes on the review page, and it has
-to score like the ones you kept.
+to score like the ones kept.
 
 **Why the two weren't synced, and the fix.** Both spread the song across their lines with a delay - each Pulsar ridge a
 sixteenth earlier than the one in front, each Sonar ring a sixteenth earlier than the one inside it - so every beat was
 smeared over seconds of lines, and since their light came from the same delayed moment, the light never landed
 together either. Measured on their clips (how closely the picture's brightness follows the kick, 0 - 1; how much of its
 change falls on the beat): Pulsar Ridges 0.27 / 0.04 and Sonar Rings 0.24 / 0.02, against 0.67 - 0.93 / 0.29 - 0.41
-for the ones you loved (Hex HUD, Circuit Traces, Rolling HUD, Rising Core, Warp Grid, Lissajous Scope). Now:
+for the favourites (Hex HUD, Circuit Traces, Rolling HUD, Rising Core, Warp Grid, Lissajous Scope). Now:
 
 - **Pulsar Ridges**: the song comes at you through the ridges (*Delay* -2.78: each ridge behind a sixteenth later), and
   the light reads the song now (*Light Now* 1), brighter in front (*Light Fade* 0.4), the kick and the beat's flash up
@@ -2385,7 +2379,7 @@ for the ones you loved (Hex HUD, Circuit Traces, Rolling HUD, Rising Core, Warp 
   Light* 1.2, *Beat Flash* 1.6).
 
 **The Cloner's new options** (version 4; at their defaults - *Line Along* Rows, *Fly* 0 on a grid, *Light Fade*,
-*Light Now* and *Delay Offset* 0 - it is round 24's Cloner exactly, so every patch you kept draws what it drew):
+*Light Now* and *Delay Offset* 0 - it is round 24's Cloner exactly, so every patch kept draws what it drew):
 
 - **Line Along**: the Line along each **Rows** (as before), down each **Columns** (the grid's columns going away, the
   rings' spokes out from the middle, the tube's lines down its length), or **Both** - a wire mesh. *Line Fill* fills
@@ -2469,7 +2463,7 @@ brightness follows the kick, and how much of its change falls on the beat): Puls
 0.04), Sonar Rings 0.56 / 0.72 (was 0.24 / 0.02); Signal Waterfall 0.69 / 0.38, Strip Chart 0.74 / 0.37, Collider 0.49
 / 0.67, Constellation 0.76 / 0.34, Terminal 0.62 / 0.35, Eye Diagram 0.87 / 0.49; Wire Terrain 0.85 / 0.43, Wire
 Tunnel 0.76 / 0.45, Polar Web 0.63 / 0.68; Holo Tunnel 0.37 / 0.21 (Line Tunnel itself 0.34 / 0.27), Sorted Traces
-0.82 / 0.23, Static Panels 0.61 / 0.59 - all within the ones you kept (0.23 / 0.15 for Data Wall and Radar Sweep to
+0.82 / 0.23, Static Panels 0.61 / 0.59 - all within the ones kept (0.23 / 0.15 for Data Wall and Radar Sweep to
 0.93 / 0.41 for Rising Core). The six Screen pictures were measured in numpy before they were rendered (the same
 drawing on the real song) and four were given more beat after it (the waterfall's pump, the strip chart's print head,
 the terminal's phosphor and reverse video, the eye's flare); the Constellation was brightened after its first render
@@ -2482,12 +2476,12 @@ Fusion Blends, 34 Song Machines, 46 Modular).
 
 ### Modular 5: chaos, life and time (v54)
 
-Your message: "hey could u do another round of new audio reactive technique presets?" So this round is techniques: each
+This round is techniques: each
 preset is one technique, built as a patch rather than a model, with the song wired into the technique itself - from the
 artists' tutorials (Neb Motion's fractal flames, CGMatter's Game of Life, his time displacement and his arrows) and from
 classic real-time graphics (the demo scene's twister, a vector monitor). Two new modules, the **Chaos** and the
 **Automaton**, with three patches each; three more pictures on the Screen; and the Screen's new **time slip** on three
-of your Modular 3 keeps. Nothing is simulated: like every preset each plays, scrubs and renders exactly from the song's
+of the Modular 3 keeps. Nothing is simulated: like every preset each plays, scrubs and renders exactly from the song's
 baked data, and nothing runs at render time. Every new preset's beat sync was measured before it went on the review
 page.
 
@@ -2529,7 +2523,7 @@ last generations (*Afterglow Light*) and the whole grid's faint *Grid Light*, bo
 new **Cells** surface: rounded phosphor dots, the live ones bright, the dying and the dead's afterglow in a second
 colour.
 
-**The Screen's time slip** (version 3; with the slip off it is round 25's Screen exactly, so every picture you kept
+**The Screen's time slip** (version 3; with the slip off it is round 25's Screen exactly, so every picture kept
 draws what it drew): CGMatter's time displacement - every point of the screen reads the song at its own moment, its
 share of *History* beats ago, and a picture drawn for now draws that moment instead. Two new ways to share it out
 (*History By*):
@@ -2598,7 +2592,7 @@ Measured on the M4 Pro (`tests/bl_v54.py`, 31 checks, 78 s), each worked out sep
 brightness follows the kick, and how much of its change falls on the beat): Fractal Flame 0.92 / 0.47, Clifford Dust
 0.85 / 0.46, Julia Dust 0.89 / 0.47; Life Bar 0.55 / 0.26, Brain Storm 0.57 / 0.21, Rule 30 0.92 / 0.47; Twister 0.92 /
 0.33, Vector Monitor 0.95 / 0.35, Arrow Field 0.92 / 0.36; Slipped Traces 0.95 / 0.44, Echo Hex 0.80 / 0.53, Spiral
-Radar 0.93 / 0.35 - all within the ones you kept (0.23 / 0.15 for Data Wall and Radar Sweep to 0.93 / 0.41 for Rising
+Radar 0.93 / 0.35 - all within the ones kept (0.23 / 0.15 for Data Wall and Radar Sweep to 0.93 / 0.41 for Rising
 Core), ten of the twelve at 0.6 / 0.3 or more. Life Bar and Brain Storm are lower because most of their light is the
 live cells, and the rules, not the song, decide how many there are. Each was measured from its geometry first (the test,
 above) before it was rendered; that caught Rule 30, whose board started every new seed from a single row and took four
@@ -2613,10 +2607,9 @@ Blends, 34 Song Machines, 58 Modular).
 
 ### The clean-up before the presets were finished (v55)
 
-Your message: "hey im getting ready to finish up with all the presets. can u go through the app and just sort of check
-and make sure everything is still working- that the UI is cluttered with buttons we dont need and that all the presets
-are dynamic and editable in terms of color shape etc given the certain presets natures. just do an overall clean up of
-the app as i get ready to finish it." No preset was added and none dropped: **498 presets**, 222 Looks. Three things
+A check of the whole app before the presets were finished: that everything still works, that the UI isn't cluttered
+with buttons it doesn't need, and that every preset can be changed in colour, shape and the rest as far as its kind
+allows. No preset was added and none dropped: **498 presets**, 222 Looks. Three things
 were done: every preset was tested the way you meet it, the Mixxer tab was tidied, and Preset Settings was rebuilt
 from what the test found.
 
@@ -2754,9 +2747,8 @@ files the same as `src`), then run in a clean room with an empty home folder: 27
 
 ### Nothing in the view that a render leaves out (v56)
 
-28 November, the same day as the clean-up. Your message, with a picture of Lattice Isolines in the app: "for some of
-the presets, or at least this one, there is like a white mesh that is static that seems to be apart of the preset,
-can u ensure there arent any others like this?" No preset was added and none dropped: **498 presets**, 222 Looks.
+28 November, the same day as the clean-up. A picture of Lattice Isolines in the app showed a static white mesh that
+seemed to be part of the preset; this round looks for any others like it. No preset was added and none dropped: **498 presets**, 222 Looks.
 
 **What it was.** The app's 3D view is Blender's Rendered view. A few visualizers are built from a mesh that is made
 once and kept in the file as their source: the lattice's tile (12 presets: Lattice Tunnel, Lattice Ice, Lattice
@@ -2820,8 +2812,8 @@ failing - bl_v26 606, bl_v27 760, bl_v28 575, bl_v29 149, bl_v32 69, bl_v33 88, 
 bl_v40 48, bl_v41 15, bl_v42 15, bl_v50 38, bl_v53 33, bl_v54 31, bl_v55 39, the shots 41, live audio 35 and 22.
 **Not run again this round**: the other 28 older suites, four screen tests (`gui_v26.py`, which clicks all 498
 presets and takes the screen for 33 minutes, `gui_v40.py`, `gui_vizfx.py`, `gui_v5_test.py`) and the clean room.
-Their output is some 3 GB more: the SSD it goes to gave read errors for half an hour late that morning (it reads
-again; HANDOFF has what was seen) and the Mac's own disk had 6 GB free. None of the suites left out reads a source
+Their output is some 3 GB more: the external SSD it goes to gave read errors for half an hour late that morning (it reads
+again) and the Mac's own disk had 6 GB free. None of the suites left out reads a source
 mesh or looks at what shows in the view (checked in their source); v56 does not touch packing or the first run.
 
 Mixxer.app was rebuilt at 12:12 (18:12 UTC) with Mixxer closed, and checked: every one of its 1,498 files of source
@@ -3011,11 +3003,11 @@ most, then Storm Orb's threads, 12 ms).
 | **Crackle Ring** | Ducky 3D | A ring of crackling energy: strands braided round a white-hot core line and arcs leaping off it, a sector a band, a new crackle on every beat; a build charges it and the drop's downbeat discharges it. On the **Veil** surface. |
 | **Pulse Sphere** | Eduard_ov | Dark chrome tiles with neon edges round a white-hot core: since v28 on the frame of every beat all the tiles snap edge-on, shrink and sink and the core flashes through them (deeper when a kick lands, on the kick's own frame), then they turn the rest of the way over and close again one after another round the sphere, a ring of tiles a band; the run starts from a point travelling on his clock: dark in the half beat before a drop, bursting open on its downbeat. |
 | **Vortex Ring** | Iago Mota | Hair-fine filaments rolling over a smoke ring, up through the hole and out over the top, each coloured by its age: the roll surges on the bass and the hits and never runs backward, the hits widen the ring, a loud band swells its part. On the **Filaments** surface. |
-| **Spark Orb** | Iago Mota | Jagged bolts crawling round a dark cratered orb, struck on the snare and re-rolled on 2s, shedding sparks that carry the band and the hit of the moment they left, falling and fading; the drop thickens the bolts. On the **Cratered Orb** surface. Off the Looks panel since v28 (your review); the presets that use it keep it. |
+| **Spark Orb** | Iago Mota | Jagged bolts crawling round a dark cratered orb, struck on the snare and re-rolled on 2s, shedding sparks that carry the band and the hit of the moment they left, falling and fading; the drop thickens the bolts. On the **Cratered Orb** surface. Off the Looks panel since v28 (after review); the presets that use it keep it. |
 | **Warp Tunnel** | TheMathewFlames | His anime hyperspace tube: dash streaks rushing at you toward a banded glow, 96 lines a band each (lows at the bottom), as many, long and fat as their band is loud, surging on every beat, the tunnel blown open by the kick, drawn in flat bands with ink and held on 2s. On the **Toon Bands** surface. Since v29 its **Start** is its own: it read the song's start frame, so on a song starting at a later frame the tunnel moved away by as many metres. |
 | **Speed Lines** | TheMathewFlames | His speed lines: tapered streaks sweeping across in three layers on 2s (dense and dark at the back, coloured in the middle, sparse and bright in front), a row a band: as long and as many as it is loud; since v28 the song drives their speed - they drift slowly in the quiet parts, lurch forward on every kick (on the kick's own pose), surge on every beat as hard as the song is loud and rush in the drop - a burst of streaks on every hit, all of them in the drop. On the **Toon Bands** surface. |
-| **Kaleidoscope Cube** | Max Hay | His cube turned corner-on into a hexagon, two layers turning against each other round a metallic core in a thin glass film: a mandala folded eight ways in icy tones that opens up on the kick and twists with the bass, the waveform drawn round every face. On the **Kaleidoscope** surface. Off the Looks panel since v28 (your review); the presets that use it keep it. |
-| **Ring Wells** | Max Hay | His inset floor seen from low down: stepped stone wells lit from within by the band of their distance from the centre and sinking deeper with it, so the spectrum spreads outward and every hit sends a ripple of light across the floor, his amber ring standing at the centre. On the **Stone Wells** surface. Off the Looks panel since v28 (your review); the presets that use it keep it. |
+| **Kaleidoscope Cube** | Max Hay | His cube turned corner-on into a hexagon, two layers turning against each other round a metallic core in a thin glass film: a mandala folded eight ways in icy tones that opens up on the kick and twists with the bass, the waveform drawn round every face. On the **Kaleidoscope** surface. Off the Looks panel since v28 (after review); the presets that use it keep it. |
+| **Ring Wells** | Max Hay | His inset floor seen from low down: stepped stone wells lit from within by the band of their distance from the centre and sinking deeper with it, so the spectrum spreads outward and every hit sends a ripple of light across the floor, his amber ring standing at the centre. On the **Stone Wells** surface. Off the Looks panel since v28 (after review); the presets that use it keep it. |
 | **Blood Moon** | XVNI | A huge ember moon low in the sky far behind the stage, its face breathing with the bass, ringed by his flame cards: a tongue a band (the lows at the top), as long as its band is loud, flaring on the kick, licking on 2s; best over the Paleblood Skyline (it puts the set's own moon out). On the **Fire Card** surface. |
 
 **v28's Looks** (under Ducky 3D in the Looks panel, after his earlier ones): nine of his techniques, each made to be
@@ -3453,7 +3445,7 @@ Ribbons, Spectrum Lines, Heartbeat, Oscilloscope, Waveform Spiral, Waveform Wall
 - Flow Trails and Tesla Arcs add tubes in the visualizer's own material (its Surface and colours). Attractor and Chaos
   Pendulums take the hidden-line curtains off (a curtain can't follow a line that leaves its row).
 - What they cost on Waveform Ribbons: 3 to 23 ms a frame (Curl Flow and Flow Trails the most).
-- Ported from the Sim Lab's review page (its recipes and posters: its folder isn't open to Mixxer's sessions);
+- Ported from the Sim Lab's review page (its recipes and posters: its own folder isn't part of Mixxer);
   nothing reads the Sim Lab at run time.
 
 ## Visualizer Effects from v26: mirrors, drips, echoes, shards
@@ -3614,7 +3606,7 @@ the drops still land head-on). Distance, height, lens, kick punch and the rest s
 ## Section cameras: Machine Shots on the song's bars
 
 Any stretch of the song can take one of the **369 Machine Shot Lab shots** (the Machine Shots add-on's kit,
-bundled: every shot you kept over the sixteen review rounds, in its ten categories: Orbit, Push, Slide, Whip, Drone,
+bundled: every shot kept over the sixteen review rounds, in its ten categories: Orbit, Push, Slide, Whip, Drone,
 Lens, Lights, Cuts, Flat, Music). Each camera sits on a **camera line** in the Studio (like a video track), from
 one bar line to another: put it anywhere, as long or short as you like (Auto Shots starts you off with one per
 section). Every new camera gets a line of its own, and where cameras on different lines overlap, **the one that
@@ -3867,10 +3859,10 @@ time: plain keys and one simple driver per light.
 ### Favourites
 
 A **★** on every shot: at the top right of each tile in the Shots view (click it: gold, one of your favourites; again:
-not), next to each shot in the Shot Library, and in a tile's right-click menu. The seven you picked are there to start
+not), next to each shot in the Shot Library, and in a tile's right-click menu. Seven picked in review are there to start
 with: **M240-37** (240, Halo, Pendulum), **M120-19** (120, Halo Chase), **M120-18** (120, Tubes From Above),
 **M240-3** (240, Half-Bar Cuts), **M240-4** (240, Whip on the Half Bar), **M60-3** (60, Beat Cuts) and **M60-2** (60,
-Half-Bar Cuts); all seven are in the bundled library as you described them (192-frame music shots; the Halo and
+Half-Bar Cuts); all seven are in the bundled library as they were described (192-frame music shots; the Halo and
 Tubes ones with their hidden lights). The **Favourites** tab (Shots view and Shot Library) shows only them;
 **Suggested** puts the ones of the pace under the playhead first; a new camera (**+**, a double-click) and
 Shift-click try them first too. They are one list for every song and scene, kept in
@@ -3947,8 +3939,8 @@ Two timing fixes for every music shot (v21):
 
 The **Music Catalogue** from the Machine Shot Lab: 35 camera shots built from the song's own beats, so they fit any
 tempo, follow tempo changes and tempo maps (7/8 and 3/4 bars too) and land every change in motion on a beat. It is
-version 1.3 of the lab's engine, the one you approved over review rounds 17 to 20 (about 150 clips at 85, 128 and 174
-bpm and on tempo ramps), and Mixxer builds exactly the plans you approved (`tests/test_bpmcams.py` rebuilds all 210 of
+version 1.3 of the lab's engine, the one approved over review rounds 17 to 20 (about 150 clips at 85, 128 and 174
+bpm and on tempo ramps), and Mixxer builds exactly the approved plans (`tests/test_bpmcams.py` rebuilds all 210 of
 the lab's golden plans). They are cameras like the Machine Shots: a BPM camera is a camera block on the camera lines,
 with the same lines, groups, colours, drag, resize, copy, split, Delete and Command-Z, and where cameras overlap the one
 that started last is on. What is new is where its keys come from:
@@ -3973,7 +3965,7 @@ that started last is on. What is new is where its keys come from:
   on its own: one put in while in Cycles keeps its keys when you go back to EEVEE, which draws it as a plain wide lens.
 
 **In the library**: the **BPM Cameras** section has a tile per camera playing its preview, by group: **All**,
-**Favourites**, **Best** (your six favourite music shots rebuilt from the beats: at their own tempo they are exactly the
+**Favourites**, **Best** (six favourite music shots rebuilt from the beats: at their own tempo they are exactly the
 kept shots), **Beat**, **Calm**, **Crazy** and **Fisheye**, with New Camera 1 / 2 / 4 / 8 bars and the search. A tile
 turned down in review at the tempo under the playhead says **not at N bpm** (by hand it still works; Auto never picks
 it there), and the view's foot says what the camera under the mouse does at that tempo (*a cut every beat (0.34 s)*).
@@ -4037,7 +4029,7 @@ MB8 in half time (MB8h) or Energy 0.7. The lights come as with the Machine Shots
 | MF13 | Fisheye Tick Circle | Fisheye | Ticks round on every beat like a clock, a bigger tick on beat 4, a full circle every four bars | |
 | MF14 | Fisheye Crane Snaps | Fisheye | Snaps round on every beat; beat 4's snap cranes it from the floor to high up, or back down | |
 
-"Turned down at": the tempos where you turned the shot down in review (85 is about 60 to 105 bpm, 128 about 105 to
+"Turned down at": the tempos where the shot was turned down in review (85 is about 60 to 105 bpm, 128 about 105 to
 150, 174 about 150 and up). The framing: the subject's box at 80 % of a 24 mm frame as the lab frames it, at the
 review's scale for a box like the three review machines' (half its diagonal 1.6 to 3.6 m), grown from those ends for
 a smaller or bigger one. **Where it lives**: `src/mixxer/bpmcams/`: `beatloop.py` and `music_catalog.json` are copies
@@ -4068,7 +4060,7 @@ plays like a drop, calm like a break) and laid with shots back to back, a line p
 
 Never the same move twice in a row, and each shot turns the other way (Mirror) and tilts to the other side. Every cut
 lands on a beat, on the frame nearest it (his reels put about 4 in 10 drop cuts on a strong kick between beats: left
-out, as you chose). A song gets the same plan every time (a seed per song). About 0.36 to 0.38 cuts a second at 140
+out, by choice). A song gets the same plan every time (a seed per song). About 0.36 to 0.38 cuts a second at 140
 BPM (his 0.28-0.5; his shots are counted in beats, so a faster song cuts more often: 0.44 on Wraith at 174).
 
 **His moves**, each a camera built for its section round the subject's box (R: half the diagonal of its footprint, H:
@@ -4126,7 +4118,7 @@ last shot (6, 8, 4, 6, 9).
 
 ## Lights: Beat Lights on the song's bars
 
-The beat-synced white lights you reviewed in the Beat Lights lab (23 templates, 3 kits, each at the 60, 120 and 240
+The beat-synced white lights from the Beat Lights lab (23 templates, 3 kits, each at the 60, 120 and 240
 paces) on a **Lights** track of their own in the Studio, under the camera tracks: their own lines, lights and Light
 Power. They are a tool of their own; the cameras, and the beat lights a camera can carry, stay as they were.
 
@@ -4531,7 +4523,7 @@ Two ways to find the notes, both run every time (about 1–3 s for a song on thi
 **The switch** (Notes from: **Mixxer's own** / **Basic Pitch**) picks which notes make the channels; **×** removes the
 channels (the song plays exactly as before; the notes stay with the song, **Use the Notes Again** brings them back).
 Until you've compared them by ear, Mixxer's own is the default. Guitar notes are not switched on: the guitar stem
-(6-stem split) is rough, so they wait until you've heard them.
+(6-stem split) is rough, so they wait until they've been checked by ear.
 
 What they found on the songs on this Mac (`tests/tool_bass_eval.py`; the sheets and 20 s clips with a synth playing
 the notes are in `_work/bass_eval/`):
@@ -4569,13 +4561,13 @@ PyTorch on the Apple GPU: about 1–2 s a song once loaded (5–7 s the first ti
 
 The prompts decide what it can say: there's no drum & bass prompt yet, so Wraith comes out as hard techno. Add one.
 
-### Checked, not installed (waiting for your answer)
+### Checked, not installed
 
 - **All-In-One** (structure: beats, downbeats, section labels; MIT code and weights). The original needs NATTEN and
   madmom built from source on Apple Silicon; a 2026 fork (`all-in-one-infer`, MIT) avoids both, but brings librosa,
-  scipy, scikit-learn and matplotlib with it (heavy). Not installed until you say so.
+  scipy, scikit-learn and matplotlib with it (heavy). Not installed.
 - **Essentia** arousal / valence (for a comparison only). Its models are CC BY-NC-SA 4.0 (non-commercial) and come only
-  as TensorFlow graphs. Not installed until you say so.
+  as TensorFlow graphs. Not installed.
 
 ### Models and licenses
 
@@ -5017,8 +5009,8 @@ another) with its Python compiled ahead, and the default preferences.
 
 ## Notes
 
-- The 28 November package's tests (no app code changed; all on the MacBook Pro, the user's own settings never
-  used). **From a copy of the packed folder on a volume of its own** (a disk image on the SSD), with home folders
+- The 28 November package's tests (no app code changed; all on a MacBook Pro, its own Mixxer settings never
+  used). **From a copy of the packed folder on a volume of its own** (a disk image on an external SSD), with home folders
   that had nothing in them, the way another Mac has it: `Set up this Mac.command` put the 11 song folders, 17 audio
   files, the My Look and the settings file in place and found nothing to do the second time; dropped into the
   package's own Mixxer.app, wo1fs EP Test 2 (37,137 frames), Ruin, Parasitic Autopsy, RiddimIsSoFuckingEasy and All

@@ -162,8 +162,8 @@ overgrowth), `fx_light` (colour shift, strobe, caustic wash, LED skin, thin film
 | `paint.paint_material(name, color, finish, space=None)`, `paint.machine_paint_group()` | one paint in any colour; `KIN_MachinePaint` = a copy of the Sanctus `car_paint` group (paint colour + facing-angle shade Color1 / Color2 / Blend, pigment grain, clear coat) with single-stage enamel roughness, orange peel, fade + chalk, crevice grime (AO) and edge chips (Bevel): the edge and grime terms are Cycles |
 | `paint.hex_lin('#RRGGBB')`, `paint.lin_srgb(rgb)` | colour helpers |
 
-## vegetation - real plants from your vegetation folder (round 4)
-The library `library/Kinetic_Vegetation.blend` is built from your vegetation folder by
+## vegetation - real plants from a vegetation asset folder (round 4)
+The library `library/Kinetic_Vegetation.blend` is built from a vegetation asset folder by
 `_jobs/veg_lib.py` (the folder itself is only read). Objects: `VEG_Clump_01`..`08` (3D tussocks from Grass +
 Collections, 0.2-0.95 m), `VEG_Blades` (blade cards, Grass.blend), `VEG_CardClump_Green` / `_Dry`, `VEG_Tuft`,
 `VEG_LawnPatch` (Green Lawn, 2.1 m tile); collection `VEG_MudPatch` (Grass, Mud and Puddles scan); materials
@@ -223,7 +223,7 @@ Kinetic (frames, timing preset, whole collection, front axis) >
 **Effect Settings** (every colour and slider of each applied effect, shared by all its materials; Mud Rise has **Crack
 Sharpness**, **Crack Flat**, **Crack Edge**, **Crack Amount**) > **Paint Jobs** (brand colour or Custom, finish, hide brand logos; Paint the Machine / Clear) > **Surface Looks**
 (sun-faded, dusty, oily, snowy, frosted, scorched, cement; Amount; 3D snow + icicles; Clear brings the original
-materials back) > **Vegetation** (wild / green / dry grass from your library: **Grass Round the Subject**, **Grass on
+materials back) > **Vegetation** (wild / green / dry grass from the vegetation library: **Grass Round the Subject**, **Grass on
 the Subject**; Density, Blades, Radius, Wind) > **Light FX** (flicker, pulse, strobe, spin, fade, colour cycle;
 **colour palettes** on the selected lights; **Add Rotating Beacon** + Haze + **Spill**; **Add Strobe Beacon**;
 **Selected Lamp = Work Light**) > **Weather & Sky** (rain box + soak + lightning; **Rain Splashes on the Subject** with
