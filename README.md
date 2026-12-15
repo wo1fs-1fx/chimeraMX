@@ -1,8 +1,11 @@
-# Mixxer
+# ChimeraMX
 
-A version of Blender built for one job: **drop a song in, get a 3D audio visualizer out.**
+A version of Blender built for one job: **drop a song in, get a 3D audio visualizer out.** Part of the Chimera
+family of apps (chimeraFX, ChimeraLink, Chimera). It was called **Mixxer** until v57 (11 December 2026), and the
+notes below call it ChimeraMX all through. Inside, it keeps the old name where a change would break something: its settings and runtime folder
+(`~/Library/Application Support/Mixxer`), its projects (`~/Movies/Mixxer`), the code (`src/mixxer`).
 
-*This build: 28 November 2026 (v56: **nothing in the view that a render leaves out** - the meshes the lattice, the Menger sponge and the gyroid are built from, and three simulations' helpers, stood in the app's view white and still, under the 16 presets that use them and under whatever was put on after them, while no render had them; they are out of the views now, in every preset and in files saved before, and all 498 presets were checked for anything else the view is given that a render is not: nothing but two lamps parked a kilometre out of sight, which light nothing; a render is the same picture as before. 498 presets. v55: **the clean-up before the presets were finished** - every one of the 498 presets put on a song, every control of its Preset Settings turned and the frame rendered before and after; **Preset Settings** rebuilt from what that found: only what can change the picture is listed, every stage knob, **Shape & Motion** for every visualizer of every preset with the inputs that count for nothing greyed, the whole picture turned where no colour is a knob, the controls that tested quiet folded away; the **Mixxer tab** opening as three screens where it was twelve - Mixxer, Presets, Preset Settings, the other panels closed - with **Render Frame** and **Render MP4 with the song** as buttons; five sliders that stopped short of their own presets' values widened, and Its Own on Black Hole Hall bringing back the colours it was made in; nothing that does something removed. 498 presets. v54: **Modular 5** - audio-reactive techniques as patches: two new modules, the **Chaos** (points thrown through the same few maps until they lie on their fractal) and the **Automaton** (cellular automata seeded by the song), three patches of each - **Fractal Flame**, **Clifford Dust**, **Julia Dust**, **Life Bar**, **Brain Storm**, **Rule 30**; three more pictures on the Screen - **Twister**, **Vector Monitor**, **Arrow Field**; and the Screen's **time slip** (every point reading the song at its own moment, by rings or in blocks) on three of the Modular 3 presets kept in review - **Slipped Traces**, **Echo Hex**, **Spiral Radar**. Every clip's beat sync measured before review. 498 presets. v53: **Modular 4** - **Pulsar Ridges** and **Sonar Rings** re-timed so they land on the beat; six more pictures on the Screen, signals and data: **Signal Waterfall**, **Strip Chart**, **Collider**, **Constellation**, **Terminal**, **Eye Diagram** (the Screen's new **History** lets a picture draw the song's recent past); the Cloner's wire mesh (**Line Along** rows, columns or both, the grid's **Fly**, **Light Fade**, **Light Now**, **Delay Offset**) and three patches of it - **Wire Terrain**, **Wire Tunnel**, **Polar Web**; and three more remixes: **Holo Tunnel**, **Sorted Traces**, **Static Panels**. Every clip's beat sync measured before review. 486 presets. v52: **Modular 3** - six more pictures on the Screen, instruments and data: **Radar Sweep**, **Lissajous Scope**, **Circuit Traces**, **Hex HUD**, **Data Wall**, **Warp Grid**; the Cloner's new shape, the **Line** (with **Line Fill**, Band By **Middle Out** and **Taper**), and three patches of it - **Pulsar Ridges**, **Line Tunnel**, **Sonar Rings**; and three more remixes: **Rolling HUD**, **Rising Core**, **Moshed Wave**. 474 presets. v51: **Modular 2** - the Cloner's new options (a **Tube** of clones lining a tunnel, bands **Across** or **Around**, rows **Delayed by Depth** like a spectrogram, frames with any number of **Sides**, an **Orbit** each clone goes round a beat behind its neighbour) and four patches built on them - **Spectrum Tube**, **Spectrogram**, **Wave Dots**, **Hex Twist** - four more pictures on the Screen - **Polar Tunnel**, **Metaball Lines**, **Kaleido Fractal**, **Matrix Rain** - and four more remixes: **Sorted Storm**, **Sorted Twist**, **Moshed Canyon**, **Crushed Wisp**; Tile Turn dropped. 462 presets. And 15 more **Color Corrections**, 93 now, in a new kind, **Codes & Signals** (ASCII, ASCII Colour, Matrix Code, Anaglyph 3D, Interlaced, Rolling Shutter, Camera Sensor, LiDAR, Scanner Drag, Hologram, Packet Loss, and four more pixel sorts: Rising Sort, Sideways Sort, Melt, Sort Glitch), made of nine new Visual FX; Colour E-Paper and Cracked Screen dropped. v50: **Modular** - patches, not models: two new modules, the **Cloner** (plain shapes on a grid, on rings or down a tunnel, moved by the song through stacked effectors that spread out across them) and the **Screen** (a shader drawing on the song), and eight presets made of them - **Cube Wave**, **Twist Tunnel**, **Phase Rings**, **Tile Turn**, **Plasma Lines**, **Moire**, **Video Synth**, **Raster Bars** - and three remixes of favourites with screen effects on the beat: **Moshed Corners**, **Sorted Corona**, **E-Ink Harmonograph**; **Iris Wall** just its lenses, nothing glowing; **Press Line** built heavy and industrial; Clockwork and Strandbeest dropped. 451 presets. And 15 more **Color Corrections**, 80 now, in two new kinds: **Screens** (Laptop LCD, E-Ink, E-Ink Sketch, Colour E-Paper, Plasma TV, Stadium Screen, LED Sign, Cracked Screen) and **Glitches** (Overcompressed, Deep Fried, Datamosh, Bit Crush, Pixel Sort, Corrupt File, Glitch Pop), made of ten new Visual FX. v49: **Song Machines 6** - five more machines on the song's grid: **Clockwork** (a watch movement ticking a tooth on every beat, its hands counting the bars), **Press Line** (three presses striking exactly on the kick, the snare and the hats, sparks off every strike, the conveyor stepping on the beat), **Strandbeest** (Jansen's walking linkage on the spot, a foot landing on every beat and half beat), **Music Box** (the song's hits as pins on a turning drum, each plucking its tooth as the hit sounds) and **Wave Machine** (pulses in from either end on the kick and the snare, the bass a standing wave); **Harmonograph One Bar** and **Two Bars**, the reset hard on the downbeat; **Iris Wall** in one colour, every iris a detailed lens; **Gimbal** landing every step on its beat. Two new rooms. 442 presets. And 17 **CRT Color Corrections**, 65 now - Trinitron, Arcade Cabinet, Living Room TV, Composite Video, Bad Reception, Degauss, 50s Television, Green Terminal, Mac Classic, Vector Monitor, Projection TV, CCTV, 16-Bit Console, Broadcast Monitor, Neon CRT, Vertical Hold, Office Monitor - made of eight new Visual FX of the tube; **X-Ray** rebuilt as a radiograph; five dropped. v48: **Song Machines 5** - every move starting on the beat: **Flip Dots** (a flip-disc board clattering between patterns of the song: an EQ on the 16ths, kick rings, the beat counted in big digits, wipes, a checker, a pinwheel), **Ripple Tank** (every kick, snare and hat a drop falling to land on its hit, the rings crossing the bass's waves), **Harmonograph** (decaying figures drawn in light, their loops on the beat, a bead a beat), **Iris Wall** (fifteen camera irises opening with their bands, snapping on the 16ths, blinking shut on the downbeat) and **Gimbal** (rings inside rings counting the beats in binary); **Pendulum Wave** hanging in the dark from out of shot, flashing and pushed on the beat; **Beat Cube** snapping onto the beat; Pipe Dream and Speaker Wall dropped. Three new rooms. 435 presets. And 26 more **Color Corrections**, 53 now: cross process, day for night, neon noir, vaporwave, X-ray, blacklight, a heatmap, a holographic foil, home-computer palettes and teletext, and a new Graphic kind - stained glass, mosaic, an LED wall, engraving, cel shading, pop art, blueprint, neon lines - made of thirteen new Visual FX; eight dropped. v47: **Song Machines 4** - four machines locked to the beat grid: **Pendulum Wave** (sixteen pendulums drifting into waves and lining up again on every phrase), **Pipe Dream** (a ball machine landing a ball on every kick, snare, hat and bass note exactly as it sounds), **Beat Cube** (a cube puzzle turning a slice a beat, scrambled and solved again every other bar) and **Speaker Wall** (cones thrown out by their stems, rings of light on the beat, a smoke ring of dust off every kick); two beat versions each of Laser Knots and Ferro Sphere: **Beat Lasers**, **Knot Turns**, **Pulse Sphere**, **Clock Sphere**; the Accretion Disc without its jets; Chladni Plate, Tesla Coil and Hit Galaxy dropped. Two new rooms. 432 presets. And **Color Corrections**: 35 one-click grades for the whole picture, from basic grades to VHS, film, false colour, oil paint, watercolour and dithers, made of ten new Visual FX. v46: **Song Machines 3** - four more machines, each a thing the music plays: **Chladni Plate** (sand on a vibrating plate, every bar the note playing picking its figure), **Tesla Coil** (lightning struck afresh every frame, a burst of arcs on every kick, striking the cage on the snare), **Accretion Disc** (a black hole whose disc is the spectrum ring by ring, orbiting at Kepler's speeds, its far side lensed into a halo) and **Kinetic Rain** (a kinetic sculpture of 524 drops on wires, each ring on its band, every kick a wave); a variant of each of the six kept in review: **Wave Tunnel**, **Laser Knots**, **Ferro Sphere**, **Hit Galaxy**, **Glasswing**, **Gold Ink**; **Stem River** more audio reactive (its Reaction: crests racing away on every hit, the bands jumping and flashing, the light rushing as each stem is loud). Three new rooms. Voice Brush and Step City Corners dropped. 427 presets. v45: **Song Machines 2** - five more machines, each reading something of the song no preset read before: **Ferro Bass** (ferrofluid on a magnet, its spikes standing up with the bass, each ring on its own band so the bassline moves them in and out, every kick a ripple), **Stem River** (the mix shared out between its stems as a river flown over, each band as wide as its stem's share), **Voice Brush** (the voice painted as a sumi-e stroke along a scroll, climbing with its brightness, lifting between phrases, running dry in long ones), **Sound Knots** (each stem's sound wave drawn as a knot of light, its phase portrait) and **Kick Sunflower** (every kick of the song a floret on the golden angle, full grown as the song ends, its sections in rings); and a variant of each of the four kept in review: **Step City Corners**, **Suminagashi Paper**, **Morpho Wings**, **Stem Tunnel**. Five new rooms. Tempo Orrery dropped. 419 presets. v44: **Song Machines** - five presets that each read a part of the music no preset read before: **Step City** (the drum pattern as a city, a building for every sixteenth as tall as the hit on it, the bars to come standing ahead in neon), **Tempo Orrery** (the beat clock as an orrery, each ring lit by what played since its planet last came round), **Stem Ranges** (the four stems as four mountain ranges, each rising with its own), **Suminagashi** (every hit a ring of ink spreading on dark water, the voice a ring at every syllable) and **Stereo Wings** (stained-glass wings as wide as the sound is); five new rooms to light them. From the Fusion Blends review: **Azulejo Tunnel** straight with its tiles' ground see-through, **Damask Tunnel** (Damask Corners without its turns) and **Maki-e Corners** (Maki-e Canyon taking Ring Corners' turns). 411 presets. v43: **Fusion Blends** - favourite presets drawn the way the Fusions draw, one scene each: Ring Corners' wall a leaded stained-glass window, a damask, or three walls of tiles burning away on the hits; Isoline Canyon in gold dust on black lacquer or cut from sheets of paper; HUD Tunnel Open in cloisonne; Data Wisp's fibres in soap film; the corona's wisps along the Hopf fibration; Core Ring on an engine-turned dial; Ring Rush coiled into a nautilus spiral. Preset Settings shows each one's technique. Blocks Corners straight and wide; Cloisonne Ring, Lacquer Corona and Sierra Canyon gone. 404 presets. v42: **Fusion Mixes** - favourite presets with the Fusions in them: Ring Corners with Veil's veils or Blocks' halls through its walls, Hyperspace Storm down Nautilus' well or into Halo, Corona Burst round Lacquer or a Leadlight rose window, Isoline Canyon over Sierra's ranges, Data Wisp in Membrane's soap film, a Papercut portal at the end of HUD Tunnel Open, Core Ring round a Cloisonne heart; Jacquard, Azulejo and Rosette through the blue CRT, the Instant Dither and wo1fs' kaleidoscope; Quasi's shifts on the kicks, Rhombs' tiles fading in. 397 presets. v41: **FX Playlist Fusions** - the second FX Playlist package's 30 presets, each a first-list favourite's motion in a new look (Veil, Halo, Blocks, Prism, Traps, Papercut and 24 more), in a group of their own after FX Playlist, played on the song's beats like the rest. 384 presets. v40: **FX Playlist, round 2** - review notes on the FX Playlist presets: **Circuit Pulse**'s pulses running its traces on the beat (its ring gone), **Flip Wall**'s tiles changing colour on the beat, **Speaker Build** exploding on the kicks, **Net Wave**'s ripples going out on them, **Truchet**'s turns and **Formation Pulse** on the beat; every FX Playlist preset on the song's own beats and bar lines (the FX Drive on Mixxer's beat grid, with a kick of its own); four presets gone; five combos of favourite presets (**Fractal Rooms**, **Gyroid Portal**, **Julia Window**, **Crystal Whorl**, **Black Hole Hall**); and the six simulations kept in review as presets (**Cryo Tube**, **Dry Ice / Mist**, **Melt**, **Fill a Shape with Smoke**, **Spooky Smoke**, **Coffee Steam**), baked the first time they are used and starting again on the bar lines. 354 presets. v39: **FX Playlist** - the 85 audio-reactive presets of a separately made pack (FX Playlist Presets 1.15, rebuilt from YouTube VFX tutorials) as Mixxer presets, each whole as it was made - its own camera, world, light, grade and glow - and played by the song: Mixxer makes the fifteen FX Drive values they move by (level, bass, mid, high, beat, phase, count, eight bands) from every song. 347 presets. v38: **round-11 review notes, the variations, and the Instant Dither**: **Layered Type** as his frame - 5 over 2 in bands of colour out past the frame, closing in chevrons; the **Volumetric Shockwave** one dome at a time on a dark square; the **Gradient Capsules** clean and white-lit; the hologram's white lens gone; the **4D Julia** smooth and half white; **Monkey Pentagon** his clean five-lobed rosette (the dark rays were the cut-away copies' shadows), and the rosettes taking your own models; the **Symbiote**'s arms held between the two shapes, pumping on the beat; the **Pixel Sort Hand** the thumbnail's hand with his painting; **Lens Wires** in tall plumes; the twisted corridors' fighting spins fixed; **Memory Scatter** on the beat; the meteors on the beat with no dust; **Memory Kaleidoscope** flying forward (a new Visual FX, **Zoom Flow**); four presets gone. The variations: two new Looks, **Fractal Tiles** (Fractal Tunnel, Fractal Corners, Fractal Sphere, Fractal Field, Neon Fractal Tunnel, Onion Loop) and **Hologram Corners** (Hologram Corners, Hologram Loop); **Storm Tunnel**, **Tornado** and **Eye of the Storm** from Flash Flight's cloud; the clouds and the wires on the blue CRT; **Memory Scan**; **Bloodshot Pair**. And Krysidian's **Instant Dither** as a Visual FX with thirteen chains, on twelve of the highest-rated presets. 262 presets. v37: **round-10 review notes, the extras, and Bad Normals' shots**: **Point Cloud Scan** with finer dots and any 3D model of yours dropped on the viewport; **Lightning in the Clouds** with no bolts, only the light; the **Tesseract HUD Tunnel** wrecked, tiles missing and hanging loose; **Bloodshot Raw**'s veins real vessels; **Four Doors** shut, the maze never folding back through you; the moon's craters bigger and its meteors round with fading tails; **Memory Smear** with your own picture, and four mixes with other effects; **Flash Flight** and six cloud flights by day and night; his other skies (**Fast Sky**, **Contrails**, **Overcast Sky**, **Dawn Sky**); seven presets gone. Every one of the shots picked from Bad Normals' page made an audio-reactive preset, on eleven new Looks: **SDF Morph**, **Symbiote**, **4D Julia**, **Projector Hologram**, **Shockwave**, **Layered Type**, **Kaleido City** (six rosettes), **Text Trail**, **Glass Flower**, **Gradient Art**, **Pixel Sort Hand**, with **Particle Orb**, **Fractal Ball** and **Onion Dome** on his Looks already here. 238 presets. v36: **round-9 review notes, and Cinematic Cookie's shots**: **Lightning** out of a realistic thick storm cloud (Neb Motion's storm bank) and **Lightning Clouds** flown through it, the bolts half hidden in the cloud and lighting it from within on every strike; **Bloodshot**'s veins reaching right up to the iris, and **Bloodshot Raw** without their glow; **Four Doors** a whole floor of the found tape's hall - a door in each of a bay's four walls - turning left or right into the next hall on the bar; **Tape Corners** at one even speed round the corners, a bit quicker; Fusion Core gone. The variants: **Winding Tunnel** (the light tunnel turning and rising and falling), **Tesseract Green CRT**, **Tesseract Blue CRT** and **Tesseract HUD Tunnel** (tesseracts flown through inside a cylinder of HUDs). Every one of the fourteen shots picked from Cinematic Cookie's page made an audio-reactive preset, on eleven new Looks: **Memory Smear**, **Memory Sea**, **Memory Scatter** (and **Light Rays**), **Light Burst**, **Line World**, **Point Scan**, **Wire Tangle** (Wire Panorama, Lens Wires), **Moon Surface**, **Volumetric Sky**, **Painted Town** and **Particle Vortex**, the **Abstract Light Tunnel** as **Hyperspace Tunnel** - with variants of each; a new Visual FX, **Light Rays**, and three chains. 211 presets. v35: **round-8 review notes, and the artists studied least**: **Contour City** without the floor that caught the light; **Lightning** struck on the hits like the real thing - a new bolt on every kick and snare, the leader down in a frame or two, three return strokes 55 and 120 ms apart, then dark, the sky flashing with each strike; **Door Hall** without the figure, **Found Tape** without side doors, **Red Cut** without bone piles, the whole **Bloodshot** eye in the frame; the **Scope Wall**'s sets showing audio inspectors - a spectrum analyser with peak holds, LED meters, a spectrogram, a goniometer - and only two with static, fine-grained; **Impact Lattice** in place of Impact Greeble; Steel Kaleido, Amber Blaster, Ember Smoke and Amber Radar gone. The variants: **Lightning Clouds** (bolts out to the sides of clouds you fly through), **Four Doors** (the found tape mirrored into the four corners), **Tape Corners** (right-angle turns on the beat). Seven new Looks from the artists with the fewest presets: **Tesseract** and **Fusion Core** (Neb Motion: Wire Tesseract, Nested Tesseracts, Fusion Core, Ice Core), **Hair Tunnel** (Cinematic Cookie: Light Tunnel, Amber Tunnel, Wire Abstract), **LED Cathedral** (Eduard_ov: G6 Cathedral, Gold Cathedral), **Industrial Shaft** (Max Hay: Industrial Shaft, Emergency Shaft), **Dungeon** (XVNI: Dungeon Walk, Spirit Torches) and **Hologram Globe** (CGMatter: Hologram Globe, Alert Globe); two new rigs (**Neon Finish**, **Two Tones**) and a chain (**XVNI Dither**). 178 presets. v34: **round-7 review notes, the requested variants, two new Looks**: the **Bone Tunnel** a dirt hole under the earth now - a narrow lumpy burrow wandering at random, roots hanging from its roof, no rings of light, shaken on the kick, a torch riding with you; **Red Cut** without the LED rings, grungy; the **Lightning Tree** one main channel with branches and twigs off it (no broom of tips), the leader stepping down faint and the channel flashing as it lands; the **Plasma Bridge** seen from under one end, bursting open on the kick, snapping to a new shape on the beat, thrown sideways on the snare, each filament flung out as its band gets loud; the **Door Hall** with real doorways - partitions with stepped architraves, plinths and cornices, wainscot, side doors ajar, bulbs on cords carrying the music, a checker tile floor - no glowing edges, the light washing in from the left and right off screen on the hits (Door Hall, Surveillance and Found Tape, the last two without the figure); **Contour City** and **Rings** on a dull muted blue CRT; the **TV Wall** and **Scope Wall** seen from a camera swinging across them; Rising Heat, Sideways Glitch, Red Pulse, Ember Arc, Broadcast Warp and Storm Tree gone. The variants: green and amber **old HUD** displays (Melt Down HUD and Scope, Domes Radar, Sphere HUD, Blaster HUD and Amber), **Corona Tunnel**, **Warp** and **Spiral** on a muted blue tube and **Ember Smoke** in heavy fog, the impact star **clashing** with Ducky 3D's 3D tunnels (Impact Greeble, Hex and HUD - a preset can stack Looks now), **real eyes** (Real Eye, Blue Eye, Bloodshot), **Glyph Corners** (right-angle turns on the beat over a hologram floor), wo1fs' **Kaleido** on the other artists' (Shock, Hex, Corona, Lightning Kaleido) and their **Visual Mix** on other tunnels (Mix Rings, Hex, Lattice). New Looks: **Corona Tunnel** (Iago Mota) and **Radar Scope** (an old radar HUD: Radar, Amber Radar). Five new Visual FX chains: **Muted Blue CRT**, **Green HUD CRT**, **Amber HUD CRT**, **Kaleido Tube**, **Kaleido Six**. 164 presets. v33: **a large addition - fifty-three presets, sixteen Looks, wo1fs' look**: the
+*This build: 11 December 2026 (v57: **Mixxer is ChimeraMX**, part of the Chimera family - the name, the icon (the family's dot mark with its node lit red, as chimeraFX's is orange and ChimeraLink's blue), the splash, the logo above the drop zone, and the family's look all through the app: graphite panels, silver text, red for what is on, chosen or live, a lighter pill for the choice in a row, and the Archivo typeface; the About page laid out as chimeraFX's, and a web page of its own (`docs/`). Projects made before open as they were: their main workspace takes the new name. v56: **nothing in the view that a render leaves out** - the meshes the lattice, the Menger sponge and the gyroid are built from, and three simulations' helpers, stood in the app's view white and still, under the 16 presets that use them and under whatever was put on after them, while no render had them; they are out of the views now, in every preset and in files saved before, and all 498 presets were checked for anything else the view is given that a render is not: nothing but two lamps parked a kilometre out of sight, which light nothing; a render is the same picture as before. 498 presets. v55: **the clean-up before the presets were finished** - every one of the 498 presets put on a song, every control of its Preset Settings turned and the frame rendered before and after; **Preset Settings** rebuilt from what that found: only what can change the picture is listed, every stage knob, **Shape & Motion** for every visualizer of every preset with the inputs that count for nothing greyed, the whole picture turned where no colour is a knob, the controls that tested quiet folded away; the **ChimeraMX tab** opening as three screens where it was twelve - ChimeraMX, Presets, Preset Settings, the other panels closed - with **Render Frame** and **Render MP4 with the song** as buttons; five sliders that stopped short of their own presets' values widened, and Its Own on Black Hole Hall bringing back the colours it was made in; nothing that does something removed. 498 presets. v54: **Modular 5** - audio-reactive techniques as patches: two new modules, the **Chaos** (points thrown through the same few maps until they lie on their fractal) and the **Automaton** (cellular automata seeded by the song), three patches of each - **Fractal Flame**, **Clifford Dust**, **Julia Dust**, **Life Bar**, **Brain Storm**, **Rule 30**; three more pictures on the Screen - **Twister**, **Vector Monitor**, **Arrow Field**; and the Screen's **time slip** (every point reading the song at its own moment, by rings or in blocks) on three of the Modular 3 presets kept in review - **Slipped Traces**, **Echo Hex**, **Spiral Radar**. Every clip's beat sync measured before review. 498 presets. v53: **Modular 4** - **Pulsar Ridges** and **Sonar Rings** re-timed so they land on the beat; six more pictures on the Screen, signals and data: **Signal Waterfall**, **Strip Chart**, **Collider**, **Constellation**, **Terminal**, **Eye Diagram** (the Screen's new **History** lets a picture draw the song's recent past); the Cloner's wire mesh (**Line Along** rows, columns or both, the grid's **Fly**, **Light Fade**, **Light Now**, **Delay Offset**) and three patches of it - **Wire Terrain**, **Wire Tunnel**, **Polar Web**; and three more remixes: **Holo Tunnel**, **Sorted Traces**, **Static Panels**. Every clip's beat sync measured before review. 486 presets. v52: **Modular 3** - six more pictures on the Screen, instruments and data: **Radar Sweep**, **Lissajous Scope**, **Circuit Traces**, **Hex HUD**, **Data Wall**, **Warp Grid**; the Cloner's new shape, the **Line** (with **Line Fill**, Band By **Middle Out** and **Taper**), and three patches of it - **Pulsar Ridges**, **Line Tunnel**, **Sonar Rings**; and three more remixes: **Rolling HUD**, **Rising Core**, **Moshed Wave**. 474 presets. v51: **Modular 2** - the Cloner's new options (a **Tube** of clones lining a tunnel, bands **Across** or **Around**, rows **Delayed by Depth** like a spectrogram, frames with any number of **Sides**, an **Orbit** each clone goes round a beat behind its neighbour) and four patches built on them - **Spectrum Tube**, **Spectrogram**, **Wave Dots**, **Hex Twist** - four more pictures on the Screen - **Polar Tunnel**, **Metaball Lines**, **Kaleido Fractal**, **Matrix Rain** - and four more remixes: **Sorted Storm**, **Sorted Twist**, **Moshed Canyon**, **Crushed Wisp**; Tile Turn dropped. 462 presets. And 15 more **Color Corrections**, 93 now, in a new kind, **Codes & Signals** (ASCII, ASCII Colour, Matrix Code, Anaglyph 3D, Interlaced, Rolling Shutter, Camera Sensor, LiDAR, Scanner Drag, Hologram, Packet Loss, and four more pixel sorts: Rising Sort, Sideways Sort, Melt, Sort Glitch), made of nine new Visual FX; Colour E-Paper and Cracked Screen dropped. v50: **Modular** - patches, not models: two new modules, the **Cloner** (plain shapes on a grid, on rings or down a tunnel, moved by the song through stacked effectors that spread out across them) and the **Screen** (a shader drawing on the song), and eight presets made of them - **Cube Wave**, **Twist Tunnel**, **Phase Rings**, **Tile Turn**, **Plasma Lines**, **Moire**, **Video Synth**, **Raster Bars** - and three remixes of favourites with screen effects on the beat: **Moshed Corners**, **Sorted Corona**, **E-Ink Harmonograph**; **Iris Wall** just its lenses, nothing glowing; **Press Line** built heavy and industrial; Clockwork and Strandbeest dropped. 451 presets. And 15 more **Color Corrections**, 80 now, in two new kinds: **Screens** (Laptop LCD, E-Ink, E-Ink Sketch, Colour E-Paper, Plasma TV, Stadium Screen, LED Sign, Cracked Screen) and **Glitches** (Overcompressed, Deep Fried, Datamosh, Bit Crush, Pixel Sort, Corrupt File, Glitch Pop), made of ten new Visual FX. v49: **Song Machines 6** - five more machines on the song's grid: **Clockwork** (a watch movement ticking a tooth on every beat, its hands counting the bars), **Press Line** (three presses striking exactly on the kick, the snare and the hats, sparks off every strike, the conveyor stepping on the beat), **Strandbeest** (Jansen's walking linkage on the spot, a foot landing on every beat and half beat), **Music Box** (the song's hits as pins on a turning drum, each plucking its tooth as the hit sounds) and **Wave Machine** (pulses in from either end on the kick and the snare, the bass a standing wave); **Harmonograph One Bar** and **Two Bars**, the reset hard on the downbeat; **Iris Wall** in one colour, every iris a detailed lens; **Gimbal** landing every step on its beat. Two new rooms. 442 presets. And 17 **CRT Color Corrections**, 65 now - Trinitron, Arcade Cabinet, Living Room TV, Composite Video, Bad Reception, Degauss, 50s Television, Green Terminal, Mac Classic, Vector Monitor, Projection TV, CCTV, 16-Bit Console, Broadcast Monitor, Neon CRT, Vertical Hold, Office Monitor - made of eight new Visual FX of the tube; **X-Ray** rebuilt as a radiograph; five dropped. v48: **Song Machines 5** - every move starting on the beat: **Flip Dots** (a flip-disc board clattering between patterns of the song: an EQ on the 16ths, kick rings, the beat counted in big digits, wipes, a checker, a pinwheel), **Ripple Tank** (every kick, snare and hat a drop falling to land on its hit, the rings crossing the bass's waves), **Harmonograph** (decaying figures drawn in light, their loops on the beat, a bead a beat), **Iris Wall** (fifteen camera irises opening with their bands, snapping on the 16ths, blinking shut on the downbeat) and **Gimbal** (rings inside rings counting the beats in binary); **Pendulum Wave** hanging in the dark from out of shot, flashing and pushed on the beat; **Beat Cube** snapping onto the beat; Pipe Dream and Speaker Wall dropped. Three new rooms. 435 presets. And 26 more **Color Corrections**, 53 now: cross process, day for night, neon noir, vaporwave, X-ray, blacklight, a heatmap, a holographic foil, home-computer palettes and teletext, and a new Graphic kind - stained glass, mosaic, an LED wall, engraving, cel shading, pop art, blueprint, neon lines - made of thirteen new Visual FX; eight dropped. v47: **Song Machines 4** - four machines locked to the beat grid: **Pendulum Wave** (sixteen pendulums drifting into waves and lining up again on every phrase), **Pipe Dream** (a ball machine landing a ball on every kick, snare, hat and bass note exactly as it sounds), **Beat Cube** (a cube puzzle turning a slice a beat, scrambled and solved again every other bar) and **Speaker Wall** (cones thrown out by their stems, rings of light on the beat, a smoke ring of dust off every kick); two beat versions each of Laser Knots and Ferro Sphere: **Beat Lasers**, **Knot Turns**, **Pulse Sphere**, **Clock Sphere**; the Accretion Disc without its jets; Chladni Plate, Tesla Coil and Hit Galaxy dropped. Two new rooms. 432 presets. And **Color Corrections**: 35 one-click grades for the whole picture, from basic grades to VHS, film, false colour, oil paint, watercolour and dithers, made of ten new Visual FX. v46: **Song Machines 3** - four more machines, each a thing the music plays: **Chladni Plate** (sand on a vibrating plate, every bar the note playing picking its figure), **Tesla Coil** (lightning struck afresh every frame, a burst of arcs on every kick, striking the cage on the snare), **Accretion Disc** (a black hole whose disc is the spectrum ring by ring, orbiting at Kepler's speeds, its far side lensed into a halo) and **Kinetic Rain** (a kinetic sculpture of 524 drops on wires, each ring on its band, every kick a wave); a variant of each of the six kept in review: **Wave Tunnel**, **Laser Knots**, **Ferro Sphere**, **Hit Galaxy**, **Glasswing**, **Gold Ink**; **Stem River** more audio reactive (its Reaction: crests racing away on every hit, the bands jumping and flashing, the light rushing as each stem is loud). Three new rooms. Voice Brush and Step City Corners dropped. 427 presets. v45: **Song Machines 2** - five more machines, each reading something of the song no preset read before: **Ferro Bass** (ferrofluid on a magnet, its spikes standing up with the bass, each ring on its own band so the bassline moves them in and out, every kick a ripple), **Stem River** (the mix shared out between its stems as a river flown over, each band as wide as its stem's share), **Voice Brush** (the voice painted as a sumi-e stroke along a scroll, climbing with its brightness, lifting between phrases, running dry in long ones), **Sound Knots** (each stem's sound wave drawn as a knot of light, its phase portrait) and **Kick Sunflower** (every kick of the song a floret on the golden angle, full grown as the song ends, its sections in rings); and a variant of each of the four kept in review: **Step City Corners**, **Suminagashi Paper**, **Morpho Wings**, **Stem Tunnel**. Five new rooms. Tempo Orrery dropped. 419 presets. v44: **Song Machines** - five presets that each read a part of the music no preset read before: **Step City** (the drum pattern as a city, a building for every sixteenth as tall as the hit on it, the bars to come standing ahead in neon), **Tempo Orrery** (the beat clock as an orrery, each ring lit by what played since its planet last came round), **Stem Ranges** (the four stems as four mountain ranges, each rising with its own), **Suminagashi** (every hit a ring of ink spreading on dark water, the voice a ring at every syllable) and **Stereo Wings** (stained-glass wings as wide as the sound is); five new rooms to light them. From the Fusion Blends review: **Azulejo Tunnel** straight with its tiles' ground see-through, **Damask Tunnel** (Damask Corners without its turns) and **Maki-e Corners** (Maki-e Canyon taking Ring Corners' turns). 411 presets. v43: **Fusion Blends** - favourite presets drawn the way the Fusions draw, one scene each: Ring Corners' wall a leaded stained-glass window, a damask, or three walls of tiles burning away on the hits; Isoline Canyon in gold dust on black lacquer or cut from sheets of paper; HUD Tunnel Open in cloisonne; Data Wisp's fibres in soap film; the corona's wisps along the Hopf fibration; Core Ring on an engine-turned dial; Ring Rush coiled into a nautilus spiral. Preset Settings shows each one's technique. Blocks Corners straight and wide; Cloisonne Ring, Lacquer Corona and Sierra Canyon gone. 404 presets. v42: **Fusion Mixes** - favourite presets with the Fusions in them: Ring Corners with Veil's veils or Blocks' halls through its walls, Hyperspace Storm down Nautilus' well or into Halo, Corona Burst round Lacquer or a Leadlight rose window, Isoline Canyon over Sierra's ranges, Data Wisp in Membrane's soap film, a Papercut portal at the end of HUD Tunnel Open, Core Ring round a Cloisonne heart; Jacquard, Azulejo and Rosette through the blue CRT, the Instant Dither and wo1fs' kaleidoscope; Quasi's shifts on the kicks, Rhombs' tiles fading in. 397 presets. v41: **FX Playlist Fusions** - the second FX Playlist package's 30 presets, each a first-list favourite's motion in a new look (Veil, Halo, Blocks, Prism, Traps, Papercut and 24 more), in a group of their own after FX Playlist, played on the song's beats like the rest. 384 presets. v40: **FX Playlist, round 2** - review notes on the FX Playlist presets: **Circuit Pulse**'s pulses running its traces on the beat (its ring gone), **Flip Wall**'s tiles changing colour on the beat, **Speaker Build** exploding on the kicks, **Net Wave**'s ripples going out on them, **Truchet**'s turns and **Formation Pulse** on the beat; every FX Playlist preset on the song's own beats and bar lines (the FX Drive on ChimeraMX's beat grid, with a kick of its own); four presets gone; five combos of favourite presets (**Fractal Rooms**, **Gyroid Portal**, **Julia Window**, **Crystal Whorl**, **Black Hole Hall**); and the six simulations kept in review as presets (**Cryo Tube**, **Dry Ice / Mist**, **Melt**, **Fill a Shape with Smoke**, **Spooky Smoke**, **Coffee Steam**), baked the first time they are used and starting again on the bar lines. 354 presets. v39: **FX Playlist** - the 85 audio-reactive presets of a separately made pack (FX Playlist Presets 1.15, rebuilt from YouTube VFX tutorials) as ChimeraMX presets, each whole as it was made - its own camera, world, light, grade and glow - and played by the song: ChimeraMX makes the fifteen FX Drive values they move by (level, bass, mid, high, beat, phase, count, eight bands) from every song. 347 presets. v38: **round-11 review notes, the variations, and the Instant Dither**: **Layered Type** as his frame - 5 over 2 in bands of colour out past the frame, closing in chevrons; the **Volumetric Shockwave** one dome at a time on a dark square; the **Gradient Capsules** clean and white-lit; the hologram's white lens gone; the **4D Julia** smooth and half white; **Monkey Pentagon** his clean five-lobed rosette (the dark rays were the cut-away copies' shadows), and the rosettes taking your own models; the **Symbiote**'s arms held between the two shapes, pumping on the beat; the **Pixel Sort Hand** the thumbnail's hand with his painting; **Lens Wires** in tall plumes; the twisted corridors' fighting spins fixed; **Memory Scatter** on the beat; the meteors on the beat with no dust; **Memory Kaleidoscope** flying forward (a new Visual FX, **Zoom Flow**); four presets gone. The variations: two new Looks, **Fractal Tiles** (Fractal Tunnel, Fractal Corners, Fractal Sphere, Fractal Field, Neon Fractal Tunnel, Onion Loop) and **Hologram Corners** (Hologram Corners, Hologram Loop); **Storm Tunnel**, **Tornado** and **Eye of the Storm** from Flash Flight's cloud; the clouds and the wires on the blue CRT; **Memory Scan**; **Bloodshot Pair**. And Krysidian's **Instant Dither** as a Visual FX with thirteen chains, on twelve of the highest-rated presets. 262 presets. v37: **round-10 review notes, the extras, and Bad Normals' shots**: **Point Cloud Scan** with finer dots and any 3D model of yours dropped on the viewport; **Lightning in the Clouds** with no bolts, only the light; the **Tesseract HUD Tunnel** wrecked, tiles missing and hanging loose; **Bloodshot Raw**'s veins real vessels; **Four Doors** shut, the maze never folding back through you; the moon's craters bigger and its meteors round with fading tails; **Memory Smear** with your own picture, and four mixes with other effects; **Flash Flight** and six cloud flights by day and night; his other skies (**Fast Sky**, **Contrails**, **Overcast Sky**, **Dawn Sky**); seven presets gone. Every one of the shots picked from Bad Normals' page made an audio-reactive preset, on eleven new Looks: **SDF Morph**, **Symbiote**, **4D Julia**, **Projector Hologram**, **Shockwave**, **Layered Type**, **Kaleido City** (six rosettes), **Text Trail**, **Glass Flower**, **Gradient Art**, **Pixel Sort Hand**, with **Particle Orb**, **Fractal Ball** and **Onion Dome** on his Looks already here. 238 presets. v36: **round-9 review notes, and Cinematic Cookie's shots**: **Lightning** out of a realistic thick storm cloud (Neb Motion's storm bank) and **Lightning Clouds** flown through it, the bolts half hidden in the cloud and lighting it from within on every strike; **Bloodshot**'s veins reaching right up to the iris, and **Bloodshot Raw** without their glow; **Four Doors** a whole floor of the found tape's hall - a door in each of a bay's four walls - turning left or right into the next hall on the bar; **Tape Corners** at one even speed round the corners, a bit quicker; Fusion Core gone. The variants: **Winding Tunnel** (the light tunnel turning and rising and falling), **Tesseract Green CRT**, **Tesseract Blue CRT** and **Tesseract HUD Tunnel** (tesseracts flown through inside a cylinder of HUDs). Every one of the fourteen shots picked from Cinematic Cookie's page made an audio-reactive preset, on eleven new Looks: **Memory Smear**, **Memory Sea**, **Memory Scatter** (and **Light Rays**), **Light Burst**, **Line World**, **Point Scan**, **Wire Tangle** (Wire Panorama, Lens Wires), **Moon Surface**, **Volumetric Sky**, **Painted Town** and **Particle Vortex**, the **Abstract Light Tunnel** as **Hyperspace Tunnel** - with variants of each; a new Visual FX, **Light Rays**, and three chains. 211 presets. v35: **round-8 review notes, and the artists studied least**: **Contour City** without the floor that caught the light; **Lightning** struck on the hits like the real thing - a new bolt on every kick and snare, the leader down in a frame or two, three return strokes 55 and 120 ms apart, then dark, the sky flashing with each strike; **Door Hall** without the figure, **Found Tape** without side doors, **Red Cut** without bone piles, the whole **Bloodshot** eye in the frame; the **Scope Wall**'s sets showing audio inspectors - a spectrum analyser with peak holds, LED meters, a spectrogram, a goniometer - and only two with static, fine-grained; **Impact Lattice** in place of Impact Greeble; Steel Kaleido, Amber Blaster, Ember Smoke and Amber Radar gone. The variants: **Lightning Clouds** (bolts out to the sides of clouds you fly through), **Four Doors** (the found tape mirrored into the four corners), **Tape Corners** (right-angle turns on the beat). Seven new Looks from the artists with the fewest presets: **Tesseract** and **Fusion Core** (Neb Motion: Wire Tesseract, Nested Tesseracts, Fusion Core, Ice Core), **Hair Tunnel** (Cinematic Cookie: Light Tunnel, Amber Tunnel, Wire Abstract), **LED Cathedral** (Eduard_ov: G6 Cathedral, Gold Cathedral), **Industrial Shaft** (Max Hay: Industrial Shaft, Emergency Shaft), **Dungeon** (XVNI: Dungeon Walk, Spirit Torches) and **Hologram Globe** (CGMatter: Hologram Globe, Alert Globe); two new rigs (**Neon Finish**, **Two Tones**) and a chain (**XVNI Dither**). 178 presets. v34: **round-7 review notes, the requested variants, two new Looks**: the **Bone Tunnel** a dirt hole under the earth now - a narrow lumpy burrow wandering at random, roots hanging from its roof, no rings of light, shaken on the kick, a torch riding with you; **Red Cut** without the LED rings, grungy; the **Lightning Tree** one main channel with branches and twigs off it (no broom of tips), the leader stepping down faint and the channel flashing as it lands; the **Plasma Bridge** seen from under one end, bursting open on the kick, snapping to a new shape on the beat, thrown sideways on the snare, each filament flung out as its band gets loud; the **Door Hall** with real doorways - partitions with stepped architraves, plinths and cornices, wainscot, side doors ajar, bulbs on cords carrying the music, a checker tile floor - no glowing edges, the light washing in from the left and right off screen on the hits (Door Hall, Surveillance and Found Tape, the last two without the figure); **Contour City** and **Rings** on a dull muted blue CRT; the **TV Wall** and **Scope Wall** seen from a camera swinging across them; Rising Heat, Sideways Glitch, Red Pulse, Ember Arc, Broadcast Warp and Storm Tree gone. The variants: green and amber **old HUD** displays (Melt Down HUD and Scope, Domes Radar, Sphere HUD, Blaster HUD and Amber), **Corona Tunnel**, **Warp** and **Spiral** on a muted blue tube and **Ember Smoke** in heavy fog, the impact star **clashing** with Ducky 3D's 3D tunnels (Impact Greeble, Hex and HUD - a preset can stack Looks now), **real eyes** (Real Eye, Blue Eye, Bloodshot), **Glyph Corners** (right-angle turns on the beat over a hologram floor), wo1fs' **Kaleido** on the other artists' (Shock, Hex, Corona, Lightning Kaleido) and their **Visual Mix** on other tunnels (Mix Rings, Hex, Lattice). New Looks: **Corona Tunnel** (Iago Mota) and **Radar Scope** (an old radar HUD: Radar, Amber Radar). Five new Visual FX chains: **Muted Blue CRT**, **Green HUD CRT**, **Amber HUD CRT**, **Kaleido Tube**, **Kaleido Six**. 164 presets. v33: **a large addition - fifty-three presets, sixteen Looks, wo1fs' look**: the
 round-6 review notes (the clouds, fog and haze cranked up on HUD Clouds, Storm Bolts, Storm Data, Tile Fog and Tile Haze -
 the fog glowing of its own; Lattice Ember darker; Isoline Peaks faster; a **gritty CRT** on Isoline Peaks and Ember;
 the Fibre HUD's fibres in the HUD's blue and waving on the beat; Greeble Pulse's blocks each shifting at its own
@@ -46,7 +49,7 @@ app for every Mac**: the Presets and Looks panels are a
 **gallery** of moving thumbnails - each preset's and Look's own render of a song's drop, playing - filtered by
 artist or section, searched by words, small or large, or **List** for the buttons as before, and the Studio's library
 has **Presets** and **Looks** sections of the same moving tiles (a click builds one; Command-Z takes it back);
-**Mixxer.app carries its stem splitter and beat tracker** (PyTorch, Demucs' three models, Beat This! and their
+**ChimeraMX.app carries its stem splitter and beat tracker** (PyTorch, Demucs' three models, Beat This! and their
 weights: 1.3 GB), so a copy sent to another Mac splits and analyses songs with nothing to install, and turns on that
 Mac's GPU the first time it opens; the round-4 review notes: the Cable Bundle smoother (400 points a cable, the kick's
 bulge eased) with its light born in view so the dashes land on the hits, HUD Tunnel and HUD Tunnel Open lit on the
@@ -89,7 +92,7 @@ house lights; Shell Lantern's rims a third as thick, Storm Orb moving with the k
 flipping on the beat, Speed Lines' speed driven by the song; Twist Frames, Hex Sun, Spark Orb and Storm Rings gone,
 and Spark Orb, Kaleidoscope Cube and Ring Wells off the Looks panel. v27: **the presets redone from the artists'
 skills**: 24 one-click scenes, two or three from each of the nine artists, made only from their techniques (none of
-Mixxer's older Looks, sets or Visual FX chains), each lit by its artist's own **rig** with the house stage off: the
+ChimeraMX's older Looks, sets or Visual FX chains), each lit by its artist's own **rig** with the house stage off: the
 house lights, wet floor and fog go off and the artist's world, lights, haze, ground and grade come on (any other set
 brings the house stage back, or **House Stage Back** in Atmosphere & Light); thirteen new Looks (Storm Orb, Fractal
 Bloom, Shell Lantern, Spectrum Bloom, Crackle Ring, Pulse Sphere, Vortex Ring, Spark Orb, Warp Tunnel, Speed Lines,
@@ -99,7 +102,7 @@ builds.
 v26: **Presets**: twenty one-click scenes, two or three from each of nine artists (Bad
 Normals, CGMatter, Ducky 3D, Eduard_ov, Iago Mota, TheMathewFlames, Max Hay, MTR Animation, XVNI), each built round
 one of their pattern, tunnel or repeat techniques: a Look, a set, the effects on it, the accent, the camera and the
-grade, some with a Visual FX chain (the **Presets** panel above Looks, the Library's **Presets** tab, Mixxer ›
+grade, some with a Visual FX chain (the **Presets** panel above Looks, the Library's **Presets** tab, ChimeraMX ›
 **Presets**); made from what v26 adds: eight Looks (Ripple Cells, Op-Art Ring, ASCII Tunnel, Spiral Mandala, Music
 Rings, Razor Tunnel, Shock Corona, Aurora), eight sets (Twist Frames, Cable Throat, Hex Sun Tunnel, Laser Corridor,
 Wormhole, Data Corridor, Grave Rows, Monitor Room), four Visualizer Effects (Kaleidoscope, Pixel Drip, Depth Echoes,
@@ -116,7 +119,7 @@ the techniques of six artists (Max Hay, Ducky 3D, CGMatter, Y2K, XVNI, wo1fs: ho
 not their scenes), listed by artist; a **Surface** for every visualizer (Dark Metal as before, or Hologram, Rim Light,
 Chrome, Embers, Phosphor, Tritone); of the old sets only **Void** and **Transparent** stay. v22: **Auto Shots With ›
 Eduard**, a new choice next to Machine Shots and BPM Cameras:
-Eduard_ov's cut timing and camera moves from the /eduard skill's kit, at Mixxer's 24 fps. Shots of 6 to 8 beats, a
+Eduard_ov's cut timing and camera moves from the /eduard skill's kit, at ChimeraMX's 24 fps. Shots of 6 to 8 beats, a
 build's last cuts 4, 2, 1 and 1 beats into the drop, a Drop Punch lunging in on the drop's downbeat, every cut on a
 beat; his 14 moves (Worm Push, Orbit Whip, Ground Skim ...) built round the subject with his kick shake; today's Auto
 Shots unchanged. v21: **every camera Auto Shots places is on the beat**: where none of your favourites
@@ -125,7 +128,7 @@ Machine Shot lands on the frame nearest its beat (before: up to a frame late); t
 off the beat; a BPM camera cut short by the song's end keeps its hits on beats; BPM Cameras checked through every tempo
 change the Track panel makes; **×2 and ÷2 are exact**: twice the beats (one in the middle of every two) or every other
 one (bar 1's kept), in every grid mode, a tempo map part by part, a tempo you typed too, and ×2 then ÷2 puts it back
-exactly (before, Mixxer tracked the song again near the new tempo: x2 on Wraith's 174 gave 177 BPM in 15 parts); a BPM
+exactly (before, ChimeraMX tracked the song again near the new tempo: x2 on Wraith's 174 gave 177 BPM in 15 parts); a BPM
 camera whose first bar falls before the song after a tempo change is planned from that bar line (a cut shot there
 used to vanish). v20: **BPM Cameras**, the Music Catalogue's 35 camera shots built from the song's own
 beats (the lab's engine 1.3, as approved in review), in the library's BPM Cameras section and on the camera lines: every
@@ -144,7 +147,7 @@ the Shots view has the column under the monitor to itself (the Scope under it is
 gone; a Studio from before loses it on its own); **New Camera: 1, 2, 4 or 8 bars** above the shots sets how long a
 shot you drop in is; every camera line has a **colour** of its own and its cameras wear it, like regions in Logic
 (blue, green, orange, pink ... in turn, never a neighbour's); right-click a camera › **Length** for 1 to 16 bars from
-where it starts; a note says when Mixxer was updated while open (quit and reopen it). v17: the project tempo is kept
+where it starts; a note says when ChimeraMX was updated while open (quit and reopen it). v17: the project tempo is kept
 with the scene and comes from Beat This! when it is sure, with its confidence in the Track panel and a warning where
 its two runs hear different tempos; blast beats are never felt at double time; the **Tempo Check** lists every song's
 tempo as each detector hears it; your **favourite shots** (a star on every shot) drive **Auto Shots by pace** (calm
@@ -156,8 +159,8 @@ playing, to drag onto the camera lines, and the Empty Camera (a camera with no k
 cycle (loop) is gone: the whole ruler moves the playhead. v15: cameras you drag: + a camera synced to the bars, ×2 /
 ½, Shift-click for another shot; the Tracks view scrolls with a two-finger swipe and Option-swipe scrubs. v14:
 optional models: Bass Notes with Basic Pitch, Suggest Look with CLAP; Fit Shots to the Look; the DreamSequence camera
-removed). The Mixxer panel shows the exact build that is running (`Mixxer build <date time>`).*
-Mixxer splits the song into stems on the Apple GPU with the model you pick (Demucs, BS-RoFormer SW, or a model per
+removed). The ChimeraMX panel shows the exact build that is running (`ChimeraMX build <date time>`).*
+ChimeraMX splits the song into stems on the Apple GPU with the model you pick (Demucs, BS-RoFormer SW, or a model per
 stem; DrumSep splits the drums further into kick, snare, toms, hi-hat and cymbals), or takes the stems you already
 have, analyses it (tempo and beat
 grid, key, chords, loudness, sections and drops), bakes StemSync-style channels and builds a 3D waveform scene: on
@@ -166,13 +169,13 @@ accent colour). Everything after that is sliders.
 
 ## Quick start
 
-1. Open **Mixxer.app** (this folder). You can drag it to Applications. It opens straight onto the drop zone, in the
+1. Open **ChimeraMX.app** (this folder). You can drag it to Applications. It opens straight onto the drop zone, in the
    **transparent template**: no background, floor or fog, only the visualizers over a checkerboard (alpha), and
    renders come out as ProRes 4444 with alpha. Pick any set under **Environment** for a full scene. To put
-   Mixxer on another Mac, send this app alone (v31: see *Sending Mixxer to another Mac*).
-2. **Import the song or its stems**: the two buttons at the top of the Mixxer panel (also in the Mixxer menu and the
+   ChimeraMX on another Mac, send this app alone (v31: see *Sending ChimeraMX to another Mac*).
+2. **Import the song or its stems**: the two buttons at the top of the ChimeraMX panel (also in the ChimeraMX menu and the
    Studio's Inspector), or drag the files onto the viewport. WAV, AIFF, MP3, M4A, FLAC, OGG and CAF all work.
-   - **Import Song**: one file, the full mix. Mixxer splits it into stems first with the model picked under
+   - **Import Song**: one file, the full mix. ChimeraMX splits it into stems first with the model picked under
      **Import Options › Model** (Demucs *Fast*: about 6–15 s for a song; see *Stem models, stem sets and Split Drums*)
      and then analyses it.
    - **Import Stems**: select **all the stem files at once** in the file browser (Shift- or Command-click, or **A**
@@ -197,7 +200,7 @@ accent colour). Everything after that is sliders.
    The **Library** panel there has every Preset, Look, set, accent colour, Visual FX preset and camera idea one click
    away.
 6. **Render the Blender way**: **F12** renders the frame you're on, **Ctrl F12** (Render › Render Animation) the song;
-   the Mixxer panel has both as buttons (v55: **Render Frame**, **Render MP4 with the song**), with the folder the
+   the ChimeraMX panel has both as buttons (v55: **Render Frame**, **Render MP4 with the song**), with the folder the
    render goes to. A new song presets Blender's output once: in the transparent template (the default) a QuickTime
    **ProRes 4444 with alpha** and the song's audio; in any other set an MP4 (H.264 + AAC, with the song's audio);
    1080p over the song's frames, into `~/Movies/Mixxer/<song>/`. Everything else is Blender's own Render and Output
@@ -206,7 +209,7 @@ accent colour). Everything after that is sliders.
    in the scene) into a visualizer that emits the music; **Add › Pyro & Smoke** fires flame jets, fireballs or CO2
    smoke on the kick (or any instrument's hits); **Camera › Orbit** turns the camera 360° around the stage in 4, 8,
    16 or 32 bars, or at a speed that follows the song and speeds up into each drop (see the sections below).
-8. **A scene made with StemSync** (the add-on, or Claude's StemSync skill) opens in Mixxer as it is: **Mixxer menu ›
+8. **A scene made with StemSync** (the add-on, or Claude's StemSync skill) opens in ChimeraMX as it is: **ChimeraMX menu ›
    Open StemSync Scene in the Studio** and the Mixer's sends, mute / solo and effects drive its own animation (see
    *StemSync scenes in the Studio*).
 9. **Cameras on the bars, lights on the beat, balls on the kick**: in the Studio's **Cameras** track (at the top of
@@ -221,35 +224,35 @@ accent colour). Everything after that is sliders.
    a closed group of lines), **Drum Cam** cuts to a new shot on the drums (the **Shots** button in the 3D view's
    header has it all too). The **Kinetic** tab in the 3D view's sidebar turns a logo or a visualizer into balls that burst on
    the kick (see *Section cameras* and *Kinetic* below).
-10. **No file? Stream what the Mac is playing**: **Mixxer menu › Stream Audio from This Mac** (or **Live Audio from
-   This Mac** in the Mixxer panel: v55, folded away until you open it). SoundCloud or YouTube in Chrome, Spotify,
+10. **No file? Stream what the Mac is playing**: **ChimeraMX menu › Stream Audio from This Mac** (or **Live Audio from
+   This Mac** in the ChimeraMX panel: v55, folded away until you open it). SoundCloud or YouTube in Chrome, Spotify,
    Music: the visualizers follow it live while the timeline loops (see *Live* below). The first time, macOS asks
-   whether Mixxer may record the Mac's audio: click **Allow**.
+   whether ChimeraMX may record the Mac's audio: click **Allow**.
 11. **How fast it feels**: every song gets an `intensity` channel and a felt tempo per section ("tracked 220 BPM,
    feels like 110, half time"), shown in the Studio's **Feel** track and **Track › Feel & Intensity**. With
    **Feel-based timing** (on for songs analysed from now on, off for the ones you analysed before) the section
    cameras' laps, Auto Shots and the song-following orbit follow it (see *How fast it feels* below).
 
-The first time you drop a song from Desktop, Documents or Downloads, macOS asks whether Mixxer may open files there:
+The first time you drop a song from Desktop, Documents or Downloads, macOS asks whether ChimeraMX may open files there:
 click **Allow**.
 
-## Sending Mixxer to another Mac (v31)
+## Sending ChimeraMX to another Mac (v31)
 
-Mixxer.app is all another Mac needs: send the app alone.
+ChimeraMX.app is all another Mac needs: send the app alone.
 
-- **Inside it**: Blender 5.2.2 with Mixxer and everything Mixxer makes its scenes from (the presets, Looks, sets,
+- **Inside it**: Blender 5.2.2 with ChimeraMX and everything ChimeraMX makes its scenes from (the presets, Looks, sets,
   surfaces, rigs, the gallery's thumbnails, the shot library), and since v31 the stem splitter and the beat tracker:
   PyTorch, Demucs with its three models (Fast, 6 stems, Best), Beat This! and its checkpoint - 1.3 GB of the app's
   2.2 GB, in `Contents/Resources/mixxer_runtime`. So a Mac without them imports, splits and analyses a song straight
   away, with nothing to download or install.
-- **Sending it**: zip it in the Finder (right-click › **Compress "Mixxer"**) and AirDrop the zip, or copy the app to
-  a drive. On the other Mac, drag Mixxer.app into Applications. It needs an Apple-silicon Mac (M1 or later).
+- **Sending it**: zip it in the Finder (right-click › **Compress "ChimeraMX"**) and AirDrop the zip, or copy the app to
+  a drive. On the other Mac, drag ChimeraMX.app into Applications. It needs an Apple-silicon Mac (M1 or later).
 - **The first time it opens**: macOS stops an app that came from another Mac and isn't from the App Store ("Apple
   could not verify ..."). Click **Done**, then **System Settings › Privacy & Security › Open Anyway** (once). Or, in
-  Terminal: `xattr -dr com.apple.quarantine /Applications/Mixxer.app`. Mixxer then sets itself up: its own
+  Terminal: `xattr -dr com.apple.quarantine /Applications/ChimeraMX.app`. ChimeraMX then sets itself up: its own
   preferences (the Apple GPU on), that Mac's GPU for Cycles, and links to the packed model weights in its own
   folder (`~/Library/Application Support/Mixxer/runtime`). That Mac's Blender and its settings are not touched.
-- **Your own runtime wins**: on a Mac that already has Mixxer's runtime installed (from an earlier Mixxer), Mixxer
+- **Your own runtime wins**: on a Mac that already has ChimeraMX's runtime installed (from an earlier ChimeraMX), ChimeraMX
   uses that one; the packed one is used where none is installed, or where one is missing a part.
 - **Not packed** (all optional, as before): BS-RoFormer SW and DrumSep (1.8 GB together: **Install** downloads them
   the first time you pick them), Bass Notes and Suggest Look (installed from their panels), and the Kinetic panel's
@@ -261,28 +264,28 @@ Mixxer.app is all another Mac needs: send the app alone.
   beats with Beat This!, built every preset and Look and rendered a few, reading nothing from outside the app
   and writing nothing into it; the gallery's thumbnails all inside it.
 
-## Claude inside Mixxer, and long renders
+## Claude inside ChimeraMX, and long renders
 
-- **`Open Mixxer for Claude.command`** opens Mixxer with a door open for an agent: Blender's own MCP add-on, switched
-  on for that session only, on port 9877. Mixxer opened the usual way has no door. The agent's side is `agent/`:
-  `mixxer_kit.py`, short calls for what you do in the panels, and the MCP server itself, which runs on Mixxer's own
-  Python.
+- **`Open Mixxer for Claude.command`** opens ChimeraMX with a door open for an agent: Blender's own MCP add-on,
+  switched on for that session only, on port 9877. ChimeraMX opened the usual way has no door. The agent's side is
+  `agent/`: `mixxer_kit.py`, short calls for what you do in the panels, and the MCP server itself, which runs on
+  ChimeraMX's own Python.
 - **Long renders**: `agent/render_song.py` renders a saved project with no window, 240 frames at a time, each chunk by
-  a fresh background Mixxer. A frame that is there is never rendered again, so the same command carries on after a
+  a fresh background ChimeraMX. A frame that is there is never rendered again, so the same command carries on after a
   stop or a crash.
 
 ## Where the settings are
 
-- **The Mixxer tab in the Properties editor** (the "details panel" on the right, now about a quarter of the window):
-  the **music-note icon** at the top of its tab column. Every Mixxer setting is there, in panels like Blender's own
-  tabs: Mixxer (import, play; Optional Models under it), Studio & 2D Views, Track (tempo, feel & intensity, bass notes, time
+- **The ChimeraMX tab in the Properties editor** (the "details panel" on the right, now about a quarter of the window):
+  the **music-note icon** at the top of its tab column. Every ChimeraMX setting is there, in panels like Blender's own
+  tabs: ChimeraMX (import, play; Optional Models under it), Studio & 2D Views, Track (tempo, feel & intensity, bass notes, time
   signature, click, display), Looks (with My Looks and Suggest Look), Environment, Visualizers (Shape & Motion, Audio Reactions, Glow & Colour, Placement), Atmosphere & Light,
   Post, Camera, Section Cameras & Beat Lights (with the Shot Library), Reactivity. Blender's other tabs (render,
-  output, world, object ...) are still below it: rendering is set up there, Blender's way. The Mixxer panel shows
-  where the next render goes, and the build of Mixxer that is running (`Mixxer build <date time>`).
-- The 3D view's sidebar (N) is Blender's own again: the Mixxer panels that used to be there live in the music tab.
+  output, world, object ...) are still below it: rendering is set up there, Blender's way. The ChimeraMX panel shows
+  where the next render goes, and the build of ChimeraMX that is running (`ChimeraMX build <date time>`).
+- The 3D view's sidebar (N) is Blender's own again: the ChimeraMX panels that used to be there live in the music tab.
   Its **Kinetic** tab is the bundled Kinetic add-on, with **Sync to the Music** on top.
-- **The workspace tabs** at the top: **Mixxer** (the 3D view), **Studio** (Logic's main window), **Post**
+- **The workspace tabs** at the top: **ChimeraMX** (the 3D view), **Studio** (Logic's main window), **Post**
   (compositor), **Nodes** (geometry nodes).
 
 ## What happens on a drop
@@ -307,7 +310,7 @@ back at once.
 
 ## Stem models, stem sets and Split Drums
 
-**Import Options › Model** (in the Mixxer panel; the Studio's Inspector has the same) picks the splitter for the
+**Import Options › Model** (in the ChimeraMX panel; the Studio's Inspector has the same) picks the splitter for the
 next drop. Under the menu the picker shows the model's stems, its size and whether it is on this Mac yet, how long
 a 4-minute song takes on this Mac, and its license note:
 
@@ -324,7 +327,7 @@ Times were measured on a 4-minute song on the Mac these were built on (an M4 Pro
 times measured on yours once a model has run (until then these). A song splits once per model: everything after that
 (another set, Split Drums off and on again, a re-analysis) reuses it. Weights download the first time a model is used (with a progress bar; a
 stopped download resumes, each file is checked against its SHA-256), or right away with the **Download** button next
-to it; BS-RoFormer SW asks first and shows what is known about its license. They go into Mixxer's own runtime, never
+to it; BS-RoFormer SW asks first and shows what is known about its license. They go into ChimeraMX's own runtime, never
 into your other Python or Blender. One model runs at a time and is unloaded before the next, so even Compare Models
 needs about as much memory as its biggest model.
 
@@ -340,7 +343,7 @@ not a quality score (SDR-style numbers don't say how good stems sound).
 
 **Per stem (Advanced).** **Model › Per stem**, then a model for drums, bass, vocals, guitar, keys and other (say drums
 and bass from BS-RoFormer SW, vocals from *Best*). **Other** can be *the rest of the mix*: the mix minus every stem
-you picked, so the set adds up to the song exactly. Mixxer runs each model the picks need (once: their splits are
+you picked, so the set adds up to the song exactly. ChimeraMX runs each model the picks need (once: their splits are
 kept), takes each stem from its model and keeps the result as a set of its own.
 
 **Compare Models.** Under Advanced or in the Stem Sets panel: pick two or three models and click **Compare Models**.
@@ -359,18 +362,18 @@ hats works the same with Split Drums off.
 
 ## Live: stream what this Mac plays
 
-**Mixxer menu › Stream Audio from This Mac** (or **Stream Audio from This Mac** under Import in the Mixxer panel) makes
+**ChimeraMX menu › Stream Audio from This Mac** (or **Stream Audio from This Mac** under Import in the ChimeraMX panel) makes
 the visualizers follow whatever the Mac is playing right now: SoundCloud or YouTube in Chrome or Safari, Spotify,
 Music, a DJ app. Nothing to import.
 
-- **What it listens to**: the menu under the button, or **Mixxer menu › Stream Audio From**. **Everything this Mac
-  plays** (the default; Mixxer's own sound is left out), **one app** (the apps playing sound right now come first:
+- **What it listens to**: the menu under the button, or **ChimeraMX menu › Stream Audio From**. **Everything this Mac
+  plays** (the default; ChimeraMX's own sound is left out), **one app** (the apps playing sound right now come first:
   Google Chrome, Safari, Spotify ...), or an **input device** (a microphone, an audio interface, BlackHole or
   Loopback). ⟳ looks again for apps and devices. Picking another source while streaming switches to it at once.
-- **The first time**, macOS asks whether **Mixxer** may record this computer's audio: click **Allow**. It is the
+- **The first time**, macOS asks whether **ChimeraMX** may record this computer's audio: click **Allow**. It is the
   *Screen & System Audio Recording* privacy setting (for an input device: *Microphone*); **Open Privacy Settings** in
   the panel goes there if you clicked Don't Allow. Nothing is recorded or saved: the sound goes straight into the
-  analysis. Mixxer.app is signed on this Mac only, so macOS may ask again after Mixxer is rebuilt.
+  analysis. ChimeraMX.app is signed on this Mac only, so macOS may ask again after ChimeraMX is rebuilt.
 - **The loop**: playback starts by itself and loops frames 1–1080 (45 s at 24 fps; exactly 24 bars at 128 BPM). Change
   **Loop (frames)** if you like: nothing depends on it. The visualizers read the last 16 seconds of sound with "now"
   at the playhead, and the beat count runs on through the loop point, so the camera's 4/4 orbit, every trail and
@@ -386,26 +389,26 @@ Music, a DJ app. Nothing to import.
   live energy and the drops as they come (Calm / Verses / Drop, eased over **Speed changes over**).
 - **Visual delay**: Bluetooth headphones and speakers play late (AirPods about 150–250 ms): set it and the visuals
   wait for the sound you hear.
-- **Stop** (or **Mixxer menu › Stop Streaming**) puts the scene back exactly as it was: the song you had loaded (its
+- **Stop** (or **ChimeraMX menu › Stop Streaming**) puts the scene back exactly as it was: the song you had loaded (its
   data, keys, frame range, markers, Song Scenes, the section cameras and Blender's audio), or the empty stage.
   Importing a song stops live mode first. The Studio, the Track panel, Audio FX and the song render settings are about
   a song, so they wait until you stop; **F12** still renders the frame on screen.
 - Everything this Mac plays and one app need macOS 14.2 or later (Core Audio process taps); input devices work on any
   macOS.
 
-How it works: the helper `mixxer-audiotap` inside Mixxer.app (a Core Audio process tap read through a private
-aggregate device) streams 32-bit float stereo to Mixxer through a pipe; `engine/live_dsp.py` analyses it one video
+How it works: the helper `mixxer-audiotap` inside ChimeraMX.app (a Core Audio process tap read through a private
+aggregate device) streams 32-bit float stereo to ChimeraMX through a pipe; `engine/live_dsp.py` analyses it one video
 frame at a time; `live.py` writes the same `MX_DATA_*` meshes and `AUDIO_CTRL` channels a song has, with "now" at a
 fixed place in 16 s of history and every layer's **Start Frame** following the playhead.
 
 ## Presets: the artists' scenes in one click
 
-**Presets** (its own panel above Looks, the Library's **Presets** tab in the Studio, and Mixxer › **Presets**) build a
+**Presets** (its own panel above Looks, the Library's **Presets** tab in the Studio, and ChimeraMX › **Presets**) build a
 whole scene on the song in one click: the visualizer, the set, the effects on it, the accent colour, the camera and
 the grade, some with a Visual FX chain on the Stereo Out, and (since v27) the artist's own light. v27 redid the
 batch from nine artists' skills only (Bad Normals, CGMatter, Ducky 3D, Eduard_ov, Iago Mota, TheMathewFlames, Max
 Hay, MTR Animation, XVNI): every piece of every preset is one of their techniques (v26's Looks, sets and effects and
-v27's, below) and none is one of Mixxer's older Looks, sets or Visual FX chains; and each is lit by its artist's
+v27's, below) and none is one of ChimeraMX's older Looks, sets or Visual FX chains; and each is lit by its artist's
 **rig** with the house stage off. Everything is built from the song's baked data and simple drivers, so a preset
 plays, scrubs and renders exactly, follows a new song, and nothing runs at render time. Hover a button for what it
 is and whose light it uses; the one built last stays pressed in. Since v39 the group **FX Playlist** holds
@@ -956,9 +959,9 @@ Measured on All Is Fair (`tests/bl_v38.py`, 89 checks): the thumbnail's arm and 
 | **Moonlit Clouds** ("looks the best/most real") | kept as it is; on the CRT and dithered |
 
 **The Instant Dither** (Visual FX, Retro): Krysidian's Instant Dither, rebuilt independently from an instant-dither skill as one of
-Mixxer's screen effects - the picture sharpened a touch and cut into blocks (**Pixelate**, in pixels at 1080p), every
+ChimeraMX's screen effects - the picture sharpened a touch and cut into blocks (**Pixelate**, in pixels at 1080p), every
 colour channel cut to a few levels (**Color Amount**) with a 4x4 Bayer dither between them, the levels spaced as you see
-them through Mixxer's view, in its own colours or a **Palette** (red-lime-purple, one colour, four handheld greens,
+them through ChimeraMX's view, in its own colours or a **Palette** (red-lime-purple, one colour, four handheld greens,
 grey); the kick makes the blocks bigger. Its chains: **Instant Dither**, **Fine Dither**, **8-Colour Dither**,
 **Chunky Dither**, **Dither Palette**, **Handheld Dither**, **Ice Dither**, **Amber Dither**, **Blood Dither**,
 **Mono Dither**, **Dithered Tape**, **Dithered Red Cut**, **Dithered Blue CRT**.
@@ -987,20 +990,20 @@ The dithered batch - the highest-rated presets, each as it is with a dither over
 *The FX Playlist pack is not in the public copy: a build of it has none of these presets, the Fusions or the Fusion Mixes.*
 
 A separate project rebuilt 148 YouTube VFX tutorials as Blender 5.2 presets, **FX Playlist Presets 1.15** (kept in
-`~/FxPlaylistLab`, its read-me for Mixxer in `handoff/MIXXER_HANDOFF.md`). The 85 of them that are audio-reactive
-became Mixxer presets in v39, 81 since v40 dropped four; v40 added five combos of them and six of the package's
+`~/FxPlaylistLab`, its read-me for ChimeraMX in `handoff/MIXXER_HANDOFF.md`). The 85 of them that are audio-reactive
+became ChimeraMX presets in v39, 81 since v40 dropped four; v40 added five combos of them and six of the package's
 simulations (*FX Playlist, round 2*, below). They are a group of their own, **FX Playlist**, at the end of the Presets
 panel (since v41 the second package's 30 Fusions follow it: *FX Playlist Fusions*, below; since v42 the *Fusion
 Mixes* come last) and in the gallery, sorted into its kinds: Tunnels 16, HUDs 12, Terrain 9, Orbs & Cores 18, Rings
 20, Cables & Lines 11 and Scenes 6 (the simulations). Each comes in whole, the way it was made, and the song plays it:
 
 - **Its own camera, world, light and materials, its grade and its glow.** Its grade is AgX with the Punchy look at
-  exposure 0; its glow is the Glare nodes of its own compositor, which go into Mixxer's compositor as a step, with the
+  exposure 0; its glow is the Glare nodes of its own compositor, which go into ChimeraMX's compositor as a step, with the
   house bloom, lens, vignette and grain set to nothing. It looks like its preview, and **Visual FX** still go on top of
   it.
 - **Its FX Drive, played by the song.** Everything in these presets moves by fifteen values on one empty, the FX
   Drive: `level`, `bass`, `mid`, `high`, `beat`, `phase` (a clock that runs with the music), `count` (beats so far) and
-  eight octave bands `s1`-`s8`. Mixxer makes them from the song the way the package's own demo made them and keys the
+  eight octave bands `s1`-`s8`. ChimeraMX makes them from the song the way the package's own demo made them and keys the
   FX Drive once a frame. When you drop in a new song, it keys them again. Since v40 the beat, the clock and the count
   come from the song's beat grid, and the drive has four more values (`kick`, `kcount`, `kago`, `snap`).
 - **Its own framing.** Song Scenes (Auto Shots, Drum Cam, BPM cameras) stay off while one of these is on. Each one
@@ -1038,7 +1041,7 @@ Mixes* come last) and in the gallery, sorted into its kinds: Tunnels 16, HUDs 12
   without one.
 
 **Where they are kept.** A new analysis stores the values with the song (`fxp_*` in `arrays.npz`). A song analysed
-before v39 gets them the first time one of these presets goes on it: Mixxer reads its sound again, which takes a
+before v39 gets them the first time one of these presets goes on it: ChimeraMX reads its sound again, which takes a
 fraction of a second, and keeps them. If the sound isn't on this Mac, it works them out from the cache's spectrum.
 
 On **Diluted 2** (50 s, 159 BPM): 119 beats, 143 a minute. These are the kicks, not every beat of the grid. `phase`
@@ -1050,15 +1053,15 @@ runs from 0 to 25. (Since v40 they are the grid's 123 beats and 31 bars, and `ph
 - 12 are smoke, fire and liquid simulations that only work with a baked cache. Baked at the package's own
   resolution (64 voxels across for the smoke, 96 and 128 for the two liquids), each takes 5 to 35 s on the M4 Pro and
   20 to 191 MB, except Spooky Smoke at 816 MB (its noise detail): 1.7 GB of data for the 12. On 13 November they were
-  baked and rendered for a look, outside Mixxer, into an external SSD's `renders/fxp_sims_DELETE_AFTER_REVIEW` (every file
+  baked and rendered for a look, outside ChimeraMX, into an external SSD's `renders/fxp_sims_DELETE_AFTER_REVIEW` (every file
   marked `NEEDS-CACHE_`, a folder to delete after the review; 9.2 GB there, because that drive keeps every small
   file in a 1 MB block). They are in the *Needs a cache* section of the review page. Since v40 the six kept in review are
-  Mixxer presets, baked the first time they are used (*FX Playlist, round 2*, below).
+  ChimeraMX presets, baked the first time they are used (*FX Playlist, round 2*, below).
 - Some are particle and cloth pieces that only work played from their first frame.
 - 3 are stills.
 - 33 of them are Cycles scenes.
 
-**What Mixxer carries:** `src/mixxer/assets/fxp/`, holding `FX Playlist Presets - All.blend` (27 MB, the package's
+**What ChimeraMX carries:** `src/mixxer/assets/fxp/`, holding `FX Playlist Presets - All.blend` (27 MB, the package's
 all-in-one file, compressed) and `fxp_presets.json` (the index: each preset's name, description, the tutorials it came
 from and what it listens to).
 
@@ -1152,7 +1155,7 @@ Measured on the M4 Pro (`tests/bl_v39.py`, 20 checks). Each of the 85 builds in 
 | **Gyroid** | Tunnels | level, bass, beat, phase, s1-s8 | Scivis Guide, Seanterelle, Cartesian Caramel |
 | **Loom** | Tunnels | level, beat, phase, s1-s8 | ibotpl, Syn, Cartesian Caramel |
 
-**347 presets** (262 of Mixxer's own and the 85 FX Playlist).
+**347 presets** (262 of ChimeraMX's own and the 85 FX Playlist).
 
 ### FX Playlist, round 2: on the beat, the requested changes, five combos, the simulations (v40)
 
@@ -1162,19 +1165,19 @@ From the marks on the *FX Playlist Review* page (83 Keep, 4 Change, 10 Drop):
 the package finds its own beats (a rise of the bass) and runs its clock (`phase`) on loudness, so whatever steps on
 that clock (Truchet's turns, the Automaton's ticks, the Cymatics' changes) fell anywhere in the bar. The presets were
 made for a clock of one unit a bar. When the song has a beat grid (eight beats or more), the FX Drive now runs on the
-beats and bar lines Mixxer tracks for it (`engine/fxdrive.py`, `grid()`):
+beats and bar lines ChimeraMX tracks for it (`engine/fxdrive.py`, `grid()`):
 
 - `beat` is 1 on the frame of each of the song's beats, then falls as e^(-t/0.14 s). `count` is the beats so far.
 - `phase` runs a quarter unit a beat, with whole units on the bar lines. It no longer slows down in the quiet parts,
   and on a fast song everything moves a little quicker than before (at 159 BPM about a third quicker on average).
 - Four new values, for the changes below: `snap` (the phase moving on the beats: each quarter step made in the first
-  35 % of the beat, then held), `kick` (1 x the hit's strength on each kick Mixxer heard, then falling like the
+  35 % of the beat, then held), `kick` (1 x the hit's strength on each kick ChimeraMX heard, then falling like the
   beat), `kcount` (the kicks so far) and `kago` (seconds since the last strong kick).
 - Level, bass, mid, high and the eight bands are as before. Without a grid the v39 values stay.
 - **Live mode:** once the live tempo has locked on, the beat, clock and kick come from the live beat clock and kick
   hits the same way. The clock goes on from where it was when it locks on (it never steps back).
 
-**The requested changes** (`viz/fxp_edits.py`, made to the copies Mixxer brings in, never the package's file):
+**The requested changes** (`viz/fxp_edits.py`, made to the copies ChimeraMX brings in, never the package's file):
 
 | Preset | Review note | Now |
 |---|---|---|
@@ -1189,7 +1192,7 @@ Automaton, Beat Burst, Cymatics, Scan Hall and Glitch Slices needed nothing but 
 
 **Dropped:** Core Memory, Holo Shoal, Tape Deck and Rolling Title.
 
-**Fixed:** **Preset Settings** didn't show for the FX Playlist presets (the window only looked for Mixxer's own
+**Fixed:** **Preset Settings** didn't show for the FX Playlist presets (the window only looked for ChimeraMX's own
 visualizers, and these have none), so their colours and controls couldn't be reached. It shows for all of them now.
 
 **Five combos of favourite presets** (`fxp_edits.COMBOS`). The fractal rooms (Gyroid, Pyramid, Apollonian, Sierpinski
@@ -1211,7 +1214,7 @@ drivers listen to the main FX Drive.
 (the scene whole, its camera, world, light, grade and glow) with its own engine: Cycles on the GPU for five, EEVEE for
 Dry Ice. The engine goes back when you move on.
 
-- **The cache.** None ships with Mixxer, so the app stays small. The first time you put one on, Mixxer bakes it in a
+- **The cache.** None ships with ChimeraMX, so the app stays small. The first time you put one on, ChimeraMX bakes it in a
   Blender of its own (`engine/simbake.py`). It bakes the scene from the package's file as it was made, at its own
   resolution, in 10 to 40 s on the M4 Pro. The bake goes into `~/Library/Application Support/Mixxer/sim_cache/<key>/shot`
   and is reused for every song after. While it bakes, its progress shows in the middle of the view and in the Song
@@ -1231,7 +1234,7 @@ Dry Ice. The engine goes back when you move on.
 
 Measured on the M4 Pro (`tests/bl_v40.py`, 47 checks). On Diluted 2 (158.6 BPM: 123 beats and 31 bars in 50 s) every
 quarter step of the clock lands on a beat's frame (123 of 123) and its whole units on the bar lines (31 of 31); the
-beat is 1 on each beat's frame, the kick on each of the 218 kicks Mixxer heard. The six changes are checked in the
+beat is 1 on each beat's frame, the kick on each of the 218 kicks ChimeraMX heard. The six changes are checked in the
 presets' own nodes and drivers: Circuit Pulse's ring stores at 0 and other traces lit on the next beat, Flip Wall's
 tone on the beat count with no white ring, Speaker Build's explode on the kick, Truchet's Snap 0.33, Net Wave's
 ripples on the kick (2 drivers) and Formation's knot on snap (4). Each combo builds with one FX Drive and one camera
@@ -1246,7 +1249,7 @@ the EEVEE presets (with the simulations sharing the GPU), 0.62 s for Dry Ice (EE
 Cycles simulations; a full-HD poster took 4.6 s for Dry Ice and 8.7 to 28 s for the Cycles five. So
 a whole song in full HD takes many hours with one of these on.
 
-**354 presets** (262 of Mixxer's own, 81 FX Playlist, 5 combos, 6 simulations).
+**354 presets** (262 of ChimeraMX's own, 81 FX Playlist, 5 combos, 6 simulations).
 
 ### FX Playlist Fusions: 30 more (v41)
 
@@ -1254,7 +1257,7 @@ The second FX Playlist package, `FX_Playlist_Presets_Fusions_1.21_for_Mixxer.zip
 read-me, `READ ME FIRST.md`, inside): 30 presets that each keep the motion and loop of a first-list preset the reviews
 rated highly (its *based on*) and take their look from a technique read on the web, an article, a paper or a museum's
 page. All 30 are audio-reactive EEVEE loops wired exactly as the first list's: the same fifteen values on an FX Drive
-empty, the same four colours on the scene, plain-expression drivers. So Mixxer plays them the way it plays the first
+empty, the same four colours on the scene, plain-expression drivers. So ChimeraMX plays them the way it plays the first
 list's (`viz/fxplaylist.py`): each comes in whole, its FX Drive keyed from the song.
 
 - **Where they are:** a group of their own, **FX Playlist Fusions**, after FX Playlist in the Presets panel. In the
@@ -1263,7 +1266,7 @@ list's (`viz/fxplaylist.py`): each comes in whole, its FX Drive keyed from the s
   seven made as geometry (Knot, Rosette, Cushion, Marbled, Azulejo, Jacquard, Kolam), their own controls too.
 - **On the beat:** they read the same values, so they play on the song's beats and bar lines (v40), and everything
   that turns or travels comes round every 4 bars.
-- **What Mixxer holds:** the package's all-in-one file (`assets/fxp/FX Playlist Presets - Fusions.blend`, 6.8 MB) and
+- **What ChimeraMX holds:** the package's all-in-one file (`assets/fxp/FX Playlist Presets - Fusions.blend`, 6.8 MB) and
   an index made from its `manifest.json` and `wiring.json` (`assets/fxp/fxp_fusions.json`, by
   `tests/tool_v41_fusions_index.py`). `fxplaylist.PACKAGES` lists the two packages, and each preset knows its file.
   Nothing of the package is run: its files are read, and its add-on and snippet are not used.
@@ -1306,7 +1309,7 @@ list's (`viz/fxplaylist.py`): each comes in whole, its FX Drive keyed from the s
 They come in through FX Playlist's own rig (`FXP`), so the Fusions group is the one group without a light of its own.
 
 Measured on the M4 Pro (`tests/bl_v41.py`, 15 checks). The file is the size the index says (6,769,587 bytes) with all
-30 scenes in it, and every Fusion moves as a first-list preset Mixxer has. On Diluted 2 each builds whole in 0.05 to
+30 scenes in it, and every Fusion moves as a first-list preset ChimeraMX has. On Diluted 2 each builds whole in 0.05 to
 0.09 s, its FX Drive keyed a frame at a time from the song, and nothing of it is left after it: from one package to the
 other, to a combo and back, and at House Stage Back. A whole turn of the clock is crossed on a bar line's frame, and
 Veil's fall follows it to the frame (phase / 4, wrapped). A Fusion whose file is missing is not built, with no error,
@@ -1314,7 +1317,7 @@ and the preset that is on stays. A file saved with one on opens with all of it t
 (mean 0.06 to 0.42). The 30-second renders (960 x 540, EEVEE) took 0.14 to 0.90 s a frame (median 0.26; Mosaic the
 slowest) and a full-HD poster 0.5 to 7.1 s (median 1.1). The gallery's moving thumbnails took 1.4 to 4.5 s each.
 
-**384 presets** (262 of Mixxer's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions).
+**384 presets** (262 of ChimeraMX's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions).
 
 ### Fusion Mixes: favourite presets with the Fusions in them (v42)
 
@@ -1327,7 +1330,7 @@ made from (Tunnels, Rings and so on), and its moving thumbnail is in the app lik
 
 - **How a Fusion gets inside an old preset:** a Fusion's picture is worked out by its material from the camera: from
   the point it draws and the way back to the camera. So the same material on any surface shows that Fusion's world
-  as seen from Mixxer's camera, through it like a window. A mix puts the Fusion's own material, from its file, on one
+  as seen from ChimeraMX's camera, through it like a window. A mix puts the Fusion's own material, from its file, on one
   surface of the old preset: the Ring Tunnel's sleeve, a sphere round the camera behind everything, or a disc. A
   window either goes with the camera, with the camera standing in the Fusion's world where the Fusion's own camera
   stood, or sits in the scene, with the Fusion's world inside it in the disc's own space.
@@ -1336,7 +1339,7 @@ made from (Tunnels, Rings and so on), and its moving thumbnail is in the app lik
   way it does on its own, both on the song's beat grid.
 - **Preset Settings** shows the old preset's settings as before, and a section **Its Fusion**: which Fusion is in it
   and where, its four colours, the eleven sets, and **Fusion Light** (how bright the Fusion is, 1 as made).
-- **What Mixxer holds:** `viz/fxp_fuse.py` (the mixes in its `MIXES` table) and `assets/fxp/fxp_fusion_views.json`
+- **What ChimeraMX holds:** `viz/fxp_fuse.py` (the mixes in its `MIXES` table) and `assets/fxp/fxp_fusion_views.json`
   (where each Fusion's camera stands against its card, made by `tests/tool_v42_fusion_views.py`). Nothing of the
   Fusions' file is changed: each mix appends its own copy of the material.
 
@@ -1360,7 +1363,7 @@ times as far apart and twice as many points round, flown at the same metres a be
 the walls all the way down. The other ten are as they were. The Fusion Blends (below) take the review's note on the batch.
 
 **Two Fusions changed** (the marks on the Fusions page):
-- **Quasi** ("can we time the shifts with the drum"): its waves move on half a wavelength on every kick Mixxer hears
+- **Quasi** ("can we time the shifts with the drum"): its waves move on half a wavelength on every kick ChimeraMX hears
   in the song, not on every beat. The FX Drive has a twentieth value for it, **kstep**: the kicks counted, each step
   eased over 0.15 s, so it never jumps. In Diluted 2 the kicks come about twice a beat, so Quasi moves about twice as
   often as it did.
@@ -1368,7 +1371,7 @@ the walls all the way down. The other ten are as they were. The Fusion Blends (b
   coarser ones in an eighth of a bar, a flicker. Now they fade in over half a bar, centred on the bar line.
 
 Measured on the M4 Pro (`tests/bl_v42.py`, 15 checks). Each of the 13 builds in 0.71 s on average (3.36 s at most):
-the old preset as it was, the Fusion's material on its window with Mixxer's camera standing where the Fusion's own
+the old preset as it was, the Fusion's material on its window with ChimeraMX's camera standing where the Fusion's own
 stood (to within 6e-08), its FX Drive keyed a frame at a time from the song (20 values), and nothing left of the
 preset before. A frame of each renders lit (mean 0.06 to 0.45), and each window shows: against the old preset's own
 frame it differs by 0.02 to 0.27. Fusion Light at a half halves the window's light. House Stage Back keeps the
@@ -1379,7 +1382,7 @@ itself once a step is done, in live mode too; Quasi's Beats read it, and Rhombs'
 The 30-second renders (960 x 540, EEVEE) took 0.19 to 0.52 s a frame (median 0.32; Nautilus Storm the slowest) and
 a full-HD poster 0.6 to 2.6 s (median 1.4). The gallery's moving thumbnails took 1.5 to 6.3 s each.
 
-**397 presets** (262 of Mixxer's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 13 Fusion Mixes).
+**397 presets** (262 of ChimeraMX's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 13 Fusion Mixes).
 
 ### Fusion Blends: favourite presets drawn the Fusions' way (v43)
 
@@ -1390,7 +1393,7 @@ Machines come after it). Each one is a
 single scene, made the way the Fusions themselves were made (a favourite's motion with a new look): one of the
 highest-rated presets, with its structure, its flight and its music as they were, drawn the way one of the
 Fusions draws its world. Nothing is layered: the tunnel's wall *is* the stained glass, and the canyon *is* the stack
-of paper. The techniques are Mixxer's own now (nine new Surfaces and two new visualizer kinds). Nothing of the
+of paper. The techniques are ChimeraMX's own now (nine new Surfaces and two new visualizer kinds). Nothing of the
 Fusions' file is used, so a blend builds in a tenth of a second and plays, scrubs and renders like any other preset.
 
 | Blend | Made from | Drawn as | What you see |
@@ -1450,14 +1453,14 @@ a file saved with a blend on opens with its tunnel, sleeve and burn there. The 3
 took 0.21 to 0.59 s a frame (median 0.36; Guilloche Core the slowest) and a full-HD poster 0.6 to 3.2 s (median 1.6).
 The gallery's moving thumbnails took 1.9 to 7.2 s each, and the ten new Looks' 2.0 to 6.3 s.
 
-**404 presets** (262 of Mixxer's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 10
+**404 presets** (262 of ChimeraMX's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 10
 Fusion Blends).
 
 ### Song Machines: the music no preset drew before (v44)
 
 Five
 new presets in a group of their own, **Song Machines**, last in the Presets panel. Each one reads a part of the music
-that no visualizer in Mixxer read before - the drum pattern step by step, the beat clock, the four stems side by side,
+that no visualizer in ChimeraMX read before - the drum pattern step by step, the beat clock, the four stems side by side,
 every single hit as a mark of its own, the stereo field - and builds a machine out of it, lit by a room of its own.
 Like every preset each plays, scrubs and renders exactly from the song's baked data, and nothing runs at render time.
 
@@ -1518,7 +1521,7 @@ faces. The 30-second renders (960 x 540, EEVEE, two jobs at once) took 0.23 to 0
 Tunnel the slowest; Stereo Wings 0.20 s rendering alone) and a full-HD poster 0.7 to 2.7 s. The gallery's moving
 thumbnails took 1.8 to 8.4 s each, and the Looks' 2.2 to 8.8 s.
 
-**411 presets** (262 of Mixxer's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12
+**411 presets** (262 of ChimeraMX's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12
 Fusion Blends, 5 Song Machines).
 
 ### Song Machines 2: more of the music no preset drew before (v45)
@@ -1527,7 +1530,7 @@ On the Song Machines page the review kept Step City, Stem Ranges,
 Suminagashi and Stereo Wings (and Azulejo Tunnel, Damask Tunnel and Maki-e Corners), and dropped **Tempo Orrery**: it
 is off the Presets and Looks panels now (its Look, its kind, the **Orrery** visualizer and its room, Brass Lamp, stay
 for the files that use them). Nine new presets in the Song Machines group, after the four kept: five more
-machines, each reading something of the song Mixxer never read before, and a variant of each of the four kept.
+machines, each reading something of the song ChimeraMX never read before, and a variant of each of the four kept.
 Like every preset each plays, scrubs and renders exactly from the song's baked data, and nothing runs at render time.
 
 | Machine | What it reads | What you see |
@@ -1595,7 +1598,7 @@ a file saved with Ferro Bass on opens with the same 39,242 faces. The 30-second 
 once) took 0.13 to 0.53 s a frame (median 0.34; Step City Corners the slowest, Sound Knots the quickest) and a
 full-HD poster 0.4 to 3.3 s. The gallery's moving thumbnails took 1.9 to 7.8 s each, and the Looks' 2.7 to 9.6 s.
 
-**419 presets** (262 of Mixxer's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12
+**419 presets** (262 of ChimeraMX's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12
 Fusion Blends, 13 Song Machines).
 
 ### Song Machines 3: things the music plays (v46)
@@ -1704,7 +1707,7 @@ at 20 %), and a file saved with Tesla Coil on opens with the same 12,020 faces. 
 the quickest) and a full-HD poster 0.5 to 2.4 s. The gallery's moving thumbnails took 1.5 to 14.5 s each (Stem
 River's the longest: it makes its group first), and the Looks' 2.8 to 14.2 s.
 
-**427 presets** (262 of Mixxer's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12
+**427 presets** (262 of ChimeraMX's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12
 Fusion Blends, 21 Song Machines).
 
 ### Song Machines 4: on the beat; and Color Corrections (v47)
@@ -1803,7 +1806,7 @@ cleared; listed in the Library's Visual FX tab and the menu by kind. The ten new
 compositor groups with every link valid (42 to 137 nodes). On the M4 Pro a 1280 x 720 frame with one takes 0.46 to
 1.36 s to render (median 0.64; Impasto the slowest, its big strokes; the plain grades the quickest).
 
-**432 presets** (262 of Mixxer's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12
+**432 presets** (262 of ChimeraMX's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12
 Fusion Blends, 26 Song Machines).
 
 ### Song Machines 5: every move on the beat; more Color Corrections (v48)
@@ -1906,7 +1909,7 @@ six kinds, Graphic last. Round 19's 35 (the eight dropped too) still render and 
 (`tests/bl_v47.py`). On the M4 Pro a 1280 x 720 frame with one of the new takes 0.43 to 1.25 s to render (median
 0.58; the palettes the slowest, each pixel's nearest colour found among sixteen; the tones the quickest).
 
-**435 presets** (262 of Mixxer's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12
+**435 presets** (262 of ChimeraMX's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12
 Fusion Blends, 29 Song Machines).
 
 ### Song Machines 6: clockwork and cathode rays (v49)
@@ -2019,18 +2022,18 @@ tubes are dark in their corners; one at a time, last on the Stereo Out after its
 the Library's Visual FX tab and the menu under their seven kinds, CRT last. Round 19's and round 20's still render and
 change it (`tests/bl_v47.py`, `tests/bl_v48.py`). For the review page's test videos (`tests/tool_v49_ccvid.py`) four
 seconds of three presets were rendered once (960 x 540, 25 to 52 s each) and the same frames went through each
-correction in Mixxer's own compositor: 0.05 to 0.08 s a frame on the M4 Pro (median 0.06). Degauss does nothing until
+correction in ChimeraMX's own compositor: 0.05 to 0.08 s a frame on the M4 Pro (median 0.06). Degauss does nothing until
 its channel moves (base 0, on the bar pulse), so the Visual FX sweep counts it with Letterbox and Levels as quiet at
 rest.
 
-**442 presets** (262 of Mixxer's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12
+**442 presets** (262 of ChimeraMX's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12
 Fusion Blends, 36 Song Machines).
 
 ### Modular: patches, not models (v50)
 
 The Color Corrections went down better than the last audio-reactive presets, so this round sticks with modular
 techniques that need little or no model building, all three kinds of them: fields of simple shapes, remixes of
-Mixxer's own pieces, and shader and screen looks; it also does the Press Line note and another set of Color
+ChimeraMX's own pieces, and shader and screen looks; it also does the Press Line note and another set of Color
 Corrections: screens and glitches. On the Song Machines 6 page the review kept
 Gimbal, Harmonograph One Bar ("sick") and Two Bars, Music Box and Wave Machine and all 17 CRT corrections ("nice" on
 Vertical Hold); it dropped Clockwork and Strandbeest, and asked to change Iris Wall ("can u just have the camera lens'
@@ -2155,11 +2158,11 @@ Visual FX Presets too. Measured (`tests/bl_v50.py`): the ten build their composi
 on the Stereo Out after its screen effects as before, a remix's chain replacing the screen effects and leaving it last.
 Round 19's, 20's and 21's still render and change it (`tests/bl_v47.py`, `tests/bl_v48.py`, `tests/bl_v49.py`).
 For the review page's test videos (`tests/tool_v49_ccvid.py`) four seconds of three presets were rendered once (960 x
-540, 27 to 60 s each) and the same frames went through each correction in Mixxer's own compositor: 0.05 to 0.08 s a
+540, 27 to 60 s each) and the same frames went through each correction in ChimeraMX's own compositor: 0.05 to 0.08 s a
 frame on the M4 Pro (median 0.06). Pixel Sort sorts only runs brighter than its *Threshold* (0.55), so on the Visual FX
 sweep's near-black frame (0.04 % of it that bright) it counts as quiet, with Letterbox, Levels and Degauss.
 
-**451 presets** (262 of Mixxer's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12
+**451 presets** (262 of ChimeraMX's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12
 Fusion Blends, 34 Song Machines, 11 Modular).
 
 ### Modular 2: more patches; codes and signals (v51)
@@ -2266,9 +2269,9 @@ glyph's code. The remixes' three new chains (**Sorted Storm**, **Sorted Sideways
 Visual FX Presets too. Measured (`tests/bl_v51.py`): the nine build their compositor groups with every link valid; at
 an Amount of 0 each leaves the picture exactly as it was; all 15 render on Cube Wave's frame and change it (0.015 to
 0.27 mean change), none black or broken; one at a time, last on the Stereo Out after its screen effects as before, a
-remix's chain replacing the screen effects and leaving it last. For the review page's test videos (`tests/tool_v49_ccvid.py`) four seconds of three presets - Cube Wave, Kinetic Rain and Laser Knots - were rendered once (960 x 540, 19 to 47 s each) and the same frames went through each correction in Mixxer's own compositor: 0.05 to 0.08 s a frame on the M4 Pro (median 0.06).
+remix's chain replacing the screen effects and leaving it last. For the review page's test videos (`tests/tool_v49_ccvid.py`) four seconds of three presets - Cube Wave, Kinetic Rain and Laser Knots - were rendered once (960 x 540, 19 to 47 s each) and the same frames went through each correction in ChimeraMX's own compositor: 0.05 to 0.08 s a frame on the M4 Pro (median 0.06).
 
-**462 presets** (262 of Mixxer's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12
+**462 presets** (262 of ChimeraMX's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12
 Fusion Blends, 34 Song Machines, 22 Modular).
 
 ### Modular 3: instruments, data and lines (v52)
@@ -2350,7 +2353,7 @@ new ones quietly replaced those older Looks; the regression caught it before any
 **Radar Sweep**, **Lissajous Scope**, **Circuit Traces** and **Line Tunnel**, the older Looks and their thumbnails
 are as they were, and the round's test now checks that no new name was used before.
 
-**474 presets** (262 of Mixxer's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12
+**474 presets** (262 of ChimeraMX's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12
 Fusion Blends, 34 Song Machines, 34 Modular).
 
 ### Modular 4: signals and wire (v53)
@@ -2471,7 +2474,7 @@ was too dark for the test. The renders (960 x 540, EEVEE, two jobs at once) took
 and a full-HD poster 0.9 to 1.9 s. The gallery's moving thumbnails took 45 s for the fourteen presets (the twelve and
 the re-timed two) and 37 s for the eleven Looks.
 
-**486 presets** (262 of Mixxer's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12
+**486 presets** (262 of ChimeraMX's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12
 Fusion Blends, 34 Song Machines, 46 Modular).
 
 ### Modular 5: chaos, life and time (v54)
@@ -2602,7 +2605,7 @@ the same) and each point of the flame only the map it picked, with 14 throws ins
 25 ms). The renders (960 x 540, EEVEE, two jobs at once) took 0.12 to 0.22 s a frame, median 0.18, and a full-HD poster
 0.5 to 1.2 s. The gallery's moving thumbnails took 32 s for the twelve presets and 33 s for the twelve Looks.
 
-**498 presets** (262 of Mixxer's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12 Fusion
+**498 presets** (262 of ChimeraMX's own, 81 FX Playlist, 5 combos, 6 simulations, 30 Fusions, 10 Fusion Mixes, 12 Fusion
 Blends, 34 Song Machines, 58 Modular).
 
 ### The clean-up before the presets were finished (v55)
@@ -2610,7 +2613,7 @@ Blends, 34 Song Machines, 58 Modular).
 A check of the whole app before the presets were finished: that everything still works, that the UI isn't cluttered
 with buttons it doesn't need, and that every preset can be changed in colour, shape and the rest as far as its kind
 allows. No preset was added and none dropped: **498 presets**, 222 Looks. Three things
-were done: every preset was tested the way you meet it, the Mixxer tab was tidied, and Preset Settings was rebuilt
+were done: every preset was tested the way you meet it, the ChimeraMX tab was tidied, and Preset Settings was rebuilt
 from what the test found.
 
 **Every preset tested (the audit).** `tests/tool_v55_audit.py` puts each preset on a song (Diluted 2), draws its
@@ -2685,21 +2688,21 @@ Playlist designs' own controls, 15 (Bloom in dark presets, its threshold beside 
 (1,557 of 8,031 before), 565 folded away; Shape & Motion lists 11,331 inputs across the presets, of which 8,336
 changed the test frame and 1,436 are greyed.
 
-**The Mixxer tab.** It opened as twelve screens of panels with a preset on (thirteen pages to scroll through); it
+**The ChimeraMX tab.** It opened as twelve screens of panels with a preset on (thirteen pages to scroll through); it
 opens as three:
 
-- **Mixxer**, **Presets** and **Preset Settings** start open; Studio & 2D Views, Track, Looks, Environment,
+- **ChimeraMX**, **Presets** and **Preset Settings** start open; Studio & 2D Views, Track, Looks, Environment,
   Visualizers, Atmosphere & Light, Post, Camera, Section Cameras & Beat Lights, Effects and Reactivity start closed.
   (A file remembers how it last saw a panel by the panel's name, so the thirteen panels whose start changed are
   registered under new names: older files open the new way too.)
-- The Mixxer panel has **Render Frame** and **Render MP4 with the song** (ProRes 4444 + alpha, or frames: what the
+- The ChimeraMX panel has **Render Frame** and **Render MP4 with the song** (ProRes 4444 + alpha, or frames: what the
   output is set to) as buttons, the output folder with its reveal button under them, where a line of text named F12
   and Ctrl F12 (the keys work as before); **Live Audio from This Mac** is folded away under a heading of its own
   until live mode is on or has something to say.
 - Gone: the paragraph above the gallery, the *Show data inputs* switch of Shape & Motion (a development aid), the
   note in Optional Models about the two models "waiting for your answer", headings drawn over nothing in Shape &
   Motion (a patch whose Look panel holds only its material).
-- **Section Cameras & Beat Lights** is in the Mixxer tab (closed) and the Studio has a copy of its own (open, with
+- **Section Cameras & Beat Lights** is in the ChimeraMX tab (closed) and the Studio has a copy of its own (open, with
   its Shot Library); it no longer shows twice.
 - Sliders that reach their own presets (the audit wrote down every control whose preset's value was off its
   slider - touching one dropped the preset to the slider's end): the **Lens** runs 8 to 200 mm (and takes typed
@@ -2711,7 +2714,7 @@ opens as three:
   that ends at 100.
 
 Nothing that does something was removed: every panel, button, menu and command is still there (three commands have no
-button and are kept for scripts). Left for you to decide, listed in the report: Blender's own tabs beside Mixxer's;
+button and are kept for scripts). Left for you to decide, listed in the report: Blender's own tabs beside ChimeraMX's;
 the gallery's square cells; three commands without a button; the presets that follow the song least; Isoline Gates'
 hidden walls; the two optional models; the Simple / Advanced plan and the unmarked review pages; the Mac's nearly full
 disk.
@@ -2742,7 +2745,7 @@ its gallery button, built and playing at 23.4 to 24.5 frames a second (`gui_v26`
 simulations in the window (16), the Visual FX (31), the gallery (12), Preset Settings (6) and the Tracks and Mixer
 views (56), all passing. A script also photographed the tab and nine presets' Preset Settings in the app itself
 (`tests/gui_tour.py`, `tests/gui_tour_presets.py`); looking at those pictures is what found Cable Throat's panel still
-hidden, which the other tests had passed over. Mixxer.app was rebuilt from the final source and signed (its 296 source
+hidden, which the other tests had passed over. ChimeraMX.app was rebuilt from the final source and signed (its 296 source
 files the same as `src`), then run in a clean room with an empty home folder: 27 of 27.
 
 ### Nothing in the view that a render leaves out (v56)
@@ -2754,7 +2757,7 @@ seemed to be part of the preset; this round looks for any others like it. No pre
 once and kept in the file as their source: the lattice's tile (12 presets: Lattice Tunnel, Lattice Ice, Lattice
 Twist, Lattice Coil, Lattice Ember, Lattice Isolines, Lattice Twist Dither, Alien Body, Contour Lattice, Impact
 Lattice, Cyanide Coil, Mix Lattice), the Menger sponge (Menger Lantern, Menger Drift) and the gyroid (Gyroid Core,
-Gyroid Drift). Mixxer kept these sources out of a render and showed them "as Bounds", which up to Blender 4.1 kept
+Gyroid Drift). ChimeraMX kept these sources out of a render and showed them "as Bounds", which up to Blender 4.1 kept
 an object out of EEVEE's Rendered view too. Since 4.2 that view draws an object shown as Bounds like any other, so
 in the app the source stood in the middle of the scene: white (it has no material), lit by the preset's lights, and
 still. It stood under the preset that reads it and, because the source stays in the file, under every preset put on
@@ -2790,7 +2793,7 @@ source, the head the Melt starts from, the source of Fill a Shape with Smoke - h
 The only two objects left that a render hides and the view does not are lamps parked a kilometre below the scene -
 the lights at the lightning's bolts (the 16 storm and cloud presets) and at the Winding Tunnel's end are copies of
 them - and a render with them let in is the same picture to the pixel. No face without a material stands in any
-view. Mixxer's own code was read for the same thing: the other places that keep an object out of a render and not
+view. ChimeraMX's own code was read for the same thing: the other places that keep an object out of a render and not
 out of the views make meshes of points, empties and plain curves, which a view does not draw.
 
 `tests/bl_v56.py` (17 checks on the Mac): the rule, the 16 presets, the visualizers built the same with their
@@ -2816,16 +2819,16 @@ Their output is some 3 GB more: the external SSD it goes to gave read errors for
 again) and the Mac's own disk had 6 GB free. None of the suites left out reads a source
 mesh or looks at what shows in the view (checked in their source); v56 does not touch packing or the first run.
 
-Mixxer.app was rebuilt at 12:12 (18:12 UTC) with Mixxer closed, and checked: every one of its 1,498 files of source
+ChimeraMX.app was rebuilt at 12:12 (18:12 UTC) with ChimeraMX closed, and checked: every one of its 1,498 files of source
 and assets is the same as in `src`, its signature verifies, and `bl_v56.py` run by the app's own Blender on the
 app's own copy of the source passes 16 of 16 (the 17th, the rendered one, is the Mac run's).
 
 ### The artists' light (v27)
 
-A v27 preset is lit by its artist's own **rig** instead of Mixxer's house stage: the house top key, accent rims,
+A v27 preset is lit by its artist's own **rig** instead of ChimeraMX's house stage: the house top key, accent rims,
 strobe and cool kicker, the wet floor and the rolling fog go off (a set that dresses that fog as its own haze, like
 Monitor Room or Grave Rows, keeps it), and the rig brings the artist's world, lights, haze, ground and grade, with
-the values from their skills (powers set for EEVEE on Mixxer's stage). Every light's power is a simple driver: its
+the values from their skills (powers set for EEVEE on ChimeraMX's stage). Every light's power is a simple driver: its
 slider × (rest + react × the channel's hit), dim at rest and full on the hit. Its sliders appear with the set's knobs
 (Environment); **Atmosphere & Light** says which rig is on, lists its lights (power and React) and has **House Stage
 Back**, which takes the rig away and leaves the set and the visualizers (a rig put on over another replaces it).
@@ -3431,7 +3434,7 @@ Ribbons, Spectrum Lines, Heartbeat, Oscilloscope, Waveform Spiral, Waveform Wall
 
 - The Sim Lab steps its sims with simulation zones, which only run forward from the first frame. A visualizer has to
   show any frame of the song on its own (scrubbing, rendering one frame in the middle), so each sim is rebuilt without
-  one: in closed form (Pendulum Wave, Chladni, the gusts); from paths worked out once and shipped with Mixxer (the
+  one: in closed form (Pendulum Wave, Chladni, the gusts); from paths worked out once and shipped with ChimeraMX (the
   seven attractors, 16,384 points each, with a normal that never flips; the 24 double pendulums, 120 times a second
   for 60 s); with the flow taken afresh every frame (Curl Flow, Flow Trails); or from a short stretch of the song's own
   past (Cable Whip rings the last 1.5 s of the kick through a damped spring; Kelp Sway reads the swell and the bass a
@@ -3445,7 +3448,7 @@ Ribbons, Spectrum Lines, Heartbeat, Oscilloscope, Waveform Spiral, Waveform Wall
 - Flow Trails and Tesla Arcs add tubes in the visualizer's own material (its Surface and colours). Attractor and Chaos
   Pendulums take the hidden-line curtains off (a curtain can't follow a line that leaves its row).
 - What they cost on Waveform Ribbons: 3 to 23 ms a frame (Curl Flow and Flow Trails the most).
-- Ported from the Sim Lab's review page (its recipes and posters: its own folder isn't part of Mixxer);
+- Ported from the Sim Lab's review page (its recipes and posters: its own folder isn't part of ChimeraMX);
   nothing reads the Sim Lab at run time.
 
 ## Visualizer Effects from v26: mirrors, drips, echoes, shards
@@ -3612,7 +3615,7 @@ one bar line to another: put it anywhere, as long or short as you like (Auto Sho
 section). Every new camera gets a line of its own, and where cameras on different lines overlap, **the one that
 started last is on**: the most recently started camera takes over, and the one under it comes back when it ends,
 where its own move is by then (as if it had run all along underneath); two starting on the same bar: the higher
-line. Where no camera is on, Mixxer's orbit camera runs. The shot runs on the song's bars instead of its own 90 (or
+line. Where no camera is on, ChimeraMX's orbit camera runs. The shot runs on the song's bars instead of its own 90 (or
 180, 192, 270) frames:
 
 ### Camera lines: cameras you drag
@@ -3673,7 +3676,7 @@ own (`Empty Camera`, in the orbit camera's collection) with **no keys or moves**
 you drop it, so the cut into it is seamless; the song cuts to it while it is on. Move it yourself: the Inspector's
 **Select It** (then move it in the 3D view), or **Fly It (Monitor)**: Lock Camera to View on the Studio's monitor, so
 looking round in it moves the camera; its lens and depth of field are there too, and **Where the Picture Is Now**
-puts it where the song's camera is at the playhead. Mixxer never keys it, so keys you add yourself stay. Its last
+puts it where the song's camera is at the playhead. ChimeraMX never keys it, so keys you add yourself stay. Its last
 camera removed, it goes; a camera you made yourself is never touched.
 
 Everything goes through Undo (Cmd-Z), and every edit keys the camera again at once (a shot used for the first time
@@ -3716,7 +3719,7 @@ frames before the first shot section could show the shot camera standing still).
   the heavy smear on whips; it goes back to what it was when the shots are all removed.
 - **Mirror** plays the move the other way round (Auto Shots alternates it, so neighbouring sections turn opposite
   ways); **Bar Offset** starts the laps later.
-- Timeline markers switch to the shot camera (or an Empty Camera) where a camera is on and back to Mixxer's orbit
+- Timeline markers switch to the shot camera (or an Empty Camera) where a camera is on and back to ChimeraMX's orbit
   camera after it, so the viewport, playback and renders all cut the same way. A camera marker of your own inside a shot section follows the
   shot while it is there and gets its camera back afterwards.
 
@@ -3725,7 +3728,7 @@ looks from; no deeper or wider than the Look's own camera frames, so long trails
 **Object** (a model or logo with its whole hierarchy; its front is its -Y side unless you pick one). **Distance**
 moves the camera nearer or further (1 = as reviewed). **Fit to Subject** measures it again; a new Look does it by
 itself. How a shot is recorded: in a background Blender (never your file), built by the bundled kit round a box with
-the subject's proportions at the size of the machine it was made on, sampled 8 times a frame; Mixxer scales it to
+the subject's proportions at the size of the machine it was made on, sampled 8 times a frame; ChimeraMX scales it to
 the subject and lays it on the bars. The first use of a shot takes about a second; after that it's kept in
 `~/Music/Mixxer/_shots/` (per shape, so the same stage never records it again, for any song).
 
@@ -3853,7 +3856,7 @@ through** (no Auto Shot starts inside one of yours: the one before runs on under
 Shots made before** off in its Adjust Last Operation panel only the stretches with no camera on get one, in the same
 group. The options are the row under the Auto Shots button in the Section Cameras panel (and the Adjust Last Operation
 panel). **Drum Cam for Every Section** makes a group **Drum Cam** on top of the others the same way (each camera
-keeping the beat lights of what was on there). **Clear All** gives Mixxer's own camera back. Nothing runs at render
+keeping the beat lights of what was on there). **Clear All** gives ChimeraMX's own camera back. Nothing runs at render
 time: plain keys and one simple driver per light.
 
 ### Favourites
@@ -3940,7 +3943,7 @@ Two timing fixes for every music shot (v21):
 The **Music Catalogue** from the Machine Shot Lab: 35 camera shots built from the song's own beats, so they fit any
 tempo, follow tempo changes and tempo maps (7/8 and 3/4 bars too) and land every change in motion on a beat. It is
 version 1.3 of the lab's engine, the one approved over review rounds 17 to 20 (about 150 clips at 85, 128 and 174
-bpm and on tempo ramps), and Mixxer builds exactly the approved plans (`tests/test_bpmcams.py` rebuilds all 210 of
+bpm and on tempo ramps), and ChimeraMX builds exactly the approved plans (`tests/test_bpmcams.py` rebuilds all 210 of
 the lab's golden plans). They are cameras like the Machine Shots: a BPM camera is a camera block on the camera lines,
 with the same lines, groups, colours, drag, resize, copy, split, Delete and Command-Z, and where cameras overlap the one
 that started last is on. What is new is where its keys come from:
@@ -4033,7 +4036,7 @@ MB8 in half time (MB8h) or Energy 0.7. The lights come as with the Machine Shots
 150, 174 about 150 and up). The framing: the subject's box at 80 % of a 24 mm frame as the lab frames it, at the
 review's scale for a box like the three review machines' (half its diagonal 1.6 to 3.6 m), grown from those ends for
 a smaller or bigger one. **Where it lives**: `src/mixxer/bpmcams/`: `beatloop.py` and `music_catalog.json` are copies
-of the lab's (`~/Desktop/Machine Shot Lab/Music Catalogue`), never edited here; Mixxer never reads the lab while it
+of the lab's (`~/Desktop/Machine Shot Lab/Music Catalogue`), never edited here; ChimeraMX never reads the lab while it
 runs. A change is made in the lab first, reviewed, bumps the engine's `VERSION` and makes a new golden file; then the
 two files, `previews/` and `tests/fixtures/beatloop_golden.json` are copied here again and `tests/test_bpmcams.py`
 must pass.
@@ -4043,7 +4046,7 @@ must pass.
 **Auto Shots With › Eduard** (next to Machine Shots, BPM Cameras and Both) cuts the song the way Eduard_ov
 (eduard_ov) cuts his dubstep and riddim visualizers, with his camera moves: the timing and moves of the **/eduard**
 skill's kit (`~/Desktop/Eduard Lab`, kit 2026-10-20.7), measured on his reels in October 2026. His reels are 30 fps;
-everything here is in beats and seconds, so Mixxer stays at 24 fps. Today's Auto Shots are unchanged: Eduard is a
+everything here is in beats and seconds, so ChimeraMX stays at 24 fps. Today's Auto Shots are unchanged: Eduard is a
 choice.
 
 **His cuts.** Each section is read as one of his kinds (its label; a Main, Chorus, Groove or Verse by its pace: fast
@@ -4108,7 +4111,7 @@ By hand: an Eduard camera is a camera block like any (drag, resize, copy, split)
 moves, the Inspector has its Energy and Mirror and says what it is ("Eduard: a drop shot, energy 1.6, 2.6 s at
 140 bpm"). They aren't in the Shots view (no previews yet). **Fit Shots to the Look** bends them as it does every
 shot (a flat Look is seen from above, so his floor-level shots lift there); off, they are exactly his. **Where it
-lives**: `src/mixxer/bpmcams/eduard.py`, a port of the kit's `plan` and `_pose` (Mixxer never reads the Eduard Lab);
+lives**: `src/mixxer/bpmcams/eduard.py`, a port of the kit's `plan` and `_pose` (ChimeraMX never reads the Eduard Lab);
 keyed as the BPM Cameras are (`sectioncams.py`: `auto_fill_eduard`, `ed_sections`, `ed_ctx`, his shake). Two
 differences from the kit, both bugs in it (the kit itself is untouched): its Orbit Whip put the shot's first frame at
 the wrong angle (a one-frame jump just after the cut); here it starts where the whip does. And when a section's beats
@@ -4210,7 +4213,7 @@ How they work:
   and rendering they're on (F12 or Ctrl F12 while it plays stops it first), and a file is always saved with them on.
 - **They follow the song**: a new tempo, bar 1 or analysis, the blocks stay on their bars and the lights land on the
   new grid; the cameras change, the subject changes: the lights follow. Live mode: off, like the cameras.
-- The engine is a copy of the Beat Lights lab's (`lights/beatlights.py` v0.3 and `lights/flashmeter.py`); Mixxer never
+- The engine is a copy of the Beat Lights lab's (`lights/beatlights.py` v0.3 and `lights/flashmeter.py`); ChimeraMX never
   reads the lab. v0.3 added what the track needs (energy, triggers, the camera's angle per frame, a kit sharing the
   cap, merging blocks); with their defaults every one of the 78 approved plans comes out exactly as reviewed.
 
@@ -4241,7 +4244,7 @@ effects play over its own Start / Frames) and its Preview is hidden (it would re
 - **Material FX**: Kinetic's material effects (scan reveal, dissolve, hologram, glitch, strobe, LED skin ...) following
   the channel, sweeping once a bar, or once a section.
 
-Every link is a simple-expression driver on Mixxer's channels (the Ball Action's Base and Amount are knobs on the
+Every link is a simple-expression driver on ChimeraMX's channels (the Ball Action's Base and Amount are knobs on the
 object: `mx_rest`, `mx_amount`), so it plays, scrubs and renders exactly.
 
 **Reactivity (StemSync)**: a gain per channel (0–4) that scales every driver without re-baking.
@@ -4252,7 +4255,7 @@ properties once: FFmpeg MP4, H.264 + AAC 320 kbps, 48 kHz stereo, 1080p 100 %, t
 FX and the grade) and the sequencer (the song's audio) on, into `~/Movies/Mixxer/<song>/<song>_`. The **Transparent**
 environment swaps it for QuickTime ProRes 4444 with alpha (PCM audio) and back again, as long as you haven't chosen
 another format yourself. Size, engine, samples, format, folder: change them in Blender's Render and Output properties;
-Mixxer doesn't touch them again. Renders lock the interface (Render › Lock Interface), and Mixxer's timers pause while
+ChimeraMX doesn't touch them again. Renders lock the interface (Render › Lock Interface), and ChimeraMX's timers pause while
 one runs.
 
 ## Track: tempo, time signature, click, display
@@ -4262,48 +4265,48 @@ The **Track** panel (music tab) is the song's LCD and its tempo tools:
   (everything: position, time, frames, tempo, signature, key, chord, section, loudness); tempo decimals, division &
   ticks, frames, the Camelot key code.
 - **Tempo**: the detected BPM as a button (click to type an exact tempo: the beat grid is rebuilt at exactly that
-  BPM), nudges of ±0.1 and ±1, **Round** to the whole BPM, ×2 and ÷2, reset to what Mixxer found, **Tap** along with
+  BPM), nudges of ±0.1 and ±1, **Round** to the whole BPM, ×2 and ÷2, reset to what ChimeraMX found, **Tap** along with
   the beat then **Use**, and three grid modes:
   - **×2** / **÷2** (v21: exact): ×2 puts a beat in the middle of every two (a bar becomes two bars), ÷2 keeps every
     other beat, the one bar 1 is on (or the one you marked with Bar 1 here) among them (two bars become one). It works
     on the grid you have, whichever mode: the beats as found, a tempo you typed or tapped (130 → exactly 260), Follow's
     drifting beats, and a tempo map part by part (each part's own ▲ / ▼, so a part you typed stays your tempo, doubled).
     ×2 then ÷2 puts everything back exactly; up to ×4 and ÷4. The note under the tempo says **x2 you set**; Reset, Undo
-    Edits or a typed steady tempo take it off. (Before v21 Mixxer tracked the song again near twice or half the tempo, which
+    Edits or a typed steady tempo take it off. (Before v21 ChimeraMX tracked the song again near twice or half the tempo, which
     a song it doesn't hear that way didn't follow: x2 on Wraith's 174 gave 177 BPM in 15 parts, and on a typed 130 it
     gave 152.75. With a MIDI tempo map the file sets the tempo: remove it first.)
   - **Steady**: one fixed grid at one tempo.
   - **Follow**: a tempo that drifts (live drums), beat by beat, in one time signature.
-  - **Tempo Map**: the song in parts, each with a constant tempo and its own time signature. Mixxer picks it by
+  - **Tempo Map**: the song in parts, each with a constant tempo and its own time signature. ChimeraMX picks it by
     itself when it finds more than one part. With a tempo map, the BPM button, the nudges and Round change the part
     under the playhead (Steady flattens the whole song to one tempo).
 - **Tempo Map** (under the tempo buttons): one row per part: **Bar N** (jumps there), its BPM (click to type it: a
   steady grid at exactly that tempo in that part, from its first downbeat), its time signature (click for 2/4 ...
   7/4, 5/8 ... 12/8), ▲ ×2 and ▼ ÷2 (a blast beat tracked at double time), and ✕ to delete it (it joins the part before).
   **Split at Playhead** starts a new part on the bar line under the playhead, **Undo Edits** goes back to what
-  Mixxer found. How a map is made: the beats are smoothed and cut where the tempo really changes (a part is at least
+  ChimeraMX found. How a map is made: the beats are smoothed and cut where the tempo really changes (a part is at least
   a bar; a one-bar wobble within 8 % of its neighbour joins it), each part's tempo snaps to a clean value when it is
   close (174.000, 92.5), the time signature is read from the beats between downbeats (5/4, 7/8 as 2+2+3 eighths,
   meter changes), and a part tracked at twice or half the tempo of the parts around it is put back (a blast beat
   heard as 2×; a snare roll or fill tracked in eighths is thinned back to the beat).
 - **Beat This!: the tempo's confidence** (the lines under the tempo; the Studio's Tempo & Grid shows them too):
   **Tempo from Beat This!: the drums stem (Apple GPU) · high / medium / low confidence**, how well its two runs (on
-  the mix and on the drums stem) agree (beats, bars), and how well Mixxer's own tracker agrees with the result and
+  the mix and on the drums stem) agree (beats, bars), and how well ChimeraMX's own tracker agrees with the result and
   what was kept from it. Where the two runs hear **different tempos for 4 s or more** (one hears three beats where
-  the other hears two), a box lists each stretch with both tempos and Mixxer's own, and which run is used there: the
-  one Mixxer's own tracker agrees with (in any octave), or, when it settles nothing, the song's run, in red: *unsure,
+  the other hears two), a box lists each stretch with both tempos and ChimeraMX's own, and which run is used there: the
+  one ChimeraMX's own tracker agrees with (in any octave), or, when it settles nothing, the song's run, in red: *unsure,
   check it by ear*; ▶ goes there. A red box also explains when Beat This! moved the bar lines or replaced the beats.
-  **Install (80 MB)** appears when it isn't installed yet; without it Mixxer works as before.
+  **Install (80 MB)** appears when it isn't installed yet; without it ChimeraMX works as before.
 - **Tempo Check (all songs)** (a panel under Track, and a row under the Studio's Tempo & Grid): every song in your
   song folder (Import Options › Songs, `~/Music/Mixxer`) with its tempo as Beat This! hears it on the mix and on the
-  drums stem, as Mixxer's own tracker hears it, the tempo in its file name and the tempo in use, and a verdict:
+  drums stem, as ChimeraMX's own tracker hears it, the tempo in its file name and the tempo in use, and a verdict:
   **Agree**; **Half / double** (one detector counts at half or twice the tempo: usually fine); **Check by ear** (one
   hears another tempo for long stretches, a stretch the two runs disagree on stayed unsure, or the file name says
   another tempo), with the reasons; **Your tempo** (you set it). It runs in the background and only reads the songs
   (a song analysed before this build gets its own tracker's opinion from its audio again, without the file-name
   hint); **Show** opens the table, the ones to check first; the page button opens it as a spreadsheet (CSV). The
   report is kept in `~/Library/Application Support/Mixxer/tempo_check/`.
-- **Import Tempo Map (MIDI)...** (also in the Mixxer menu and the Studio's Tempo lane menu): the tempo and
+- **Import Tempo Map (MIDI)...** (also in the ChimeraMX menu and the Studio's Tempo lane menu): the tempo and
   time-signature events of a .mid file (from Logic, Cubase, Guitar Pro ...) become the tempo map, with bar 1 on the
   song's first downbeat. ±1 / ±10 ms nudge the whole map against the audio; the panel shows how many of the song's
   beats it matches. **Remove MIDI Tempo Map** goes back to the detected one.
@@ -4316,14 +4319,14 @@ The **Track** panel (music tab) is the song's LCD and its tempo tools:
   cycle on plays straight through when it opens. Blender's own preview range, if you set one in its timeline, still
   snaps to the bar grid.)
 
-**The project tempo** (Mixxer's tempo and beat grid; Blender's frame rate never changes) is one grid for everything:
+**The project tempo** (ChimeraMX's tempo and beat grid; Blender's frame rate never changes) is one grid for everything:
 the ruler's bars and beats, the click, the channels (`beat`, `bar`, the pulses, `feel_bar`), the section cameras and
 beat lights, Drum Cam, the orbit presets, Kinetic's Sync to the Music and the Tempo lane all read it. How it's chosen
-on a drop: Mixxer's own tracker runs first, then Beat This! on the mix and on the drums stem; the run that agrees best
-with Mixxer's own grid is the song's, and where the two runs hear different tempos for a while Mixxer's own tracker
-settles each stretch (as above). A steady song heard the same in some octave keeps Mixxer's exactly steady grid, at
+on a drop: ChimeraMX's own tracker runs first, then Beat This! on the mix and on the drums stem; the run that agrees best
+with ChimeraMX's own grid is the song's, and where the two runs hear different tempos for a while ChimeraMX's own tracker
+settles each stretch (as above). A steady song heard the same in some octave keeps ChimeraMX's exactly steady grid, at
 the octave Beat This! hears (unless the file name says the tempo); a song whose tempo moves takes Beat This!'s beats;
-the bar lines come from its downbeats with Mixxer's own as a prior; more than one part makes a tempo map by itself.
+the bar lines come from its downbeats with ChimeraMX's own as a prior; more than one part makes a tempo map by itself.
 How fast it **feels** is a separate thing (half or double time, *How fast it feels*): the grid stays as detected,
 the cameras follow the felt tempo, and a blast beat is never felt at double time. Your choices always win: a typed
 tempo, Tap, ×2 / ÷2, Bar 1 here, the time signature, tempo map edits and a MIDI tempo map. The grid is kept **with
@@ -4336,7 +4339,7 @@ part, Bar 1 here, ×2 on a part and a typed steady tempo).
 ## How fast it feels: intensity and perceived tempo
 
 A blast beat at 220 BPM and a half-time breakdown both have "a BPM", but they feel nothing alike. For every song
-Mixxer measures two more things, from what its analysis already found (no new models, nothing to install, the same
+ChimeraMX measures two more things, from what its analysis already found (no new models, nothing to install, the same
 song always gets the same answer):
 
 - **Intensity** (the `intensity` channel, 0–1 on every frame): how intense the music is at that moment.
@@ -4355,7 +4358,7 @@ A weighted mean of eight inputs, smoothed so it doesn't jitter (quick to rise, a
 | Input | What it measures | Weight |
 |---|---|---|
 | Drum hits | Hits a second: kick, snare and hats (plus toms and cymbals with Split Drums), a loud hit counting more than a ghost note, over a 1.5 s window | 0.28 |
-| Mix onsets | Onsets a second in the mix: the spectral flux of the mix waveform Mixxer keeps (8 kHz) | 0.10 |
+| Mix onsets | Onsets a second in the mix: the spectral flux of the mix waveform ChimeraMX keeps (8 kHz) | 0.10 |
 | Loudness | Short-term loudness: 3 s of the momentary loudness (LUFS) | 0.20 |
 | Brightness | The `bright` channel | 0.08 |
 | Bass | The `bass` channel (the bass stem's level, or the mix's low end in a song without stems), else the spectrum under 150 Hz | 0.10 |
@@ -4372,7 +4375,7 @@ share their weight.
 
 ### Perceived tempo: the rule
 
-The song is cut into parts at every section line and every tempo-map part. For each part Mixxer scores three ways to
+The song is cut into parts at every section line and every tempo-map part. For each part ChimeraMX scores three ways to
 hear it, the tracked tempo T, half (T / 2) and double (2 T), and adds up what each costs (distances in octaves, so
 twice as far off costs one more):
 
@@ -4405,7 +4408,7 @@ beat at 220 (the snare every half beat) → **220**, as tracked (double would be
 on every beat → **180, double time**; dubstep at 140 with the snare on 3 → **70, half time**; doom at 60 stays
 **60** (half would be 30); drum & bass at 174 with ghost notes stays **174**.
 
-**Set it yourself**: click a section in the Feel track (or the feel button on its row): **Auto** (Mixxer's choice,
+**Set it yourself**: click a section in the Feel track (or the feel button on its row): **Auto** (ChimeraMX's choice,
 shown next to it), **As tracked**, **Half time** or **Double time**. A section set by hand is fixed (a **•** in the
 Feel track) and its neighbours are chosen around it. It is kept with the song, by the section's start time.
 
@@ -4425,7 +4428,7 @@ meaning), Kinetic's **Sync to the Music**, and the Studio mixer's **Visuals** st
 ### Feel-based timing
 
 A switch per song, in the Feel & Intensity panel and the Feel track's menu. **Songs you analysed before this build
-start with it off** and behave exactly as before until you switch it on; songs Mixxer analyses for the first time
+start with it off** and behave exactly as before until you switch it on; songs ChimeraMX analyses for the first time
 start with it on. On:
 
 - **Bars per Lap Auto** plays each section's shot at its felt speed: its feel × 2^(intensity − 0.5) times the shot's
@@ -4449,7 +4452,7 @@ from 0.66), how many are within one step, and how well the order matches (a rank
 toward the current weights so a few marks can't swing them wildly (three strengths are tried, each measured the way
 the report measures; the best is kept), and it suggests them only when they match your marks better: "raise drum
 hits (0.28 → 0.50), raise drop (0.06 → 0.18)". **Use Suggested Weights** applies them to this song; **Fit on All N
-Marked Songs** fits on every song you have marked; **Reset Weights** goes back to Mixxer's own; **Make Default** makes
+Marked Songs** fits on every song you have marked; **Reset Weights** goes back to ChimeraMX's own; **Make Default** makes
 this song's weights the start for songs measured from now on. **Intensity Weights** shows them as sliders.
 
 ### Where it is kept
@@ -4478,21 +4481,21 @@ see whether the intensity agrees.
 
 ### Models and licenses
 
-This phase adds no models and no packages: the intensity and the perceived tempo are Mixxer's own numpy code,
-running on the analysis Mixxer already makes.
+This phase adds no models and no packages: the intensity and the perceived tempo are ChimeraMX's own numpy code,
+running on the analysis ChimeraMX already makes.
 
 ## Optional models: Bass Notes and Suggest Look
 
 Two optional analysis models, each opt-in, each installed by **Install** in the music tab's **Optional Models** panel
-(under Mixxer; it says what it is, its license and size first, then installs in the background with progress and
-Cancel). Each goes into its own folder of Mixxer's runtime (`~/Library/Application Support/Mixxer/runtime`), like
+(under ChimeraMX; it says what it is, its license and size first, then installs in the background with progress and
+Cancel). Each goes into its own folder of ChimeraMX's runtime (`~/Library/Application Support/Mixxer/runtime`), like
 Beat This!: nothing they bring can change the stem splitter's PyTorch, Blender's Python or any other Python on the
 Mac. Every package is pinned and installed as a ready-made wheel (nothing is compiled); the install's last step
-loads the model once and only then marks it installed. If an install fails, nothing else changes: Mixxer works on
+loads the model once and only then marks it installed. If an install fails, nothing else changes: ChimeraMX works on
 with its own results. To remove one, delete its folder (`site_pitch`; `site_clap` and `models/clap_larger_general`).
 
 Both run as background jobs on a song, cache their results in the song's folder (existing songs only gain files:
-`notes.json`, `clap.npz`, `clap_report.json`), and both have a switch back to Mixxer's own result. Nothing runs at
+`notes.json`, `clap.npz`, `clap_report.json`), and both have a switch back to ChimeraMX's own result. Nothing runs at
 render time: their results are baked into keys like every other channel, or applied by you.
 
 ### Bass Notes: the bass_note and bass_pitch channels
@@ -4510,25 +4513,25 @@ They're in **React To** and **Audio Reactions** for every visualizer, Kinetic's 
 
 Two ways to find the notes, both run every time (about 1–3 s for a song on this Mac):
 
-- **Mixxer's own** (no model; numpy): every candidate pitch from C1 to G4 in thirds of a semitone scores its first
+- **ChimeraMX's own** (no model; numpy): every candidate pitch from C1 to G4 in thirds of a semitone scores its first
   five harmonics, with less weight where the fundamental is missing (a distorted power chord's root, fifth and
   octave are also harmonics 2, 3 and 4 of a "note" an octave below that isn't there), the best path through them
-  (a Viterbi path, free to jump on Mixxer's bass hits), notes cut at the hits and where the pitch settles somewhere
+  (a Viterbi path, free to jump on ChimeraMX's bass hits), notes cut at the hits and where the pitch settles somewhere
   else.
 - **Basic Pitch** (Spotify's note model, its ICASSP 2022 network `nmp.onnx`, about 22 MB with ONNX Runtime). It runs
-  on Apple Silicon **without TensorFlow**: Mixxer runs the ONNX model with ONNX Runtime on the CPU (about a second
+  on Apple Silicon **without TensorFlow**: ChimeraMX runs the ONNX model with ONNX Runtime on the CPU (about a second
   for a 4-minute song on this Mac) and decodes the notes with a numpy port of Basic Pitch's own note code (checked against it: the same notes,
   frames and amplitudes on real stems).
 
-**The switch** (Notes from: **Mixxer's own** / **Basic Pitch**) picks which notes make the channels; **×** removes the
+**The switch** (Notes from: **ChimeraMX's own** / **Basic Pitch**) picks which notes make the channels; **×** removes the
 channels (the song plays exactly as before; the notes stay with the song, **Use the Notes Again** brings them back).
-Until you've compared them by ear, Mixxer's own is the default. Guitar notes are not switched on: the guitar stem
+Until you've compared them by ear, ChimeraMX's own is the default. Guitar notes are not switched on: the guitar stem
 (6-stem split) is rough, so they wait until they've been checked by ear.
 
 What they found on the songs on this Mac (`tests/tool_bass_eval.py`; the sheets and 20 s clips with a synth playing
 the notes are in `_work/bass_eval/`):
 
-| Song | Basic Pitch | Mixxer's own | Both hear a note: the same note | Note starts within 50 ms of a bass hit |
+| Song | Basic Pitch | ChimeraMX's own | Both hear a note: the same note | Note starts within 50 ms of a bass hit |
 |---|---|---|---|---|
 | Car Bomb – Lower the Blade (metal) | 454 notes, 102 a minute | 721, 163 a minute | 81 % (85 % pitch class) | 25 % / 51 % |
 | All Is Fair In Love And Brostep | 156, 38 a minute | 435, 105 a minute | 81 % (82 %) | 15 % / 52 % |
@@ -4537,7 +4540,7 @@ the notes are in `_work/bass_eval/`):
 
 Where both hear a note they mostly agree on it. Basic Pitch hears far less: it drops every note of 128 ms or less
 (fast riffs, 16ths), stays quiet through distorted wobbles and reese basses, and its note starts come 20–160 ms after
-the hit. Mixxer's own follows more of the line and starts on the hits, but it fires on wobbles and re-attacks too and
+the hit. ChimeraMX's own follows more of the line and starts on the hits, but it fires on wobbles and re-attacks too and
 makes the occasional octave slip. Listen and pick per song.
 
 ### Suggest Look (CLAP)
@@ -4587,18 +4590,18 @@ The prompts decide what it can say: there's no drum & bass prompt yet, so Wraith
 | typing-extensions | 4.16.0 | PSF-2.0 | `runtime/site_clap` |
 
 The numpy port of Basic Pitch's note decoding (`engine/bassnotes.py`) follows `basic_pitch/note_creation.py` and
-`inference.py` (Apache-2.0, © 2022 Spotify AB). CLAP and Transformers run on the PyTorch Mixxer already has; Basic
+`inference.py` (Apache-2.0, © 2022 Spotify AB). CLAP and Transformers run on the PyTorch ChimeraMX already has; Basic
 Pitch on Blender's own numpy.
 
 ## Audio Scope: 2D views of the song
 
 An editor like the 3D viewport, for the 2D audio views. Change any area's **Editor Type** to **Audio Scope** (with the
-node editors in the menu), or open one in its own window from **Studio & 2D Views** (or the Mixxer menu › 2D Audio
+node editors in the menu), or open one in its own window from **Studio & 2D Views** (or the ChimeraMX menu › 2D Audio
 Views). The tabs in its header switch the view; right-click empty space for the view menu.
 
 | View | What it shows |
 |---|---|
-| **Tracks** | Logic's tracks area: the song's **folder track** (Track Stack) with a region per stem inside it, each with its waveform at its real level (or **Normalize**d), the hits Mixxer detected and any automation; your **audio tracks**; the **SFX** track with its sound-effect regions; track headers (number, name, **M**ute, **S**olo, volume, meter); the **Cameras** track with its camera lines and groups at the top (see *Camera lines*); the global tracks (**Arrangement** = sections, **Chord**, **Tempo**) and the ruler. Everything is clickable: see *Studio*. It scrolls and zooms like Logic (see below); **Catch** follows the playhead. |
+| **Tracks** | Logic's tracks area: the song's **folder track** (Track Stack) with a region per stem inside it, each with its waveform at its real level (or **Normalize**d), the hits ChimeraMX detected and any automation; your **audio tracks**; the **SFX** track with its sound-effect regions; track headers (number, name, **M**ute, **S**olo, volume, meter); the **Cameras** track with its camera lines and groups at the top (see *Camera lines*); the global tracks (**Arrangement** = sections, **Chord**, **Tempo**) and the ruler. Everything is clickable: see *Studio*. It scrolls and zooms like Logic (see below); **Catch** follows the playhead. |
 | **Mixer** | Logic's mixer: the song's folder strip, a channel strip per stem, per audio track and for the SFX track (EQ thumbnail, Audio FX slots, Visual FX slots, Sends, React, volume, fader, meters, M / S, name) with a labels column like Logic's, a **Visuals** aux strip for the song channels, and the **Stereo Out** (with its own Audio FX and Visual FX). It scrolls sideways when the strips don't fit. Plug-in windows float over it. Every control works: see *Studio* and *Effects*. |
 | **Control Bar** | Logic's control bar: back to the 3D view, Quick Help, transport, the LCD, Solo, click and automation Write. |
 | **Spectrum** | 64-band analyser with peak hold; the stems overlaid as curves on the mix. |
@@ -4610,7 +4613,7 @@ Views). The tabs in its header switch the view; right-click empty space for the 
 
 All views follow playback and scrubbing, and update when you re-detect a channel, change the tempo or edit sections.
 
-## Studio (Logic inside Mixxer)
+## Studio (Logic inside ChimeraMX)
 
 The **Studio** tab at the top is laid out like Logic's main window:
 
@@ -4641,8 +4644,8 @@ Logic's ideas, mapped onto the visuals:
 | Automation (Read / Latch) | **A** in the control bar = Write | Moving a send, React or a volume fader records keyframes at the playhead (while playing: as you move it). Off: the recorded moves play back. Yellow lines over the regions show them; tracks with automation get an **A**. Right-click to keyframe or clear. |
 | Inspector | The Properties editor on the left | The selected track (also Stereo Out and SFX): mute / solo, volume in dB, React, its sends (gain, keyframe, tune), its Audio FX and Visual FX with every parameter, and its 3D visualizers. Then Hit Detection, Tempo & Grid, Click, Sections and Feel & Intensity. |
 | Arrangement track | **Arrangement** lane | Click a section to jump; drag its left edge to move it (snaps to bars); double-click or right-click to rename (Intro, Build, **DROP**, Main ...), split or remove it. Drop and build effects follow. |
-| (Mixxer's own) | **Feel** track, under the Arrangement | The song's intensity (blue calm to red intense), the parts that feel half or double time (**½ 110**, **×2 180**; **•** set by hand) and your marks by ear (**Slow ✓**, **Fast ✗**: whether the intensity agrees). Click a section: its feel (Auto / As tracked / Half time / Double time), your mark (Slow / Medium / Fast), Feel-based timing, the Feel & Intensity panel. See *How fast it feels*. |
-| (Mixxer's own) | **Cameras** track and its camera lines, at the top of the tracks | What the song shows (a filmstrip, bar by bar), then the cameras on their lines (like video tracks: the camera that started last is on), in groups you can close and mute: **+** adds a camera at the playhead on a line of its own (one lap a bar), drag cameras along the bars, between lines or by their ends, box-select over empty space, Option-drag copies, **Shift-click** another shot, **×2** / **½** its speed, Delete, double-click the Shot Library, right-click its menu; line headers: select, drag, mute, Command-G groups them. Shots dragged in from the **Shots** view land where you drop them. See *Section cameras*. |
+| (ChimeraMX's own) | **Feel** track, under the Arrangement | The song's intensity (blue calm to red intense), the parts that feel half or double time (**½ 110**, **×2 180**; **•** set by hand) and your marks by ear (**Slow ✓**, **Fast ✗**: whether the intensity agrees). Click a section: its feel (Auto / As tracked / Half time / Double time), your mark (Slow / Medium / Fast), Feel-based timing, the Feel & Intensity panel. See *How fast it feels*. |
+| (ChimeraMX's own) | **Cameras** track and its camera lines, at the top of the tracks | What the song shows (a filmstrip, bar by bar), then the cameras on their lines (like video tracks: the camera that started last is on), in groups you can close and mute: **+** adds a camera at the playhead on a line of its own (one lap a bar), drag cameras along the bars, between lines or by their ends, box-select over empty space, Option-drag copies, **Shift-click** another shot, **×2** / **½** its speed, Delete, double-click the Shot Library, right-click its menu; line headers: select, drag, mute, Command-G groups them. Shots dragged in from the **Shots** view land where you drop them. See *Section cameras*. |
 | Chord / tempo tracks | **Chord**, **Tempo** lanes | The detected chords and the tempo curve. With a tempo map the Tempo lane shows its parts (start bar, BPM, signature): right-click a part to type its tempo, change its signature, ×2 / ÷2, go to it or delete it; right-click the lane for a new part at the playhead, Import Tempo Map (MIDI) and the grid modes. |
 | Ruler | Ruler | Bar numbers and grid lines from the tempo map (a 7/8 bar is shorter, a tempo change moves the lines). Click or drag anywhere on it to move the playhead (Logic's cycle range is not used: the visuals play straight through). |
 | LCD | LCD in the control bar | Drag the tempo up or down (Shift: fine) or double-click to type it (with a tempo map: the part under the playhead, whose tempo and signature the LCD shows); click the signature for 2/4 ... 7/8; double-click the position to go to a bar; the caret switches the display. |
@@ -4654,7 +4657,7 @@ Logic's ideas, mapped onto the visuals:
 listens to: the stem, the frequency band, how hits are detected, **Sensitivity**, **Min gap**, **Quantize** (pull the
 hits onto 1/4 ... 1/32 notes or triplets, with a strength) **Decay**, **Pre-roll**, **Curve** and **Range**.
 **Re-detect** recomputes just that channel in under a second; the visuals, the hit ticks and the meters update. A
-tuned channel says *tuned* and stays tuned for that song; ↺ puts it back to Mixxer's own detection. With Split Drums
+tuned channel says *tuned* and stays tuned for that song; ↺ puts it back to ChimeraMX's own detection. With Split Drums
 the kick, snare, hats, toms and cymbals channels listen to their own pieces: select a piece's track and Hit Detection
 picks its channel (Sensitivity, Min gap, Quantize, Re-detect and ↺ work the same; ↺ gives DrumSep's settings back).
 
@@ -4710,7 +4713,7 @@ plays, scrubs and renders; off gives the Look's framing back). **Chord Colours**
 each root its own hue around the circle of fifths, minor chords deeper. Both are also in the Arrangement / Chord
 lanes' right-click menus.
 
-**3D** in the control bar (or **3D View** in the Mixxer panel) returns to the Mixxer workspace (in a StemSync file:
+**3D** in the control bar (or **3D View** in the ChimeraMX panel) returns to the ChimeraMX workspace (in a StemSync file:
 the workspace you came from).
 
 ## Effects: Audio FX, Visual FX, SFX
@@ -4787,7 +4790,7 @@ thirteen more; v49: 69, with nine more; v50: 79, with ten more; v51: 88, with ni
   stark black and white on the hits (*Threshold*): white shapes on black, black silhouettes on white, or both swapping
   every 2 frames (a strong flash), over a red-and-black burst of rays (*Burst*, *Color*); **Drops only** keeps it to
   the drops (its graph in the effect's window shows that too). Thresholds and levels are set on the picture as you
-  see it through Mixxer's view (AgX), so paper is white and ink black.
+  see it through ChimeraMX's view (AgX), so paper is white and ink black.
 - v27: **Paint Smear** (Bad Normals' "secret sauce"): the picture as brush strokes that follow its edges (Blender's
   anisotropic Kuwahara), the strokes as big as *Brush* at full amount (25 px at 1080p, his size at 1920 wide), their
   edges as hard as *Sharpness*; by default always on at 0.6 and growing with the bass.
@@ -4831,7 +4834,7 @@ thirteen more; v49: 69, with nine more; v50: 79, with ten more; v51: 88, with ni
   (streaming out of the light burst) and **Sunset Rays** (from the low sun on the horizon).
 - v47: ten effects that grade the whole picture, for the **Color Corrections** (below). Where an effect is about how
   the picture looks (a tape's colour bleed, a gradient map, a palette, paper), it works on the picture as you see it
-  through Mixxer's view (AgX) and comes back, so a palette's white is white. **Color Grade** (contrast round middle
+  through ChimeraMX's view (AgX) and comes back, so a palette's white is white. **Color Grade** (contrast round middle
   grey, saturation, warmth, a tint), **Split Tone** (the shadows toward the colour, the highlights toward its
   opposite, a matte fade), **Gradient Map** (the brightness through sepia, cyanotype, thermal, night vision, silver,
   gold or a duotone through the colour), **Channel Swap** (infrared film, or two channels swapped), **VHS** (the
@@ -4889,7 +4892,7 @@ thirteen more; v49: 69, with nine more; v50: 79, with ten more; v51: 88, with ni
 
 ### SFX track
 
-The **SFX** track (Tracks view, under the stems) adds sound effects made by Mixxer, so nothing needs to be imported:
+The **SFX** track (Tracks view, under the stems) adds sound effects made by ChimeraMX, so nothing needs to be imported:
 Riser, Snare Roll, Reverse Crash, Impact, Sub Drop, Downlifter, Laser Zap, Air Horn. Choose where they go: each
 drop, each build, each section, every 16 / 8 / 4 / 2 bars, every bar, or at the playhead. Click **+ Add SFX** (or the
 lane, or right-click it). Regions show on the lane; drag one to move it by beats (Shift: 1/16), click it for its
@@ -4899,7 +4902,7 @@ bypass and remove. The SFX track has its own strip (volume, M / S, Audio FX) and
 
 ## StemSync compatibility
 
-Mixxer writes the StemSync contract unchanged:
+ChimeraMX writes the StemSync contract unchanged:
 - `AUDIO_CTRL` holds one custom property per channel, keyed on every frame, plus `<name>_gain` (0–4).
 - Channels: `kick`, `snare`, `hats`, `drums`, `bass`, `bass_hit`, `vocals`, `vocals_gate`, `other`/`guitar`/`keys` + `_hit`, `mix`,
   `kick_acc`, `beat` (0 = bar 1), `beat_pulse` and `bar_pulse`. With only a full mix: `kick`, `snare`, `hats`, `bass`, `mids`,
@@ -4910,24 +4913,24 @@ Mixxer writes the StemSync contract unchanged:
   **Hi-hat**, **Cymbals** under Source; **Toms** and **Cymbals** under React To and as Pyro & Smoke triggers) and
   channels for Audio Reactions and Visual FX. A channel the song no longer has (the pieces' after Drums in One Stem,
   Guitar after switching to a 4-stem set) is left silent (0), never with the old song's curve.
-- Mixxer adds `bar`: the bar count (0 = bar 1, 1.5 = halfway through bar 2), counted in the tempo map's bars, so
+- ChimeraMX adds `bar`: the bar count (0 = bar 1, 1.5 = halfway through bar 2), counted in the tempo map's bars, so
   a driver can turn once per bar (`bar`), per 4 bars (`bar / 4`) through tempo and time-signature changes.
   `bar_pulse` fires on the tempo map's bar lines. Songs analysed before the tempo map get `bar = beat / beats per bar` (their bars as they were).
-- Mixxer adds `intensity` (0–1), `feel` (0.5 / 1 / 2: how fast it feels against the tracked tempo) and `feel_bar`
+- ChimeraMX adds `intensity` (0–1), `feel` (0.5 / 1 / 2: how fast it feels against the tracked tempo) and `feel_bar`
   (bars counted at the felt speed) for every song (see *How fast it feels*).
-- Hits peak on the frame of the sound. Every driver Mixxer makes is a simple expression, so files never need Auto Run.
+- Hits peak on the frame of the sound. Every driver ChimeraMX makes is a simple expression, so files never need Auto Run.
 
-The StemSync add-on itself isn't on this Mac. Install its zip in Mixxer (Edit › Preferences › Add-ons › Install from
-Disk) and its tools work on Mixxer scenes: right-click › Drive with Audio, `ss.link(...)`, the beat camera.
+The StemSync add-on itself isn't on this Mac. Install its zip in ChimeraMX (Edit › Preferences › Add-ons › Install from
+Disk) and its tools work on ChimeraMX scenes: right-click › Drive with Audio, `ss.link(...)`, the beat camera.
 
 ## StemSync scenes in the Studio
 
 A .blend made with StemSync (the add-on or Claude's StemSync skill: `AUDIO_CTRL` with keyed channels, drivers
-`b + a*ch*g` with Base / Amount in `ss_<key>_b` / `ss_<key>_a`) opens in Mixxer as it is. The 3D view says
-**STEMSYNC SCENE**; **Mixxer menu › Open StemSync Scene in the Studio** (or **Open in the Studio** in the Mixxer
+`b + a*ch*g` with Base / Amount in `ss_<key>_b` / `ss_<key>_a`) opens in ChimeraMX as it is. The 3D view says
+**StemSync scene**; **ChimeraMX menu › Open StemSync Scene in the Studio** (or **Open in the Studio** in the ChimeraMX
 panel) connects it:
 
-- Mixxer analyses the scene's audio (its sound strips, else the paths the add-on stored; a lone mix is split into
+- ChimeraMX analyses the scene's audio (its sound strips, else the paths the add-on stored; a lone mix is split into
   stems) for the Studio: tracks, beat grid, sections, waveforms, the mixer.
 - **StemSync's channels stay exactly as they are** and become the Mixer's: each one is a **send** on its track's strip
   (kick, snare, hats, drums on Drums; synth, synth_hit on Other ...), and the send *is* its `<name>_gain`. **React**
@@ -4935,13 +4938,13 @@ panel) connects it:
 - **Mute / solo** silence a track's channels in the scene at once (its objects fall back to their Base); un-muting
   brings StemSync's own curves back, exactly.
 - **Audio FX** on a track change its channels the way they change the sound: StemSync's curve, scaled down where the
-  effect took sound away and plus what it added (new hits, echoes, tails). Mixxer measures the sound before and
+  effect took sound away and plus what it added (new hits, echoes, tails). ChimeraMX measures the sound before and
   after the effect and applies the difference to StemSync's curve, so its shape (release, sensitivity) stays.
   Bypass or remove the effect: StemSync's curve again.
 - **Visual FX** go into the scene's compositor (a plain pass-through one if it has none).
 - The Inspector lists the **links** of the selected track's channels (what each drives, e.g. `SS_Emit › Emission ←
   kick`) with their **Base** and **Amount** to edit or keyframe.
-- Mixxer adds only what StemSync doesn't have (`drop`, `build`, `energy` ...), its hidden data objects and its own
+- ChimeraMX adds only what StemSync doesn't have (`drop`, `build`, `energy` ...), its hidden data objects and its own
   sound strips (the scene's own strips are muted while it's connected). It adds no stage, Look, camera or render
   settings, and leaves the fps, the frame range and the output alone. StemSync's originals are kept in the file
   (`MX_SS_Orig`), so re-analysing, un-muting and bypassing always come back to them.
@@ -4951,25 +4954,25 @@ panel) connects it:
 
 | Path | What |
 |---|---|
-| `Mixxer.app` | Blender 5.2.2 renamed, with its own icon, splash, launcher and the Mixxer app template. Your normal Blender and its settings are not touched. v31: `Contents/Resources/mixxer_runtime/` (the packed runtime: `site/` PyTorch and Demucs, `site_beats/` Beat This!, `torch_home/` their weights, `manifest.json` what was packed and when) and `Contents/Resources/mixxer_userpref.blend` (the preferences a new Mac starts from: copied into Mixxer's settings folder the first time, if it has none). |
-| `src/mixxer/` | The add-on: `engine/` (analysis, pure numpy), `sep/` (the splitters: `separate.py` runs Demucs, BS-RoFormer SW and DrumSep on the Apple GPU, `nets.py` the BS-RoFormer and MDX23C networks in PyTorch, `models.py` the model list (stems, sizes, checksums, license notes, the speeds measured on this Mac), `download.py` weight downloads that resume and are checked, `install.py` the installer), `engine/stemsets.py` (stem sets: splits per model, sets assembled stem by stem, DrumSep's pieces, the residual level, analyses kept per set), `stems_ui.py` (the model picker, Advanced, Compare Models, the Stem Sets panel), `viz/` (geometry nodes, materials, stage, looks, `envs.py` environments, `modulate.py` audio reactions), `ops.py`, `ui.py` (the Properties tab's panels), `props_tab.py` (the music-note tab), `audioview.py` (Audio Scope editor, drawing, input), `logicui.py` (the Logic-style control bar, tracks, mixer, inspector, their clicks and menus), `studio.py` (hit detection, tempo, sections, mute / solo / monitor rules), `fx.py` (the effect chains, the background FX job, swapping processed sounds in, Visuals Follow), `vfx.py` (Visual FX compositor groups and drivers), `logicfx.py` (slots, plug-in windows, the plug-in / effect / SFX menus, the SFX track, the Inspector's effect sections), `engine/fxdefs.py` (plug-in, SFX and preset definitions), `engine/fxdsp.py` (the DSP, numpy), `engine/fxsynth.py` (the SFX synths), `engine/fxjob.py` (renders and re-analysis), `transport.py` (position, click, go-to, all on the tempo map's bars; an older song's cycle switched off once), `tempo_ui.py` (Track panel: tempo, tempo map parts, Beat This!'s cross-check and its confidence lines, MIDI import), `engine/tempomap.py` (the tempo map: Beat This!'s beats and bar lines, the cross-check, the vote between its two runs and the splice, parts, time signatures, octave fixes, edits, MIDI tempo maps; numpy), `engine/tempocheck.py` (the Tempo Check job: every song's tempo by each detector, read only; numpy) and `tempocheck_ui.py` (its button, table and CSV), `sep/beatthis.py` (runs Beat This! on the Apple GPU), `presets.py` (My Looks), `workspace.py` (Mixxer and Studio layouts), `jobs.py`, `bake.py`, `watch.py` (keeps layers live while sliders move), `tracks.py` (the song's folder, audio tracks and regions, dropping files), `scenes.py` (Song Scenes: section cameras, chord colours), `vfxpresets.py` (Visual FX preset chains), `legacy.py` (an older file's DreamSequence camera removed when it opens), `viz/envs_art.py` (the artists' sets: Monolith Hall, Wave Blocks, Fractal Cathedral, Black Sun, Candle Crypt, Tube Graveyard, and their drivers on the song's bars), `viz/groups_art.py` (the artists' visualizers: Comet Rings, Glyphs, Sigil, Thorn Halo, Candles; and the sets' pieces: the wave blocks, the embers), `viz/surfaces.py` (the layer surfaces: Hologram, Rim Light, Chrome, Embers, Phosphor, Tritone), `viz/effects.py` (the Visualizer Effects: their twelve node groups and adding, moving and removing them on a visualizer), `viz/effects_sim.py` (the Sim Lab's ten line effects: their node groups), `viz/simpaths.py` (their paths as data objects, from `assets/sim_paths.npz`, which `build/make_simpaths.py` makes), `output.py` (the one-time preset of Blender's output settings), `ssbridge.py` (StemSync scenes in the Studio), `viz/groups_extra.py` (the Logo / Spline and Pyro & Smoke node groups), `logos.py` (SVG logos and Use Selected for the Logo layer), `orbits.py` (the orbit presets and the song-following orbit), `engine/feel.py` (how fast a song feels: the intensity, the perceived tempo per section and tempo part, the feel channels, the comparison and weight fit; numpy), `songfeel.py` (its Blender side: the per-song settings, baking the channels, Feel-based timing, the Feel panel, menu and operators), `sectioncams.py` (section cameras: camera blocks on the bars (add, move, resize, copy, split, another shot, ×2 / ½, which shots suit a stretch), camera lines and groups (mute, move, group, ungroup), which camera is on where (the one that started last), the Empty Camera, an older file's section rows read into blocks and its cameras onto one line, the subject, keying the shot cameras, markers, motion blur, the beat lights), `shots_ui.py` (the shot library with moving previews, a row per camera, the camera tracks' menus and Inspector page, the header popover), `camlines_ui.py` (the Studio's camera tracks: the Cameras track, the lines and groups, drawing them, their clicks, drags, box select and keys, shots dropped from the Shots view), `shotlib.py` (the library (the Shots view): its sections Lights, BPM Cameras and Cameras, every shot and light playing as a GPU texture, the categories and search, dragging a shot, the Empty Camera or lights onto the tracks), `lights/` (the Lights track: `blocks.py` the light blocks, lines and groups and their editing, `presets.py` the drum presets, `catalog.py` the library's groups, `song.py` each block's beat grid and the song's stems for the engine, `layout.py` the rigs fitted round the subject and their power, `rigs.py` the lights in Blender, `build.py` the plans on one flash cap, the keys and drivers; `beatlights.py` and `flashmeter.py` copies of the Beat Lights lab's, never edited here; `previews/` each template's clip as a strip for the library), `lightlines_ui.py` (the Studio's Lights track: its rows (the track, groups, lines), drawing, clicks, drags, box select, keys and menus, the lights dropped from the library, the Inspector's Lights page and line box), `bpmcams/` (BPM Cameras: `beatloop.py` and `music_catalog.json`, copies of the Machine Shot Lab's Music Catalogue 1.3, never edited here; `previews/` a strip per camera; `__init__.py` the catalogue, its groups and search, what a camera does at a tempo, the subject's framing, a camera's beats from the song's, its keys' times and view, its plan (cached) and Auto Shots' pools; `eduard.py` the Eduard cameras: his cut plan, his 14 moves, his shake and his telemetry, ported from the /eduard skill's kit (never read at run time); keying them is `sectioncams.py`'s), `shots/` (the bundled Machine Shots kit `msk_kit/`, `library.json`, `previews/`; `__init__.py` the library, Auto Shots' pools, your favourites and Auto Shots by pace (paces, pools, taking turns, the stretches); `sample_job.py` records a shot in a background Blender, `sampler.py` starts it and caches the recordings, `retime.py` lays a recording on the song's bars, `beatlights.py` the round-16 light patterns, `drumcam.py` Drum Cam's drum moments, cuts and shot pools, numpy; `strip_job.py` renders the camera tracks' previews in a background Blender), `camstrip.py` (the camera tracks' previews: when to make them, the job, the atlas image, drawing the filmstrip and the hover preview), `kinetic/` (the bundled Kinetic add-on, its frame-range writes guarded for songs), `kinsync.py` (Kinetic's Sync to the Music), `viz/balls.py` (MX Balls: any visualizer as balls), `live.py` (live mode: the scene set aside and put back, the helper, writing the stream into the data every frame, the live orbit, its panel and menus), `engine/live_dsp.py` (the live analysis: hits, levels, spectrum, tempo and beat, a frame at a time, and the live data layout), `sep/extras.py` (the optional models: what each installs, pinned, where it goes, whether it's installed), `extras_ui.py` (the Optional Models panel and its Install), `engine/bassnotes.py` (bass notes: Basic Pitch's model run with ONNX Runtime and its note decoding ported to numpy, Mixxer's own tracker, the one-note-at-a-time line, the bass_note / bass_pitch channels; numpy), `engine/notesjob.py` (the Bass Notes job: both ways on the song's bass stem, into notes.json), `songnotes.py` (its Blender side: the switch, baking the channels, Remove, the panel and the Studio's popover), `engine/looksuggest.py` (Suggest Look's scoring: windows, pooling, cosine scores, the top 3 and per section, the prompts file; numpy), `engine/clapjob.py` (the CLAP job: the song's audio embeddings, cached, and the prompts'), `suggest.py` (Suggest Look in Blender: the report, Apply, Edit Prompts, the box in the Looks panel) and `assets/look_prompts.json` (the bundled prompts); v26: `defaults.py` (the Presets: applying one, its button, the panel) and `defaults_list.py` (the twenty presets, by artist), `viz/groups_v26.py` and `viz/looks_v26.py` (v26's eight visualizers and their Looks), `viz/surfaces_v26.py` (the Veil surface), `viz/envs_v26a.py` + `viz/groups_sets_v26a.py` (the tunnels: Twist Frames, Cable Throat, Hex Sun Tunnel, Laser Corridor, and their pieces), `viz/envs_v26b.py` + `viz/groups_sets_v26b.py` (Wormhole, Data Corridor, Grave Rows, Monitor Room; the gliding pieces and the monitors' cells), `viz/effects_v26.py` (v26's four Visualizer Effects), `assets/wordmark.npz` (the welcome screen's chrome logo); v27: `defaults_list.py` (the 24 presets redone from the skills), `viz/rigs.py` (the artists' rigs: the house stage off and back, the rig's lights, world, haze, ground, dust and grade, House Stage Back) and `viz/rigs_list.py` (the thirteen rigs, by artist), `viz/groups_rigs.py` (the rigs' dust), `viz/groups_v27a.py` .. `viz/groups_v27d.py` and `viz/looks_v27a.py` .. `viz/looks_v27d.py` (v27's thirteen visualizers and their Looks), `viz/surfaces_v27a.py` .. `viz/surfaces_v27c.py` and `viz/looks_v27d.py` (v27's ten surfaces), `viz/envs_v27.py` + `viz/groups_sets_v27.py` (Paleblood Skyline, Storm, Temple Hall and the storm's rain and bolts); v28: `viz/groups_v28a.py` .. `viz/groups_v28c.py` and `viz/looks_v28a.py` .. `viz/looks_v28c.py` (Ducky 3D's nine single-technique visualizers and their Looks; `groups_v28c.py` also traces the Vortex Strands' and Core Bloom's paths onto hidden data objects), `viz/surfaces_v28a.py` .. `viz/surfaces_v28c.py` (their six surfaces), `viz/rigs_list.py` (now with Ducky 3D's six single-technique rigs); v29: `viz/groups_v29a.py` .. `viz/groups_v29c.py` and `viz/looks_v29a.py` .. `viz/looks_v29c.py` (the tunnels where the music drives the light down them - Lattice Tunnel, Streak Tunnel, Hyperspace; Greeble Tube, Ring Tunnel, Hex Tunnel - and the pieces lit from within - Data Bloom, Menger Lantern, Gyroid Core; `groups_v29c.py` also makes their meshes onto hidden data objects), `viz/surfaces_v29a.py` .. `viz/surfaces_v29c.py` (their nine surfaces), `viz/groups_v28b.py` and `viz/looks_v28b.py` (now also the Glitch Panels v2 and the Glitch Grid, Wall and Tunnel, the Circuit's Board switch). |
-| `launcher/mixxer_audiotap.m` | The live audio helper (Objective-C): a Core Audio process tap of everything the Mac plays (or one app), an input device, or a file played in real time for tests; raw float32 stereo to stdout, status lines as JSON. Built into `Mixxer.app/Contents/MacOS/mixxer-audiotap` by `build_app.py`. |
-| `app_template/Mixxer/` | Template: `__init__.py`, `startup.blend`, splash. |
-| `build/` | `build_app.py` (makes Mixxer.app; `--test`: a separate "Mixxer Test" app in `_work/test_app` for testing unfinished work, so Mixxer.app stays as it is), `make_light_previews.py` (the library's light previews from the Beat Lights lab's clips), `make_startup.py`, `patch_startup.py` (brings the template's startup.blend up to date without building it again), `make_branding.py`, `make_wordmark.py`, `make_icon_images.py`, `make_userprefs.py`, `make_logo_npz.py` (v26: the welcome screen's logo and the splash from `branding/Mixxer_logo.png`). |
+| `ChimeraMX.app` | Blender 5.2.2 renamed, with its own icon, splash, launcher and the ChimeraMX app template. Your normal Blender and its settings are not touched. v31: `Contents/Resources/mixxer_runtime/` (the packed runtime: `site/` PyTorch and Demucs, `site_beats/` Beat This!, `torch_home/` their weights, `manifest.json` what was packed and when) and `Contents/Resources/mixxer_userpref.blend` (the preferences a new Mac starts from: copied into ChimeraMX's settings folder the first time, if it has none). |
+| `src/mixxer/` | The add-on: `engine/` (analysis, pure numpy), `sep/` (the splitters: `separate.py` runs Demucs, BS-RoFormer SW and DrumSep on the Apple GPU, `nets.py` the BS-RoFormer and MDX23C networks in PyTorch, `models.py` the model list (stems, sizes, checksums, license notes, the speeds measured on this Mac), `download.py` weight downloads that resume and are checked, `install.py` the installer), `engine/stemsets.py` (stem sets: splits per model, sets assembled stem by stem, DrumSep's pieces, the residual level, analyses kept per set), `stems_ui.py` (the model picker, Advanced, Compare Models, the Stem Sets panel), `viz/` (geometry nodes, materials, stage, looks, `envs.py` environments, `modulate.py` audio reactions), `ops.py`, `ui.py` (the Properties tab's panels), `props_tab.py` (the music-note tab), `audioview.py` (Audio Scope editor, drawing, input), `logicui.py` (the Logic-style control bar, tracks, mixer, inspector, their clicks and menus), `studio.py` (hit detection, tempo, sections, mute / solo / monitor rules), `fx.py` (the effect chains, the background FX job, swapping processed sounds in, Visuals Follow), `vfx.py` (Visual FX compositor groups and drivers), `logicfx.py` (slots, plug-in windows, the plug-in / effect / SFX menus, the SFX track, the Inspector's effect sections), `engine/fxdefs.py` (plug-in, SFX and preset definitions), `engine/fxdsp.py` (the DSP, numpy), `engine/fxsynth.py` (the SFX synths), `engine/fxjob.py` (renders and re-analysis), `transport.py` (position, click, go-to, all on the tempo map's bars; an older song's cycle switched off once), `tempo_ui.py` (Track panel: tempo, tempo map parts, Beat This!'s cross-check and its confidence lines, MIDI import), `engine/tempomap.py` (the tempo map: Beat This!'s beats and bar lines, the cross-check, the vote between its two runs and the splice, parts, time signatures, octave fixes, edits, MIDI tempo maps; numpy), `engine/tempocheck.py` (the Tempo Check job: every song's tempo by each detector, read only; numpy) and `tempocheck_ui.py` (its button, table and CSV), `sep/beatthis.py` (runs Beat This! on the Apple GPU), `presets.py` (My Looks), `workspace.py` (ChimeraMX and Studio layouts), `jobs.py`, `bake.py`, `watch.py` (keeps layers live while sliders move), `tracks.py` (the song's folder, audio tracks and regions, dropping files), `scenes.py` (Song Scenes: section cameras, chord colours), `vfxpresets.py` (Visual FX preset chains), `legacy.py` (an older file's DreamSequence camera removed when it opens), `viz/envs_art.py` (the artists' sets: Monolith Hall, Wave Blocks, Fractal Cathedral, Black Sun, Candle Crypt, Tube Graveyard, and their drivers on the song's bars), `viz/groups_art.py` (the artists' visualizers: Comet Rings, Glyphs, Sigil, Thorn Halo, Candles; and the sets' pieces: the wave blocks, the embers), `viz/surfaces.py` (the layer surfaces: Hologram, Rim Light, Chrome, Embers, Phosphor, Tritone), `viz/effects.py` (the Visualizer Effects: their twelve node groups and adding, moving and removing them on a visualizer), `viz/effects_sim.py` (the Sim Lab's ten line effects: their node groups), `viz/simpaths.py` (their paths as data objects, from `assets/sim_paths.npz`, which `build/make_simpaths.py` makes), `output.py` (the one-time preset of Blender's output settings), `ssbridge.py` (StemSync scenes in the Studio), `viz/groups_extra.py` (the Logo / Spline and Pyro & Smoke node groups), `logos.py` (SVG logos and Use Selected for the Logo layer), `orbits.py` (the orbit presets and the song-following orbit), `engine/feel.py` (how fast a song feels: the intensity, the perceived tempo per section and tempo part, the feel channels, the comparison and weight fit; numpy), `songfeel.py` (its Blender side: the per-song settings, baking the channels, Feel-based timing, the Feel panel, menu and operators), `sectioncams.py` (section cameras: camera blocks on the bars (add, move, resize, copy, split, another shot, ×2 / ½, which shots suit a stretch), camera lines and groups (mute, move, group, ungroup), which camera is on where (the one that started last), the Empty Camera, an older file's section rows read into blocks and its cameras onto one line, the subject, keying the shot cameras, markers, motion blur, the beat lights), `shots_ui.py` (the shot library with moving previews, a row per camera, the camera tracks' menus and Inspector page, the header popover), `camlines_ui.py` (the Studio's camera tracks: the Cameras track, the lines and groups, drawing them, their clicks, drags, box select and keys, shots dropped from the Shots view), `shotlib.py` (the library (the Shots view): its sections Lights, BPM Cameras and Cameras, every shot and light playing as a GPU texture, the categories and search, dragging a shot, the Empty Camera or lights onto the tracks), `lights/` (the Lights track: `blocks.py` the light blocks, lines and groups and their editing, `presets.py` the drum presets, `catalog.py` the library's groups, `song.py` each block's beat grid and the song's stems for the engine, `layout.py` the rigs fitted round the subject and their power, `rigs.py` the lights in Blender, `build.py` the plans on one flash cap, the keys and drivers; `beatlights.py` and `flashmeter.py` copies of the Beat Lights lab's, never edited here; `previews/` each template's clip as a strip for the library), `lightlines_ui.py` (the Studio's Lights track: its rows (the track, groups, lines), drawing, clicks, drags, box select, keys and menus, the lights dropped from the library, the Inspector's Lights page and line box), `bpmcams/` (BPM Cameras: `beatloop.py` and `music_catalog.json`, copies of the Machine Shot Lab's Music Catalogue 1.3, never edited here; `previews/` a strip per camera; `__init__.py` the catalogue, its groups and search, what a camera does at a tempo, the subject's framing, a camera's beats from the song's, its keys' times and view, its plan (cached) and Auto Shots' pools; `eduard.py` the Eduard cameras: his cut plan, his 14 moves, his shake and his telemetry, ported from the /eduard skill's kit (never read at run time); keying them is `sectioncams.py`'s), `shots/` (the bundled Machine Shots kit `msk_kit/`, `library.json`, `previews/`; `__init__.py` the library, Auto Shots' pools, your favourites and Auto Shots by pace (paces, pools, taking turns, the stretches); `sample_job.py` records a shot in a background Blender, `sampler.py` starts it and caches the recordings, `retime.py` lays a recording on the song's bars, `beatlights.py` the round-16 light patterns, `drumcam.py` Drum Cam's drum moments, cuts and shot pools, numpy; `strip_job.py` renders the camera tracks' previews in a background Blender), `camstrip.py` (the camera tracks' previews: when to make them, the job, the atlas image, drawing the filmstrip and the hover preview), `kinetic/` (the bundled Kinetic add-on, its frame-range writes guarded for songs), `kinsync.py` (Kinetic's Sync to the Music), `viz/balls.py` (MX Balls: any visualizer as balls), `live.py` (live mode: the scene set aside and put back, the helper, writing the stream into the data every frame, the live orbit, its panel and menus), `engine/live_dsp.py` (the live analysis: hits, levels, spectrum, tempo and beat, a frame at a time, and the live data layout), `sep/extras.py` (the optional models: what each installs, pinned, where it goes, whether it's installed), `extras_ui.py` (the Optional Models panel and its Install), `engine/bassnotes.py` (bass notes: Basic Pitch's model run with ONNX Runtime and its note decoding ported to numpy, ChimeraMX's own tracker, the one-note-at-a-time line, the bass_note / bass_pitch channels; numpy), `engine/notesjob.py` (the Bass Notes job: both ways on the song's bass stem, into notes.json), `songnotes.py` (its Blender side: the switch, baking the channels, Remove, the panel and the Studio's popover), `engine/looksuggest.py` (Suggest Look's scoring: windows, pooling, cosine scores, the top 3 and per section, the prompts file; numpy), `engine/clapjob.py` (the CLAP job: the song's audio embeddings, cached, and the prompts'), `suggest.py` (Suggest Look in Blender: the report, Apply, Edit Prompts, the box in the Looks panel) and `assets/look_prompts.json` (the bundled prompts); v26: `defaults.py` (the Presets: applying one, its button, the panel) and `defaults_list.py` (the twenty presets, by artist), `viz/groups_v26.py` and `viz/looks_v26.py` (v26's eight visualizers and their Looks), `viz/surfaces_v26.py` (the Veil surface), `viz/envs_v26a.py` + `viz/groups_sets_v26a.py` (the tunnels: Twist Frames, Cable Throat, Hex Sun Tunnel, Laser Corridor, and their pieces), `viz/envs_v26b.py` + `viz/groups_sets_v26b.py` (Wormhole, Data Corridor, Grave Rows, Monitor Room; the gliding pieces and the monitors' cells), `viz/effects_v26.py` (v26's four Visualizer Effects), `assets/wordmark.npz` (the welcome screen's chrome logo); v27: `defaults_list.py` (the 24 presets redone from the skills), `viz/rigs.py` (the artists' rigs: the house stage off and back, the rig's lights, world, haze, ground, dust and grade, House Stage Back) and `viz/rigs_list.py` (the thirteen rigs, by artist), `viz/groups_rigs.py` (the rigs' dust), `viz/groups_v27a.py` .. `viz/groups_v27d.py` and `viz/looks_v27a.py` .. `viz/looks_v27d.py` (v27's thirteen visualizers and their Looks), `viz/surfaces_v27a.py` .. `viz/surfaces_v27c.py` and `viz/looks_v27d.py` (v27's ten surfaces), `viz/envs_v27.py` + `viz/groups_sets_v27.py` (Paleblood Skyline, Storm, Temple Hall and the storm's rain and bolts); v28: `viz/groups_v28a.py` .. `viz/groups_v28c.py` and `viz/looks_v28a.py` .. `viz/looks_v28c.py` (Ducky 3D's nine single-technique visualizers and their Looks; `groups_v28c.py` also traces the Vortex Strands' and Core Bloom's paths onto hidden data objects), `viz/surfaces_v28a.py` .. `viz/surfaces_v28c.py` (their six surfaces), `viz/rigs_list.py` (now with Ducky 3D's six single-technique rigs); v29: `viz/groups_v29a.py` .. `viz/groups_v29c.py` and `viz/looks_v29a.py` .. `viz/looks_v29c.py` (the tunnels where the music drives the light down them - Lattice Tunnel, Streak Tunnel, Hyperspace; Greeble Tube, Ring Tunnel, Hex Tunnel - and the pieces lit from within - Data Bloom, Menger Lantern, Gyroid Core; `groups_v29c.py` also makes their meshes onto hidden data objects), `viz/surfaces_v29a.py` .. `viz/surfaces_v29c.py` (their nine surfaces), `viz/groups_v28b.py` and `viz/looks_v28b.py` (now also the Glitch Panels v2 and the Glitch Grid, Wall and Tunnel, the Circuit's Board switch). |
+| `launcher/mixxer_audiotap.m` | The live audio helper (Objective-C): a Core Audio process tap of everything the Mac plays (or one app), an input device, or a file played in real time for tests; raw float32 stereo to stdout, status lines as JSON. Built into `ChimeraMX.app/Contents/MacOS/mixxer-audiotap` by `build_app.py`. |
+| `app_template/ChimeraMX/` | Template: `__init__.py`, `startup.blend`, splash. |
+| `build/` | `build_app.py` (makes ChimeraMX.app; `--test`: a separate "ChimeraMX Test" app in `_work/test_app` for testing unfinished work, so ChimeraMX.app stays as it is), `make_light_previews.py` (the library's light previews from the Beat Lights lab's clips), `make_startup.py`, `patch_startup.py` (brings the template's startup.blend up to date without building it again), `make_branding.py`, `make_wordmark.py`, `make_icon_images.py`, `make_userprefs.py`, `make_logo_npz.py` (v26: the welcome screen's logo and the splash from `branding/Mixxer_logo.png`). |
 | `src/mixxer/adjust.py` | v32: Preset Settings - the scene's colours gathered when a preset or Look is put on, Hue / Saturation / Glow over them all (each turn from the base, a colour changed by hand re-based), the effects and the shape customizers (`SHAPE`). |
 | `src/mixxer/kinds.py` | v32: the presets and Looks by kind (Tunnels, HUDs, Terrain, Orbs & Cores, Rings, Cables & Lines, Waveforms, Scenes) for the gallery and the Studio library. |
 | `src/mixxer/viz/groups_v32.py`, `surfaces_v32.py`, `looks_v32.py` | v32: Crackle Plain and Shard Rings (his tutorials), the Crackle Plates surface, the five new Looks (the three fusions and the two tutorials). |
 | `src/mixxer/gallery.py`, `src/mixxer/assets/thumbs/` | v31: the gallery (the panels' thumbnails, their filters and pages) and the strips it plays: `presets/<KEY>.jpg`, `looks/<KEY>.jpg` (16 frames of 320 x 180 side by side) and `thumbs.json` (the song and frames they show, when each was made). The Studio's library plays the same strips (`shotlib.py`). |
 | `branding/` | v26: `Mixxer_1024.png` / `Mixxer_256.png` (the app icon: the dark tile), `Mixxer_logo.png` (the chrome logo), `splash.png` / `splash_2x.png` (Help › Splash Screen); the red ones before them in `old_red_v25/`. |
-| `launcher/mixxer_launcher.c` | The app's executable: sets Mixxer's settings folder and starts Blender with `--app-template Mixxer`; v31: on the first run it copies the app's default preferences into that folder. |
-| `tests/` | Background tests (`bl_e2e.py`, `bl_looks.py`, `bl_v2.py`, `bl_v3.py` (new looks and environments, alpha, My Looks round trip, transport, exact tempo in 3/4, quantize, the Studio's mixer model and automation, a ProRes 4444 render), `bl_startup_path.py`) and GUI tests (`gui_drop_test.py`, `gui_render_test.py`, `gui_v2_test.py`, `gui_v3_test.py` (drives the Studio with simulated mouse and keys: 51 checks, including the plug-in, effect and SFX menus, plug-in windows, knob and EQ-band drags, Visual FX, the SFX track and playback speed), `gui_drums_check.py` (mute / solo on a one-bar drum loop, what you hear and what the visuals get: 14 checks), `gui_v3_shots.py`, `gui_perf.py` (playback speed in several setups)). Effects: `test_fx_engine.py` and `test_fx_job.py` (plain Python: every plug-in, the SFX, presets, the job), `bl_fx.py` (45 checks in Blender: mute rules, renders, Visuals Follow, SFX, Visual FX drivers, render), `bl_vfx_sweep.py` (every Visual FX on its own), `bl_vfx_showcase.py` (a before / after sheet). v5: `gui_v5_test.py` (51 checks: the folder track, instant mute / solo in the 3D view, Logic scrolling and zooming, Catch, dropping sounds, regions, the folder fader, the mixer scrolling), `bl_tracks.py` (35 checks: the folder, audio tracks and regions), `bl_v5.py` (every set builds, the bright sets render bright, VFX presets, Song Scenes), `bl_menus.py` (node groups rebuilt by a newer version keep every visualizer's settings; emptied Looks are rebuilt). v6: `gui_v5_test.py` now 60 checks (trackpad scrubbing, Shift-swipe, cycle snapping, Ctrl F12 with Blender's own render), `bl_v6.py` (15 checks: the output preset, ProRes for Transparent, a native render with audio, cycle ranges on the bar grid), `bl_ss_make.py` + `bl_ss.py` (a StemSync-style scene at 30 fps, then 27 checks: connecting keeps its curves, gains, fps and camera; sends, mute, Audio FX, Visual FX, an older file's DreamSequence camera removed and re-analysis act on it), `gui_ss_check.py` (the same scene in the app: 7 checks). v7: `bl_v7.py` (28 checks: the Logo / Spline layer with text, an SVG and a curve used in place and live, pyro on the kick with its grids, patterns and the drop, its speed, the orbit presets and the song-following orbit landing every drop head-on, the Unison roles, My Looks keeping the logo and the pyro), `bl_unison.py` (Import Stems and Import Song on the Unison files), `bl_v7_proto.py` (renders of every logo mode and pyro style), `gui_v7_test.py` (12 checks in the app: the transparent default file, the roles dialog, the logo (typed and SVG), pyro, the orbits), `gui_v7_stems.py` (Import Stems the way you'd do it: the file browser, all five Unison files selected at once, the roles dialog, Return), `gui_v7_panels.py` (screenshots of the new panels, page by page). v8: `gui_v8_mute.py` (10 checks in the app: S and M on a stem in the Studio, the Mixer, Blender's sequencer strips and channels all change the 3D waveform at once and after the background job, an MP3 song), `test_live_dsp.py` (plain Python: synthetic songs at 122–174 BPM and five real excerpts: the tempo, and that it holds (a syncopated drum & bass part doesn't turn 174 into 116), the kicks on their frame, the beat lock), `test_live_buffers.py` (the live data layout: a click in the stream sits where the visualizers look for it, to a sample; dropped frames; the loop point; the stem bands), `bl_live.py` (the helper streaming a file in real time in Blender, with a song loaded (35 checks: everything set aside and put back, another source picked while live) and in an empty file (22 checks)), `gui_v8_live.py` (12 checks in the app: the menus, playback speed, a Look and the auto orbit changed while live, the loop point, Stop, live over a song and back). v9 (tempo map): `test_tempomap.py` (plain Python, 71 checks: synthetic songs with tempo changes, a 7/8 section, a 9/8 roll and blast beats at double time; the bar tracker, the parts, snapping, half / double time, the cross-check with Beat This!, edits, MIDI files), `test_beatthis.py` (Beat This! itself on the Mac: the Apple GPU against the CPU), `bl_tempomap.py` (34 checks in Blender: the beat grid, the tempo map, Logic positions in 7/8 bars, the click accents, cycle and section snapping, go to bar, the Track panel, the LCD and the Tempo lane menus acting on the part under the playhead, the orbit landing on every 4th downbeat through a tempo change and 7/8 bars, edits, a MIDI tempo map, an older analysis unchanged), `tool_pipeline_check.py` (real songs through the whole analysis: Beat This! runs once, then comes from the cache). v10 (stem models, Split Drums): `test_stemsets.py` (plain Python, 36 checks: set ids and listings, a set assembled stem by stem with the rest of the mix, the residual level, analyses kept per set, DrumSep's cache, the analysis rules for drum pieces and their bleed floor, downloads that resume and are checked, measured speeds), `tool_models_check.py` (SW and DrumSep themselves on the Mac: strict loading, the Apple GPU against the CPU, residuals), `tool_stems_check.py` (a song excerpt through the job process: Fast, Compare Models, a set switch, per stem, Split Drums, back: 22 checks), `bl_drumsep.py` (47 checks in Blender: the new channels, the visualizer menus, Audio Reactions and Visual FX on them, the Studio's sub-tracks, M / S, the Drums fader, Visuals Follow, the Drums folder's plug-ins on each piece, Hit Detection on a piece, Split Drums off), `gui_models.py` (the picker, Compare Models, set switching, Split Drums and Cancel in the app), `probes/drumsep_*_probe.py` (how DrumSep's pieces bleed, on real songs). v11 (section cameras, beat lights, Kinetic): `test_shots.py` (plain Python, 49 checks: the library, bars per lap at many tempos, loops going round, shots starting again on the downbeat, cuts inside a shot and their Constant keys, a tempo map's 7/8 bars, mirror, distance, the floor, every light pattern), `probes/shots_sample_probe.py` (records a dozen shots: loops, cuts, timings), `bl_shots.py` (23 checks in Blender: recording in a background Blender, the keys, the markers, a turntable turning with the bars, cuts, the orthographic shot in frame, ring flash and kick & snare lights, the brightness knob, an older file's DreamSequence camera removed around shot sections, split sections, Clear All, Auto Shots, stills), `bl_kinetic.py` (15 checks: the bundled Kinetic, frame ranges, Ball Action on the kicks, a visualizer as balls, lights, beacons, strobe beacons, glow, Material FX once a bar), `gui_shots.py` (16 checks in the app: the header popover, the Studio's Camera track, its menu, the shot library, shots and lights on sections, the Inspector, Auto Shots, playback, the Kinetic tab, visualizer balls). v12 (laps you drag, Drum Cam, camera previews): `test_shots.py` now 65 checks (Drum Cam: cuts on kicks, snares, fills and crashes, the breakdown holding a shot, Change Every from 1 bar to the whole song and keyed, Busier = Faster, the shot pools), `bl_shots.py` adds older files' Bars per Lap, 1 bar a lap for a new shot, half-bar laps, Drum Cam keyed and marked, Change Every keys, Light Power following the drums, and the camera previews rendered from a copy of the scene, `gui_shots.py` adds dragging the loop handle, the filmstrip, the hover preview, Drum Cam and Light Power following a stem. v13 (how fast it feels): `test_feel.py` (plain Python, 63 checks on synthetic songs written out bar by bar: a death metal song with a quiet intro, a blast beat and a half-time breakdown at 220, a rock groove at 120, a double-time punk part at 90, doom at 60 and a drumless outro; drum & bass with ghost notes, dubstep, a 7/8 part, DrumSep's pieces, no drums; the intensity's order, range, smoothness and response, Song against Absolute, the mix onsets, loudness, overrides, neighbours (a fill, a one-bar tempo part), the feel and feel_bar channels, the fit, the camera helpers), `tool_feel_song.py` (real songs through the analysis and the feel: a table per section), `bl_feel.py` (43 checks in Blender: the channels on AUDIO_CTRL and MX_DATA_Chan, a song analysed before keeping its cameras exactly and its cache only gaining feel.json / feel.npz, Feel-based timing on for laps, Auto Shots and the orbit, an override, marks and the fit, Use / Reset / Make Default, the Absolute scale, the channels in Audio Reactions, React To, Visual FX and Kinetic, only simple drivers, a section split, settings kept through a new analysis, a new song from the analysis job, a tempo-map song with DrumSep's pieces), `gui_feel.py` (16 checks in the app: a new song with Feel-based timing on, the Feel track and its menu, Half time, marks and Not marked, the panel with its weights, the switch with Auto Shots, playback); `gui_v3_test.py` now fits every track in view (Z) before the SFX track's button. v14 (optional models, Fit Shots to the Look, DreamSequence removed): `test_bassnotes.py` (plain Python, 67 checks, 71 with the model: the own tracker on a synthetic bass line written out note by note (E1 to G2, a 16th-note run, legato, a slide, rests, saw and sine tones over noise), Basic Pitch's decoding on hand-made activations, scipy's argrelmax semantics, frame times and unwrapping, the line's overlap rules, the channels and the summary; with `MX_BP_MODEL` and ONNX Runtime the real model too), `test_looksuggest.py` (plain Python, 18 checks: windows, pooling, scores, the top 3, sections, the prompts file and its fallback), `bl_phase2.py` (48 checks in Blender: the height band on synthetic keys, the reach cap and the headroom, real shots inside a Look's band and as reviewed with Fit off, an older scene keeping its framing, a new set measured again; the facing Looks' sector, a turntable swaying in front of Waveform Wall; the optional models' registry; Suggest Look's report, Apply and stale prompts; Bass Notes through the job runner on a real stem, both ways, the channels on AUDIO_CTRL and MX_DATA_Chan, the switch, Remove, a re-bake, notes of another split not used), `bl_legacy.py` (8 checks: a file made with the DreamSequence camera cleaned when it opens: the camera, its markers, your markers back, the orbit camera), `gui_phase2.py` (21 checks in the app: Find Bass Notes in the background, the popover, the switch, the Bass strip's sends, the Bass track's menu, Remove; Suggest Look, nothing applied by itself, Apply, and Undo taking back only that; Auto Shots with Fit on inside the Look's band; playback), `tool_bass_eval.py` + `make_bass_sheets.py` (Basic Pitch against Mixxer's own on real songs: stats, sheets and clips with a synth playing the notes), `tool_look_survey.py` (every Look under a few shots, as reviewed and with Fit), `tool_demo_make.py` (a demo project made inside the app: drop, Suggest Look, Auto Shots, save). The DreamSequence tests are gone with it (`bl_dream.py`, `gui_dream_check.py`); `gui_v5_test.py` now has 55 checks (its Dream steps replaced by the Camera panel's), `bl_shots.py` 41 and `bl_feel.py` 43. v15 (cameras you drag, scrolling): `bl_blocks.py` (36 checks in Blender: a new song with no cameras; + at the playhead (from the bar line to its section's end, one lap a bar, the first shot that suits it, keyed on exactly its frames with its markers, the orbit camera before it, synced to the bars); ×2, ½ twice and ×2 on Auto; Shift-click going through the shots that suit it; moving (the keys go along), dropped over another camera (trimmed, cut in two, gone), Option-drag's copy, the song's ends, a beat at least, snapping; split, remove, + inside a camera; beat lights and Drum Cam under one camera, Shift-click on Drum Cam; Auto Shots on the sections' exact bars and frames, and only the empty stretch when not replacing; a section split leaving the cameras alone; an older file's section rows read into blocks, keyed on the same frames as before, once; plain keys; Clear), `gui_blocks.py` (20 checks in the app: Auto Shots, a camera dragged 2 bars (the next one trimmed, keyed there), Cmd-Z, Shift-click twice, ×2 and ½, an end dragged, + in an empty stretch, Option-drag, Delete, + in the header at the playhead, double-click and right-click; a two-finger swipe scrolling without a frame change, a sideways swipe staying sideways, Option-swipe scrubbing, the Scrubs the Song setting), `gui_studio_probe.py` (how long the Tracks view takes to draw at 8 bars, 32 bars and the whole song, a frame change, swipes and wheel steps: a probe, not a test); `bl_shots.py`, `gui_shots.py` (+ on the Cameras track, right-click), `bl_feel.py`, `gui_feel.py`, `bl_phase2.py`, `gui_phase2.py` and `gui_v5_test.py` (a swipe scrolls, Option-swipe scrubs) now work with camera blocks. v16 (camera lines, the Shots view, no cycle): `bl_blocks.py` now 68 checks (every new camera on a line of its own; the camera that started last is on, the one under it coming back where its move is by then, two on the same bar: the higher line; moving onto another line or a new one, a line left empty going; box selection and removing several; lines and groups: mute, move, group, ungroup, delete; Auto Shots in a group of its own replacing only itself; the Empty Camera: no keys, the cut to it, starting where the picture is, a copy getting a camera of its own, gone with its last camera, a camera you made never touched; older files' cameras on one line; a saved cycle switched off once), `gui_blocks.py` now 40 checks in the app (the Shots view under the monitor and its previews, the Auto Shots group opening, box select, Command-click, Delete, line headers: Command-click, Command-G, drag, mute; + on the Cameras track; shots dragged from the Shots view onto a line, onto a camera and onto the Cameras track; cameras dragged onto the Cameras track and onto another line; the Empty Camera tile and Select It; a double-clicked tile; the menus; the Shots view's wheel), and `gui_v3_test.py` checks that the whole ruler moves the playhead; v55: `bl_v55.py` (the clean-up: the panels as they open, the surfaces' fold, Preset Settings on presets), `tool_v55_audit.py` (the audit: every preset put on, every control turned, the frame rendered before and after; a test frame of each), `tool_v55_quiet.py` (writes `adjust_quiet.py` from the audit), `gui_tour.py` and `gui_tour_presets.py` (the Mixxer tab and Preset Settings in pictures, for looking at); v56: `bl_v56.py` (nothing in the view that a render leaves out: the rule, the 16 presets, a file from before, the simulations), `tool_v56_ghosts.py` (every preset put on in turn: what the view shows and a render does not, by the objects' own switches), `tool_v56_viewgeo.py` (the same by what the two are given to draw: the view's depsgraph against a render's), `gui_v56_view.py` (the app's own view photographed, with the sources put back and without). |
+| `launcher/mixxer_launcher.c` | The app's executable: sets ChimeraMX's settings folder and starts Blender with `--app-template ChimeraMX`; v31: on the first run it copies the app's default preferences into that folder. |
+| `tests/` | Background tests (`bl_e2e.py`, `bl_looks.py`, `bl_v2.py`, `bl_v3.py` (new looks and environments, alpha, My Looks round trip, transport, exact tempo in 3/4, quantize, the Studio's mixer model and automation, a ProRes 4444 render), `bl_startup_path.py`) and GUI tests (`gui_drop_test.py`, `gui_render_test.py`, `gui_v2_test.py`, `gui_v3_test.py` (drives the Studio with simulated mouse and keys: 51 checks, including the plug-in, effect and SFX menus, plug-in windows, knob and EQ-band drags, Visual FX, the SFX track and playback speed), `gui_drums_check.py` (mute / solo on a one-bar drum loop, what you hear and what the visuals get: 14 checks), `gui_v3_shots.py`, `gui_perf.py` (playback speed in several setups)). Effects: `test_fx_engine.py` and `test_fx_job.py` (plain Python: every plug-in, the SFX, presets, the job), `bl_fx.py` (45 checks in Blender: mute rules, renders, Visuals Follow, SFX, Visual FX drivers, render), `bl_vfx_sweep.py` (every Visual FX on its own), `bl_vfx_showcase.py` (a before / after sheet). v5: `gui_v5_test.py` (51 checks: the folder track, instant mute / solo in the 3D view, Logic scrolling and zooming, Catch, dropping sounds, regions, the folder fader, the mixer scrolling), `bl_tracks.py` (35 checks: the folder, audio tracks and regions), `bl_v5.py` (every set builds, the bright sets render bright, VFX presets, Song Scenes), `bl_menus.py` (node groups rebuilt by a newer version keep every visualizer's settings; emptied Looks are rebuilt). v6: `gui_v5_test.py` now 60 checks (trackpad scrubbing, Shift-swipe, cycle snapping, Ctrl F12 with Blender's own render), `bl_v6.py` (15 checks: the output preset, ProRes for Transparent, a native render with audio, cycle ranges on the bar grid), `bl_ss_make.py` + `bl_ss.py` (a StemSync-style scene at 30 fps, then 27 checks: connecting keeps its curves, gains, fps and camera; sends, mute, Audio FX, Visual FX, an older file's DreamSequence camera removed and re-analysis act on it), `gui_ss_check.py` (the same scene in the app: 7 checks). v7: `bl_v7.py` (28 checks: the Logo / Spline layer with text, an SVG and a curve used in place and live, pyro on the kick with its grids, patterns and the drop, its speed, the orbit presets and the song-following orbit landing every drop head-on, the Unison roles, My Looks keeping the logo and the pyro), `bl_unison.py` (Import Stems and Import Song on the Unison files), `bl_v7_proto.py` (renders of every logo mode and pyro style), `gui_v7_test.py` (12 checks in the app: the transparent default file, the roles dialog, the logo (typed and SVG), pyro, the orbits), `gui_v7_stems.py` (Import Stems the way you'd do it: the file browser, all five Unison files selected at once, the roles dialog, Return), `gui_v7_panels.py` (screenshots of the new panels, page by page). v8: `gui_v8_mute.py` (10 checks in the app: S and M on a stem in the Studio, the Mixer, Blender's sequencer strips and channels all change the 3D waveform at once and after the background job, an MP3 song), `test_live_dsp.py` (plain Python: synthetic songs at 122–174 BPM and five real excerpts: the tempo, and that it holds (a syncopated drum & bass part doesn't turn 174 into 116), the kicks on their frame, the beat lock), `test_live_buffers.py` (the live data layout: a click in the stream sits where the visualizers look for it, to a sample; dropped frames; the loop point; the stem bands), `bl_live.py` (the helper streaming a file in real time in Blender, with a song loaded (35 checks: everything set aside and put back, another source picked while live) and in an empty file (22 checks)), `gui_v8_live.py` (12 checks in the app: the menus, playback speed, a Look and the auto orbit changed while live, the loop point, Stop, live over a song and back). v9 (tempo map): `test_tempomap.py` (plain Python, 71 checks: synthetic songs with tempo changes, a 7/8 section, a 9/8 roll and blast beats at double time; the bar tracker, the parts, snapping, half / double time, the cross-check with Beat This!, edits, MIDI files), `test_beatthis.py` (Beat This! itself on the Mac: the Apple GPU against the CPU), `bl_tempomap.py` (34 checks in Blender: the beat grid, the tempo map, Logic positions in 7/8 bars, the click accents, cycle and section snapping, go to bar, the Track panel, the LCD and the Tempo lane menus acting on the part under the playhead, the orbit landing on every 4th downbeat through a tempo change and 7/8 bars, edits, a MIDI tempo map, an older analysis unchanged), `tool_pipeline_check.py` (real songs through the whole analysis: Beat This! runs once, then comes from the cache). v10 (stem models, Split Drums): `test_stemsets.py` (plain Python, 36 checks: set ids and listings, a set assembled stem by stem with the rest of the mix, the residual level, analyses kept per set, DrumSep's cache, the analysis rules for drum pieces and their bleed floor, downloads that resume and are checked, measured speeds), `tool_models_check.py` (SW and DrumSep themselves on the Mac: strict loading, the Apple GPU against the CPU, residuals), `tool_stems_check.py` (a song excerpt through the job process: Fast, Compare Models, a set switch, per stem, Split Drums, back: 22 checks), `bl_drumsep.py` (47 checks in Blender: the new channels, the visualizer menus, Audio Reactions and Visual FX on them, the Studio's sub-tracks, M / S, the Drums fader, Visuals Follow, the Drums folder's plug-ins on each piece, Hit Detection on a piece, Split Drums off), `gui_models.py` (the picker, Compare Models, set switching, Split Drums and Cancel in the app), `probes/drumsep_*_probe.py` (how DrumSep's pieces bleed, on real songs). v11 (section cameras, beat lights, Kinetic): `test_shots.py` (plain Python, 49 checks: the library, bars per lap at many tempos, loops going round, shots starting again on the downbeat, cuts inside a shot and their Constant keys, a tempo map's 7/8 bars, mirror, distance, the floor, every light pattern), `probes/shots_sample_probe.py` (records a dozen shots: loops, cuts, timings), `bl_shots.py` (23 checks in Blender: recording in a background Blender, the keys, the markers, a turntable turning with the bars, cuts, the orthographic shot in frame, ring flash and kick & snare lights, the brightness knob, an older file's DreamSequence camera removed around shot sections, split sections, Clear All, Auto Shots, stills), `bl_kinetic.py` (15 checks: the bundled Kinetic, frame ranges, Ball Action on the kicks, a visualizer as balls, lights, beacons, strobe beacons, glow, Material FX once a bar), `gui_shots.py` (16 checks in the app: the header popover, the Studio's Camera track, its menu, the shot library, shots and lights on sections, the Inspector, Auto Shots, playback, the Kinetic tab, visualizer balls). v12 (laps you drag, Drum Cam, camera previews): `test_shots.py` now 65 checks (Drum Cam: cuts on kicks, snares, fills and crashes, the breakdown holding a shot, Change Every from 1 bar to the whole song and keyed, Busier = Faster, the shot pools), `bl_shots.py` adds older files' Bars per Lap, 1 bar a lap for a new shot, half-bar laps, Drum Cam keyed and marked, Change Every keys, Light Power following the drums, and the camera previews rendered from a copy of the scene, `gui_shots.py` adds dragging the loop handle, the filmstrip, the hover preview, Drum Cam and Light Power following a stem. v13 (how fast it feels): `test_feel.py` (plain Python, 63 checks on synthetic songs written out bar by bar: a death metal song with a quiet intro, a blast beat and a half-time breakdown at 220, a rock groove at 120, a double-time punk part at 90, doom at 60 and a drumless outro; drum & bass with ghost notes, dubstep, a 7/8 part, DrumSep's pieces, no drums; the intensity's order, range, smoothness and response, Song against Absolute, the mix onsets, loudness, overrides, neighbours (a fill, a one-bar tempo part), the feel and feel_bar channels, the fit, the camera helpers), `tool_feel_song.py` (real songs through the analysis and the feel: a table per section), `bl_feel.py` (43 checks in Blender: the channels on AUDIO_CTRL and MX_DATA_Chan, a song analysed before keeping its cameras exactly and its cache only gaining feel.json / feel.npz, Feel-based timing on for laps, Auto Shots and the orbit, an override, marks and the fit, Use / Reset / Make Default, the Absolute scale, the channels in Audio Reactions, React To, Visual FX and Kinetic, only simple drivers, a section split, settings kept through a new analysis, a new song from the analysis job, a tempo-map song with DrumSep's pieces), `gui_feel.py` (16 checks in the app: a new song with Feel-based timing on, the Feel track and its menu, Half time, marks and Not marked, the panel with its weights, the switch with Auto Shots, playback); `gui_v3_test.py` now fits every track in view (Z) before the SFX track's button. v14 (optional models, Fit Shots to the Look, DreamSequence removed): `test_bassnotes.py` (plain Python, 67 checks, 71 with the model: the own tracker on a synthetic bass line written out note by note (E1 to G2, a 16th-note run, legato, a slide, rests, saw and sine tones over noise), Basic Pitch's decoding on hand-made activations, scipy's argrelmax semantics, frame times and unwrapping, the line's overlap rules, the channels and the summary; with `MX_BP_MODEL` and ONNX Runtime the real model too), `test_looksuggest.py` (plain Python, 18 checks: windows, pooling, scores, the top 3, sections, the prompts file and its fallback), `bl_phase2.py` (48 checks in Blender: the height band on synthetic keys, the reach cap and the headroom, real shots inside a Look's band and as reviewed with Fit off, an older scene keeping its framing, a new set measured again; the facing Looks' sector, a turntable swaying in front of Waveform Wall; the optional models' registry; Suggest Look's report, Apply and stale prompts; Bass Notes through the job runner on a real stem, both ways, the channels on AUDIO_CTRL and MX_DATA_Chan, the switch, Remove, a re-bake, notes of another split not used), `bl_legacy.py` (8 checks: a file made with the DreamSequence camera cleaned when it opens: the camera, its markers, your markers back, the orbit camera), `gui_phase2.py` (21 checks in the app: Find Bass Notes in the background, the popover, the switch, the Bass strip's sends, the Bass track's menu, Remove; Suggest Look, nothing applied by itself, Apply, and Undo taking back only that; Auto Shots with Fit on inside the Look's band; playback), `tool_bass_eval.py` + `make_bass_sheets.py` (Basic Pitch against ChimeraMX's own on real songs: stats, sheets and clips with a synth playing the notes), `tool_look_survey.py` (every Look under a few shots, as reviewed and with Fit), `tool_demo_make.py` (a demo project made inside the app: drop, Suggest Look, Auto Shots, save). The DreamSequence tests are gone with it (`bl_dream.py`, `gui_dream_check.py`); `gui_v5_test.py` now has 55 checks (its Dream steps replaced by the Camera panel's), `bl_shots.py` 41 and `bl_feel.py` 43. v15 (cameras you drag, scrolling): `bl_blocks.py` (36 checks in Blender: a new song with no cameras; + at the playhead (from the bar line to its section's end, one lap a bar, the first shot that suits it, keyed on exactly its frames with its markers, the orbit camera before it, synced to the bars); ×2, ½ twice and ×2 on Auto; Shift-click going through the shots that suit it; moving (the keys go along), dropped over another camera (trimmed, cut in two, gone), Option-drag's copy, the song's ends, a beat at least, snapping; split, remove, + inside a camera; beat lights and Drum Cam under one camera, Shift-click on Drum Cam; Auto Shots on the sections' exact bars and frames, and only the empty stretch when not replacing; a section split leaving the cameras alone; an older file's section rows read into blocks, keyed on the same frames as before, once; plain keys; Clear), `gui_blocks.py` (20 checks in the app: Auto Shots, a camera dragged 2 bars (the next one trimmed, keyed there), Cmd-Z, Shift-click twice, ×2 and ½, an end dragged, + in an empty stretch, Option-drag, Delete, + in the header at the playhead, double-click and right-click; a two-finger swipe scrolling without a frame change, a sideways swipe staying sideways, Option-swipe scrubbing, the Scrubs the Song setting), `gui_studio_probe.py` (how long the Tracks view takes to draw at 8 bars, 32 bars and the whole song, a frame change, swipes and wheel steps: a probe, not a test); `bl_shots.py`, `gui_shots.py` (+ on the Cameras track, right-click), `bl_feel.py`, `gui_feel.py`, `bl_phase2.py`, `gui_phase2.py` and `gui_v5_test.py` (a swipe scrolls, Option-swipe scrubs) now work with camera blocks. v16 (camera lines, the Shots view, no cycle): `bl_blocks.py` now 68 checks (every new camera on a line of its own; the camera that started last is on, the one under it coming back where its move is by then, two on the same bar: the higher line; moving onto another line or a new one, a line left empty going; box selection and removing several; lines and groups: mute, move, group, ungroup, delete; Auto Shots in a group of its own replacing only itself; the Empty Camera: no keys, the cut to it, starting where the picture is, a copy getting a camera of its own, gone with its last camera, a camera you made never touched; older files' cameras on one line; a saved cycle switched off once), `gui_blocks.py` now 40 checks in the app (the Shots view under the monitor and its previews, the Auto Shots group opening, box select, Command-click, Delete, line headers: Command-click, Command-G, drag, mute; + on the Cameras track; shots dragged from the Shots view onto a line, onto a camera and onto the Cameras track; cameras dragged onto the Cameras track and onto another line; the Empty Camera tile and Select It; a double-clicked tile; the menus; the Shots view's wheel), and `gui_v3_test.py` checks that the whole ruler moves the playhead; v55: `bl_v55.py` (the clean-up: the panels as they open, the surfaces' fold, Preset Settings on presets), `tool_v55_audit.py` (the audit: every preset put on, every control turned, the frame rendered before and after; a test frame of each), `tool_v55_quiet.py` (writes `adjust_quiet.py` from the audit), `gui_tour.py` and `gui_tour_presets.py` (the ChimeraMX tab and Preset Settings in pictures, for looking at); v56: `bl_v56.py` (nothing in the view that a render leaves out: the rule, the 16 presets, a file from before, the simulations), `tool_v56_ghosts.py` (every preset put on in turn: what the view shows and a render does not, by the objects' own switches), `tool_v56_viewgeo.py` (the same by what the two are given to draw: the view's depsgraph against a render's), `gui_v56_view.py` (the app's own view photographed, with the sources put back and without). |
 | `~/Music/Mixxer/feel_defaults.json` | The intensity weights you made the default for new songs (**Make Default**); not there until you do. |
 | `~/Music/Mixxer/<song> <id>/` | Per song: `feel.json` (Feel-based timing, the scale, the weights, your feel overrides and marks by ear, what was measured) and `feel.npz` (the intensity, feel and feel_bar channels and the mix's onsets), `stems/` (one folder per model it was split with, `stems_<set>.json` listing each set, `custom_<hash>/` for a set assembled stem by stem, `drumsep_<hash>/` for DrumSep's pieces of a drums stem), `analyses/` (the last 8 finished analyses, one per stem set and settings, so switching back is instant), `analysis.json` (with the beat grid, bar lines, tempo map and Beat This!'s cross-check), `arrays.npz` (with Beat This!'s activations for the mix and the drums stem, so a re-analysis doesn't run it again), `log.txt`, `fx/` (the Audio FX and SFX renders, the processed channels for the visuals; old ones are pruned) and `_camstrip/` (the camera tracks' previews: one image and its index; the last one stays): a cache, safe to delete. |
 | `~/Music/Mixxer/_shots/<kit version>/` | Machine Shots recorded for a subject shape (`<code>__<box>.json`, a few hundred kB each) and the recording jobs' logs: a cache, safe to delete. |
 | `~/Music/Mixxer/Presets/` | My Looks (`.json`). |
-| `~/Library/Application Support/Mixxer/` | `runtime/` (`site/`: PyTorch + Demucs; `site_beats/`: Beat This! and its small dependencies; `torch_home/`: model weights, Beat This!'s `beat_this-final0.ckpt` included; `models/`: BS-RoFormer SW's and DrumSep's checkpoints, downloaded when first used, and `speeds.json`, the split times measured on this Mac) and `blender/` (Mixxer's own preferences, scripts and extensions: your Blender's are never read or written), `favourite_shots.json` (your starred shots: one list for every song; not there until you change the seven to start with) and `tempo_check/` (the Tempo Check's last report: `tempo_check.json`, `tempo_check.csv`). |
-| `Set up this Mac.command`, `Open Mixxer for Claude.command`, `.mcp.json` | 28 November 2026: the set-up step for a Mac the folder was copied to; Mixxer opened with its door for an agent; the `mixxer` MCP server offered to Claude Code started in this folder. |
-| `agent/` | 28 November 2026, not part of the app: `mixxer_kit.py` (the agent's toolbox inside Mixxer), `render_song.py` (long renders in chunks), `setup_this_mac.py` (the songs and settings on another Mac), `mcp/` (`mixxer_mcp.py` wakes Blender's MCP add-on inside Mixxer for one session, `mixxer-mcp-server.sh` is what a client registers, `mcp_check.py` tests the road, `blender_mcp_addon-1.0.3.zip` and `server/` are Blender Lab's add-on and server, unchanged), `tests/` (`kit_test.py`, `mcp_e2e.py`, `setup_test.py`). |
+| `~/Library/Application Support/Mixxer/` | `runtime/` (`site/`: PyTorch + Demucs; `site_beats/`: Beat This! and its small dependencies; `torch_home/`: model weights, Beat This!'s `beat_this-final0.ckpt` included; `models/`: BS-RoFormer SW's and DrumSep's checkpoints, downloaded when first used, and `speeds.json`, the split times measured on this Mac) and `blender/` (ChimeraMX's own preferences, scripts and extensions: your Blender's are never read or written), `favourite_shots.json` (your starred shots: one list for every song; not there until you change the seven to start with) and `tempo_check/` (the Tempo Check's last report: `tempo_check.json`, `tempo_check.csv`). |
+| `Set up this Mac.command`, `Open Mixxer for Claude.command`, `.mcp.json` | 28 November 2026: the set-up step for a Mac the folder was copied to; ChimeraMX opened with its door for an agent; the `mixxer` MCP server offered to Claude Code started in this folder. |
+| `agent/` | 28 November 2026, not part of the app: `mixxer_kit.py` (the agent's toolbox inside ChimeraMX), `render_song.py` (long renders in chunks), `setup_this_mac.py` (the songs and settings on another Mac), `mcp/` (`mixxer_mcp.py` wakes Blender's MCP add-on inside ChimeraMX for one session, `mixxer-mcp-server.sh` is what a client registers, `mcp_check.py` tests the road, `blender_mcp_addon-1.0.3.zip` and `server/` are Blender Lab's add-on and server, unchanged), `tests/` (`kit_test.py`, `mcp_e2e.py`, `setup_test.py`). |
 | `Songs/` (in the package) | Your song library as it travelled: `library/` (the folders of `~/Music/Mixxer`), `sources/` (the audio they were made from), `songs.json` (which audio belongs to which folder, and whether a folder's name still matched its audio). |
 
 ## Rebuilding after changes
@@ -4977,7 +4980,7 @@ panel) connects it:
 ```
 # from this folder. make_startup opens a Blender window for a few seconds (no -b): the Studio's editors can only
 # be built on screen.
-"/Applications/Blender.app/Contents/MacOS/Blender" --factory-startup --python build/make_startup.py -- src app_template/Mixxer/startup.blend
+"/Applications/Blender.app/Contents/MacOS/Blender" --factory-startup --python build/make_startup.py -- src app_template/ChimeraMX/startup.blend
 python3 build/build_app.py
 ```
 
@@ -4985,7 +4988,7 @@ To bring the template's startup.blend up to date without building it again (v18:
 the Shots view; a copy of the file as it was goes into the backup folder first; also no -b):
 
 ```
-"/Applications/Blender.app/Contents/MacOS/Blender" --factory-startup --python build/patch_startup.py -- src app_template/Mixxer/startup.blend _work/startup_backups
+"/Applications/Blender.app/Contents/MacOS/Blender" --factory-startup --python build/patch_startup.py -- src app_template/ChimeraMX/startup.blend _work/startup_backups
 ```
 
 The Sim Lab effects' paths (only after changing an attractor or the pendulums; about 30 s, numpy):
@@ -5009,13 +5012,13 @@ another) with its Python compiled ahead, and the default preferences.
 
 ## Notes
 
-- The 28 November package's tests (no app code changed; all on a MacBook Pro, its own Mixxer settings never
+- The 28 November package's tests (no app code changed; all on a MacBook Pro, its own ChimeraMX settings never
   used). **From a copy of the packed folder on a volume of its own** (a disk image on an external SSD), with home folders
   that had nothing in them, the way another Mac has it: `Set up this Mac.command` put the 11 song folders, 17 audio
   files, the My Look and the settings file in place and found nothing to do the second time; dropped into the
-  package's own Mixxer.app, wo1fs EP Test 2 (37,137 frames), Ruin, Parasitic Autopsy, RiddimIsSoFuckingEasy and All
+  package's own ChimeraMX.app, wo1fs EP Test 2 (37,137 frames), Ruin, Parasitic Autopsy, RiddimIsSoFuckingEasy and All
   Is Fair opened from the analysis that travelled in 0.5 to 1.0 s each ("Using the cached analysis", every sound
-  strip found), Wraith, Car Bomb and Unison were analysed again in 6.2, 9.2 and 9.1 s; `Open Mixxer for
+  strip found), Wraith, Car Bomb and Unison were analysed again in 6.2, 9.2 and 9.1 s; `Open ChimeraMX for
   Claude.command` opened the package's app with its door, and `agent/tests/mcp_e2e.py` went through the package's
   own server into it, 16 of 16 with the window (a song opened, Lattice Isolines put on, Preset Settings read, a
   colour changed, a frame rendered with the output settings back as they were, an error reported, a long render
@@ -5029,7 +5032,7 @@ another) with its Python compiled ahead, and the default preferences.
   installed into a home elsewhere and into a home inside the old one: no path translated twice); the MCP road
   without a window 13 of 13; `agent/render_song.py`: 48 frames in two chunks against one process, pixel for pixel
   the same (worst difference 0.0, where neighbouring frames differ by 0.146); three frames removed and one cut in
-  half, exactly those four rendered again; the background Mixxer killed at frame 31, tried again, finished; the
+  half, exactly those four rendered again; the background ChimeraMX killed at frame 31, tried again, finished; the
   video's frames in step with the PNGs (frame k nearest PNG k, never k-1 or k+1) and its sound in step with its
   picture (a test song clicking every half second: every click within 0.0 ms of where the frame count puts it, at
   960 x 540 and at 1920 x 1080); a Transparent project as ProRes 4444 with alpha (alpha 0.0 to 1.0 in the video)
@@ -5049,7 +5052,7 @@ another) with its Python compiled ahead, and the default preferences.
   starts, Glow and Reset, every customizer's settings real inputs); every new and changed preset building on the song
   with no NaN and every driver simple). `bl_v31.py` follows v32 (HUD Fly-Through skipped, the groups at their v31
   versions or later, the gallery's filter by kind, Ring Corners' corners found on the beat); `gui_v31.py` too (the
-  kind filter and a kind's chip). `tests/gui_v32.py` (new, in Mixxer Test: Preset Settings drawn under the Presets for
+  kind filter and a kind's chip). `tests/gui_v32.py` (new, in ChimeraMX Test: Preset Settings drawn under the Presets for
   Lattice Isolines with no error, its 11 colours gathered, Hue turning every one of them, Reset; no accent swatches
   under the Looks; the section cameras' settings with Fly-Through Inside for a tunnel and without it for Data Wisp).
   `bl_menus.py` and `bl_styles.py` take in v32's kinds and Looks; `tool_v27_previews.py` can put section cameras on a
@@ -5060,7 +5063,7 @@ another) with its Python compiled ahead, and the default preferences.
   bl_live 22 and 35, bl_v3, bl_v5, bl_v7, bl_styles, bl_kinetic 15, bl_ss, bl_drumsep, bl_simfx 75); the thumbnails of
   the 31 new and changed presets and the 5 new Looks (1.4 to 3.2 s each), the previews of the 31 (posters and clips)
   and five clips with section cameras (BPM Cameras on the Isoline Tunnel inside and as before, on Wavy Tiles; Drum Cam
-  on Ring Corners and HUD Tunnel Open); in Mixxer Test `gui_v26.py` 101/101 (all 96 presets from their buttons,
+  on Ring Corners and HUD Tunnel Open); in ChimeraMX Test `gui_v26.py` 101/101 (all 96 presets from their buttons,
   about 24 frames a second), `gui_vizfx.py` 31/31, `gui_v31.py` 12/12, `gui_v32.py` 6/6. Each v32 preset costs 3 to 26
   ms a frame on the Mac (Fibre HUD the most) and builds in 0.01 to 0.6 s.
 - v31's tests: `tests/bl_v31.py` (Blender, 62 checks on the Skrillex song: the new Wavy Tiles group and the eight
@@ -5074,7 +5077,7 @@ another) with its Python compiled ahead, and the default preferences.
   `tests/bl_cleanroom.py` (new: the built app with an empty home folder, as on a Mac that has nothing - the default
   preferences copied in, the GPU picked up, a song imported, split on the GPU and its beats tracked with Beat This!
   from inside the app, every preset and Look built and a few rendered, the gallery's thumbnails inside the app,
-  nothing read from outside the app or written into it). `tests/gui_v31.py` (new, in Mixxer Test: the galleries in
+  nothing read from outside the app or written into it). `tests/gui_v31.py` (new, in ChimeraMX Test: the galleries in
   the Properties editor - their strips cut into icons as they show, playing, the artist filter, the search, Large and
   List - and the Studio library's Presets and Looks: tiles playing as GPU textures, an artist's chip, a click
   building one, Command-Z taking it back with the song still in, a Look put on).
@@ -5085,9 +5088,9 @@ another) with its Python compiled ahead, and the default preferences.
   `bl_v26.py` 181/181, the v25 regression (bl_vizfx 92, bl_menus, bl_live 22 and 35, bl_v3, bl_v5, bl_v7,
   bl_styles - its Looks panel check now in List and as the gallery - bl_kinetic 15, bl_ss, bl_drumsep, bl_simfx 75),
   the thumbnails (73 presets and 76 Looks, about 2.5 s each), the previews of the 17 new and changed presets
-  (built in 0.01 to 1.7 s, 0.11 to 0.19 s a half-size frame); in Mixxer Test `gui_v26.py` 78/78 (all 73 presets
+  (built in 0.01 to 1.7 s, 0.11 to 0.19 s a half-size frame); in ChimeraMX Test `gui_v26.py` 78/78 (all 73 presets
   from their buttons in 0.0 to 2.8 s, 23.6 to 24.2 frames a second, Command-Z), `gui_vizfx.py` 31/31 and
-  `gui_v31.py` 12/12; and `bl_cleanroom.py` on the built Mixxer.app 27/27 (the song split on the GPU in 2.6 s, every
+  `gui_v31.py` 12/12; and `bl_cleanroom.py` on the built ChimeraMX.app 27/27 (the song split on the GPU in 2.6 s, every
   preset and Look built, all in 35 s).
 - v30's tests: `tests/bl_v30.py` (Blender, 86 checks on the Skrillex song: the three new groups and the seven the
   notes changed build with every link valid and every menu's choices, each at its version; the registries: the
@@ -5111,7 +5114,7 @@ another) with its Python compiled ahead, and the default preferences.
   `bl_menus.py` (geometry compared) passed. Then on the Mac: `bl_v30.py` 86/86, `bl_v29.py` 149/149, `bl_v28.py`
   143/143, `bl_v27.py` 234/234, `bl_v26.py` 174/174, the v25 regression (bl_vizfx 92, bl_menus, bl_live 22 and 35,
   bl_v3, bl_v5, bl_v7, bl_styles, bl_kinetic 15, bl_ss, bl_drumsep, bl_simfx 75), the previews of the 24 presets
-  (built in 0.0 to 2.6 s, 0.08 to 0.21 s a half-size frame); in Mixxer Test `gui_v26.py` 71/71 (all 66 presets from
+  (built in 0.0 to 2.6 s, 0.08 to 0.21 s a half-size frame); in ChimeraMX Test `gui_v26.py` 71/71 (all 66 presets from
   their buttons in 0.0 to 2.7 s, 23.6 to 24.1 frames a second, Command-Z) and `gui_vizfx.py` 31/31.
 - v29's tests: `tests/bl_v29.py` (Blender, 149 checks on the Skrillex song: the nine new groups, the Glitch Panels v2,
   the Circuit v2 and the Warp Tunnel build with every link valid and every menu's choices, each with its version; an
@@ -5134,7 +5137,7 @@ another) with its Python compiled ahead, and the default preferences.
   without a GPU can't hold every group, 3.1 million points, in 8 GB). Then on the Mac: `bl_v29.py` 149/149,
   `bl_v28.py` 121/121, `bl_v27.py` 212/212, `bl_v26.py` 152/152, the v25 regression (bl_vizfx 92, bl_menus, bl_live 22
   and 35, bl_v3, bl_v5, bl_v7, bl_styles, bl_kinetic 15, bl_ss, bl_drumsep, bl_simfx 75), the previews of the 14
-  presets; in Mixxer Test `gui_v26.py` 49/49 (all 44 presets from their buttons in 0.0 to 2.5 s, 23.6 to 24.1 frames
+  presets; in ChimeraMX Test `gui_v26.py` 49/49 (all 44 presets from their buttons in 0.0 to 2.5 s, 23.6 to 24.1 frames
   a second, Command-Z) and `gui_vizfx.py` 31/31.
 - v28's tests: `tests/bl_v28.py` (Blender, 109 checks on the Skrillex song: the nine new groups and the Cable Throat's
   second version build with every link valid and every menu's choices, each registered with a version; the registries:
@@ -5189,8 +5192,8 @@ another) with its Python compiled ahead, and the default preferences.
   the surfaces swapping in keeping the glow, My Looks keeping a Halftone's knobs; the Visual FX building in the
   compositor; every preset: what it names exists, it builds its set, Look, accent, effects and chain with valid
   drivers, a chain it brought going with the next preset while one you picked stays, its grade and kick flash not
-  leaking into the next, My Looks keeping it; the Presets panel, the Mixxer menu and the Library tab listing them; the
-  new logo and icon; a render of every preset). `tests/gui_v26.py` (25 checks in Mixxer Test: the welcome screen's new logo;
+  leaking into the next, My Looks keeping it; the Presets panel, the ChimeraMX menu and the Library tab listing them; the
+  new logo and icon; a render of every preset). `tests/gui_v26.py` (25 checks in ChimeraMX Test: the welcome screen's new logo;
   every preset from its button, playing in the viewport at 23 to 24 frames a second here, a screenshot of each;
   Command-Z puts the one before back); `gui_vizfx.py` now adds v26's four effects from their buttons too (31 checks).
   `tests/tool_v26_previews.py` (the review clips and posters: every preset, or Looks on their own, over the first
@@ -5276,7 +5279,7 @@ another) with its Python compiled ahead, and the default preferences.
   nearest frame at 87, 128, 140, 155 and 174 BPM, on a tempo map, a 95 to 185 BPM ramp and at 30 fps, a beat on a
   frame, a quarter past, halfway and three quarters past, each cut clean). `tests/bl_bpmtempo.py` (Blender, 71 checks:
   four BPM cameras on a song of 16 bars at 120 then 16 at 150, one across the change, and a music Machine Shot, through
-  Mixxer's own Track panel operator and the analysis after it: x2 and /2 on the whole song's tempo map (exactly 240 and
+  ChimeraMX's own Track panel operator and the analysis after it: x2 and /2 on the whole song's tempo map (exactly 240 and
   300, then the very beats it had), a typed tempo for the second part, Bar 1 here, x2 on the first part, a typed steady
   130, x2 (exactly 260), /2 (130, the same beats), /2 again (65), x2, Follow and x2 there, and Reset. Each time every
   BPM camera keeps its bars, starts on its first bar line's frame, is built from the beats now, its keyed cuts are its
@@ -5331,7 +5334,7 @@ another) with its Python compiled ahead, and the default preferences.
   play with them, as before.)
 - v20 also fixes two things in the camera tracks' previews: after Command-Z they could show magenta (a missing
   picture) until the next change; they are loaded again. And a preview job paused while the song played was left
-  stopped when Mixxer quit (a Blender in the background that never ended): it now stops with Mixxer.
+  stopped when ChimeraMX quit (a Blender in the background that never ended): it now stops with ChimeraMX.
 - v19's tests: `tests/test_lights.py` (plain Python, 37 checks: the drum presets and the library's groups; the clock
   (a hit on the frame at or before its sound, never late, where rounding would make about half of them late); a stem
   the song lacks falling back to the grid, a 7/8 bar too; the toms' fill order; phrases from the vocals' gate; the
@@ -5358,7 +5361,7 @@ another) with its Python compiled ahead, and the default preferences.
   2 GB shadow pool with light blocks (yours left as you set it, the old one back when they go)),
   `tests/bl_lights_render.py` (EEVEE renders: with motion blur the lights' share of the picture brightest on the hit's
   own frame; 4 s of the Metal kit at 240 through the flash meter: pass; a busy stretch, 21 lights lit, at 1920 × 1080
-  the same picture in Blender's usual 512 MB shadow pool as in Mixxer's 2 GB)
+  the same picture in Blender's usual 512 MB shadow pool as in ChimeraMX's 2 GB)
   and `tests/gui_lighttrack.py` (the app, 44 checks: the library's three sections, Cameras as before, BPM Cameras
   empty, Lights with its groups and New lights, presets dragged onto the Lights track (8 bars, new lines in their
   own colours, keyed a moment later), Shift-drop, a double-click, click, drag, an end, Delete, Command-Z (the lights
@@ -5367,9 +5370,9 @@ another) with its Python compiled ahead, and the default preferences.
   group's header dragged, a box over empty space, the + following the mouse, S / M / L, the group's menu, a preset
   dropped into the group; no shadows while playing, F12 while playing stopping it first so the render has
   them, a shot dragged onto the camera tracks as before). They run in a separate test build
-  (`build/build_app.py --test`), so Mixxer.app is only rebuilt once they pass. `tests/gui_perf.py` adds three phases
-  (the Studio with and without light blocks round the drop, and the Mixxer workspace with them). Measured with the
-  drum kit, Kick & Snare and Phrase Flash at once round the drop (10-30 lights lit): the Mixxer workspace's big view
+  (`build/build_app.py --test`), so ChimeraMX.app is only rebuilt once they pass. `tests/gui_perf.py` adds three phases
+  (the Studio with and without light blocks round the drop, and the ChimeraMX workspace with them). Measured with the
+  drum kit, Kick & Snare and Phrase Flash at once round the drop (10-30 lights lit): the ChimeraMX workspace's big view
   went from 10.9 frames a second (every light evaluated, 1 mm shadows, shadows while playing) to 23.7 of 24, the same
   as without lights, and so did the Studio, with the viewport compositor on (Visual FX) and off. With shadows while
   playing, the compositor on and 10 cm shadows it was about 20 in the Studio and 17 in the big view: the visualizers
@@ -5386,8 +5389,8 @@ another) with its Python compiled ahead, and the default preferences.
   appended Studio, and `gui_shots.py` compares Auto Shots' starts with the sections' within a thousandth of a bar
   (a camera's bars are kept in single precision, so rounding both to a thousandth can disagree near a half
   thousandth; the old comparison failed once in the v18 regression and passed on the reruns).
-- When Mixxer.app is rebuilt while it is open, the running Mixxer keeps the build it started with (Python has already
-  loaded it). The Mixxer panel and the Shots view's foot now say so (`Mixxer was updated: quit and open it again`),
+- When ChimeraMX.app is rebuilt while it is open, the running ChimeraMX keeps the build it started with (Python has already
+  loaded it). The ChimeraMX panel and the Shots view's foot now say so (`ChimeraMX was updated: quit and open it again`),
   from the newest source file's time on disk against the one it started with, looked at every 15 s.
 - v17's tests: `tests/test_projecttempo.py` and `tests/test_favshots.py` (plain Python: synthetic songs with a tempo
   change, Beat This!'s runs 3:2 apart, a blast beat; the timing table above and the section-to-shot rules; the Tempo
@@ -5399,7 +5402,7 @@ another) with its Python compiled ahead, and the default preferences.
   Check, the star and the Favourites tab, Auto Shots, a shot dragged in). The favourites they use come from
   `MX_FAV_FILE` and the Tempo Check's report goes to `MX_TEMPOCHECK_DIR`, so no test touches yours.
 - A third tempo opinion was considered and not installed: Essentia's TempoCNN (Essentia is AGPL-3.0 and its
-  TempoCNN models are for non-commercial use, CC BY-NC-SA 4.0). Mixxer's own tracker is the referee between Beat
+  TempoCNN models are for non-commercial use, CC BY-NC-SA 4.0). ChimeraMX's own tracker is the referee between Beat
   This!'s two runs instead.
 - Cuts that fall exactly on a frame (a beat on a frame: a steady 90 or 120 BPM song at 24 fps) now cut on that frame;
   a millionth of a frame of rounding in the song's clock left them to the next frame before.
@@ -5414,54 +5417,54 @@ another) with its Python compiled ahead, and the default preferences.
   or renders, and only starts while the Studio shows the camera tracks. A Drum Cam cut is a keyframe like any other:
   nothing runs at render time.
 - Section cameras: the Machine Shots are recorded, never built in your file. A background Blender (`-b
-  --factory-startup`, with Mixxer's own `BLENDER_USER_*` folders, so your Blender's settings and extensions are never
+  --factory-startup`, with ChimeraMX's own `BLENDER_USER_*` folders, so your Blender's settings and extensions are never
   touched) builds each shot with the bundled kit and records its camera; the recordings are re-timed and keyed into
-  `CAM_MX_Shot`. The kit is a copy (Machine Shot Lab, kit 2026-10-15.1): Mixxer never reads or writes the lab's own
-  folders. A shot that fails to record is shown in the panel and not tried again until Mixxer restarts.
+  `CAM_MX_Shot`. The kit is a copy (Machine Shot Lab, kit 2026-10-15.1): ChimeraMX never reads or writes the lab's own
+  folders. A shot that fails to record is shown in the panel and not tried again until ChimeraMX restarts.
 - The beat lights' energies scale with the subject (a 16 m stage gets panels of about 1.5 kW at full) and stay out of
   the fog (volume 12 %) and mostly out of a wet floor's reflections (specular 50 %): **Light Power** is the knob.
 - Kinetic is a copy of the add-on (v1.6.0) with four changes for songs: its frame-range
-  writes go through `core.set_frames` (a song keeps its range), the beacon's haze is skipped in a song (Mixxer's fog
+  writes go through `core.set_frames` (a song keeps its range), the beacon's haze is skipped in a song (ChimeraMX's fog
   shows the beams; Kinetic's haze would also set every other light's volume to 0), and its Preview panel is hidden in
-  a song. If a Kinetic add-on of its own is ever enabled in Mixxer, Mixxer leaves it in charge of the panel.
+  a song. If a Kinetic add-on of its own is ever enabled in ChimeraMX, ChimeraMX leaves it in charge of the panel.
 
 - Demucs stays the default splitter. **BS-RoFormer SW** is an opt-in download only: no license is stated for it
   anywhere (it circulates on Hugging Face and in python-audio-separator's model list without one, and nobody says
-  who trained it), and it is most likely the model inside Logic Pro 11.2's Stem Splitter. Mixxer never bundles it;
+  who trained it), and it is most likely the model inside Logic Pro 11.2's Stem Splitter. ChimeraMX never bundles it;
   picking it is your choice, for your own videos, at your own risk. Logic's stem exports still drop straight in
   (Import Stems).
 - Blender 5.2 doesn't re-evaluate a geometry-nodes modifier when its inputs are written through
-  `modifier.properties.inputs`. Mixxer tags the object itself (`layers.set_input`, `watch.py`); scripts that write
+  `modifier.properties.inputs`. ChimeraMX tags the object itself (`layers.set_input`, `watch.py`); scripts that write
   layer inputs directly should call `obj.update_tag()` afterwards.
-- The music-note tab: Blender's Python API can't add a tab to the Properties editor, so Mixxer redraws the editor's
+- The music-note tab: Blender's Python API can't add a tab to the Properties editor, so ChimeraMX redraws the editor's
   tab column (its `PROPERTIES_PT_navigation_bar` panel is Python) with the music note first. The tab is the editor's
-  Scene tab; Blender's own scene panels (units, gravity, keying sets ...) are hidden while Mixxer runs. A source
-  build of Blender would be needed for a truly separate tab; this way Mixxer stays a stock Blender 5.2.2.
-- Blender saves 3D views in Solid shading; Mixxer switches its views (and the Studio monitor) back to the rendered
+  Scene tab; Blender's own scene panels (units, gravity, keying sets ...) are hidden while ChimeraMX runs. A source
+  build of Blender would be needed for a truly separate tab; this way ChimeraMX stays a stock Blender 5.2.2.
+- Blender saves 3D views in Solid shading; ChimeraMX switches its views (and the Studio monitor) back to the rendered
   camera view when they first show.
 - The background FX job decodes MP3 / M4A songs with macOS's own `afconvert` into a scratch folder inside the song's
   `fx/` folder (v8: that folder wasn't created first, so Audio FX and Visuals Follow failed on MP3 songs).
 - Re-detected channels are written into the song's analysis cache (`analysis.json`, `arrays.npz`), so they stay tuned
   the next time the song is dropped. Delete the song's folder in `~/Music/Mixxer` to start over.
 - The window title still says "Blender": only a source build of Blender changes that. The Dock, the menu bar, the
-  icon, the splash and the settings are Mixxer's.
+  icon, the splash and the settings are ChimeraMX's.
 - To reinstall the stem splitter, delete `~/Library/Application Support/Mixxer/runtime` and click **Install** in the
-  Mixxer panel.
-- Mixxer's settings folder: Blender only uses a `BLENDER_USER_*` folder that already exists and otherwise falls back
+  ChimeraMX panel.
+- ChimeraMX's settings folder: Blender only uses a `BLENDER_USER_*` folder that already exists and otherwise falls back
   to your own Blender's. The launcher creates `~/Library/Application Support/Mixxer/blender/{config,scripts,datafiles,
   extensions}` and points every variable at them before starting, and refuses to start if it can't; `make_userprefs.py`
-  refuses to save anywhere else. (Builds before this fix wrote Mixxer's preferences into Blender 5.2's own config
+  refuses to save anywhere else. (Builds before this fix wrote ChimeraMX's preferences into Blender 5.2's own config
   folder.)
 - The Studio's views are drawn with the `gpu` module and take their clicks from keymap items in the `View2D` keymap
   (the first one a node editor checks), each polling for an Audio Scope, so other node editors are untouched.
-- Visual FX drivers read properties Mixxer creates as you add effects. Blender evaluates a driver on the evaluated
-  copy of its targets and switches a driver off for good the first time it fails, so Mixxer tags the targets when
+- Visual FX drivers read properties ChimeraMX creates as you add effects. Blender evaluates a driver on the evaluated
+  copy of its targets and switches a driver off for good the first time it fails, so ChimeraMX tags the targets when
   it makes a driver and switches its Visual FX drivers back on after changes (`viz/scene.py drive`,
   `vfx.revalidate`). Scripts that add custom properties for drivers should call `obj.update_tag()` too.
 - Studio menus opened by a click (empty plug-in slots, + Add SFX ...) open when the mouse button comes up: opened on
   the press, Blender would take the release as a pick of the menu item under the mouse.
 - Blender 5.2 resets every input of a geometry-nodes modifier to zero when its node group is swapped for a rebuilt
-  one, and a rebuilt menu gives its items new identifiers. When a newer Mixxer rebuilds its visualizer groups (in an
+  one, and a rebuilt menu gives its items new identifiers. When a newer ChimeraMX rebuilds its visualizer groups (in an
   older file, or its own startup scene) it carries each visualizer's inputs over by name (`viz/groups.py`), and a file
   whose visualizers an earlier build had emptied gets its Look rebuilt when it opens (`layers.repair_broken`).
   (The first v5 build hit this: its startup scene's Ribbons went blank after an import.)
@@ -5475,21 +5478,21 @@ another) with its Python compiled ahead, and the default preferences.
   Size** looks finer and costs more; a few layers at the defaults play in real time.
 - Live mode reads the Mac's sound with Core Audio's process taps (macOS 14.2+) in a separate helper, so the audio
   thread never waits for Python and a crash of either side can't take the other down; the helper quits by itself when
-  Mixxer goes away (its stdin closes). macOS's permission prompt names Mixxer because Mixxer started the helper.
+  ChimeraMX goes away (its stdin closes). macOS's permission prompt names ChimeraMX because ChimeraMX started the helper.
 - Live data: the data meshes hold 16 s of history with "now" at a fixed index (frame 384 at 24 fps; the waveform at
   8 kHz, sample 128 000), and each visualizer's Start Frame is set to the playhead minus 384 on every frame, so the
   same geometry nodes that read a baked song read the stream. Blender's playback runs with frame dropping, so the
   timeline keeps real time, and a frame-change handler writes what arrived since the last frame (about 3 ms).
-- Beat This! (CPJKU, MIT; the `final0` checkpoint, 80 MB) is installed into Mixxer's own runtime by the same
+- Beat This! (CPJKU, MIT; the `final0` checkpoint, 80 MB) is installed into ChimeraMX's own runtime by the same
   Install flow as Demucs (`runtime/site_beats`, its checkpoint in `runtime/torch_home`): the **Install** button in
-  the Mixxer panel gets both, about 430 MB, when neither is there. It runs on the Apple GPU
+  the ChimeraMX panel gets both, about 430 MB, when neither is there. It runs on the Apple GPU
   (MPS), which gives exactly the same beats as the CPU and is about 3× faster: about 0.6 s for a 4-minute song. A
   Core ML or MLX port wouldn't be worth it at that speed. MP3 / M4A songs are decoded with macOS's `afconvert` first.
-  It runs on the mix and on the drums stem; the result that agrees better with Mixxer's own grid is used (a tie goes
+  It runs on the mix and on the drums stem; the result that agrees better with ChimeraMX's own grid is used (a tie goes
   to the drums stem) and the Track panel says which. Its raw activations are kept in `arrays.npz`, so a re-analysis
   (a tempo edit, Bar 1 here, a MIDI map) never runs it again.
-- How Beat This! and Mixxer's own grid are combined: on a steady song whose tempo Beat This! confirms (in some
-  octave), Mixxer's steady grid stays (its phase is exact through the whole song) and only the bar lines are
+- How Beat This! and ChimeraMX's own grid are combined: on a steady song whose tempo Beat This! confirms (in some
+  octave), ChimeraMX's steady grid stays (its phase is exact through the whole song) and only the bar lines are
   checked; a song whose tempo moves takes Beat This!'s beats (they follow tempo changes and odd meters closely) and
   its bar lines, worked out by a bar tracker that allows meter changes (2 to 9 beats a bar). Your tempo, Bar 1 here,
   Tap and a MIDI tempo map always win.
@@ -5514,10 +5517,10 @@ another) with its Python compiled ahead, and the default preferences.
   - MDX23C DrumSep by aufr33 & jarredou (`MDX23C-DrumSep-aufr33-jarredou.ckpt`, 438 MB): no license from its authors;
     the mirrors label it MIT, another copy CC BY-NC-SA 4.0. Fine for personal, non-commercial use.
   - Beat This! (CPJKU): MIT.
-  - Mixxer's own code for the RoFormer and MDX23C networks (`sep/nets.py`) follows the MIT-licensed reference
+  - ChimeraMX's own code for the RoFormer and MDX23C networks (`sep/nets.py`) follows the MIT-licensed reference
     implementations (lucidrains' BS-RoFormer, ZFTurbo's Music Source Separation Training, python-audio-separator).
     The checkpoints are loaded strictly: every weight must match, or the split stops with an error.
-- How the new models run: PyTorch on the Apple GPU (MPS), in Mixxer's own runtime, the same PyTorch Demucs and Beat
+- How the new models run: PyTorch on the Apple GPU (MPS), in ChimeraMX's own runtime, the same PyTorch Demucs and Beat
   This! use, so they needed no new packages, only their weights. The Apple GPU gives the same stems as the CPU (to
   about 1e-6) and is about 1.6× faster. The other routes, as of October 2026: python-audio-separator (MIT) runs
   RoFormers on PyTorch MPS too (its Core ML path is only for older ONNX models) but needs the ffmpeg program, a

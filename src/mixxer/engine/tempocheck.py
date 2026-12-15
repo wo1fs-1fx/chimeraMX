@@ -196,7 +196,7 @@ def verdict(row):
     if row.get('yours'):
         return 'yours', 'your tempo stands'
     names = (('bt_mix', 'Beat This! on the mix'), ('bt_drums', 'Beat This! on the drums'),
-             ('own', "Mixxer's own tracker"))
+             ('own', "ChimeraMX's own tracker"))
     have = [(k, lab) for k, lab in names if row.get(k + '_agree') is not None]
     if not have:
         return 'n/a', 'no beats to compare (analysed before Beat This! was installed?)'
@@ -221,7 +221,7 @@ def verdict(row):
                 why_check.append('the file name says %g' % hint)
     if row.get('unsure'):
         secs = sum(float(sp['t1']) - float(sp['t0']) for sp in row.get('unsure_spans') or [])
-        why_check.insert(0, "Beat This!'s runs disagree for %d s that Mixxer's own tracker couldn't settle"
+        why_check.insert(0, "Beat This!'s runs disagree for %d s that ChimeraMX's own tracker couldn't settle"
                          % round(secs))
     if why_check:
         return 'check', '; '.join(why_check + why_oct)

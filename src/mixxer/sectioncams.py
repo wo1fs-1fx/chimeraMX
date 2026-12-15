@@ -80,7 +80,7 @@ BARS_ITEMS = [('AUTO', 'Auto', 'As many bars as keep the shot nearest the speed 
               ('2', '2 Bars', 'One lap every 2 bars'), ('4', '4 Bars', 'One lap every 4 bars'),
               ('8', '8 Bars', 'One lap every 8 bars'), ('16', '16 Bars', 'One lap every 16 bars'),
               ('32', '32 Bars', 'One lap every 32 bars')]
-FRONT_ITEMS = [('AUTO', 'Auto', 'Visualizers: the side Mixxer\'s orbit camera looks from. An object: its -Y side '
+FRONT_ITEMS = [('AUTO', 'Auto', 'Visualizers: the side ChimeraMX\'s orbit camera looks from. An object: its -Y side '
                                 '(the front in Blender\'s Front view)'),
                ('NY', '-Y', 'The subject faces -Y'), ('PY', '+Y', 'The subject faces +Y'),
                ('PX', '+X', 'The subject faces +X'), ('NX', '-X', 'The subject faces -X')]
@@ -170,7 +170,7 @@ class MixxerShotSection(bpy.types.PropertyGroup):
     start: FloatProperty(name='Start', description='Where the section starts (s)')
     label: StringProperty(name='Section')
     shot: StringProperty(name='Shot', default='', update=_upd,
-                         description='The Machine Shot for this section (empty: Mixxer\'s own camera)')
+                         description='The Machine Shot for this section (empty: ChimeraMX\'s own camera)')
     bars: EnumProperty(name='Bars per Lap (old)', items=BARS_ITEMS, default='AUTO', options={'HIDDEN'},
                        description='Files from before draggable laps: read once into Auto / Bars per Lap')
     lap_auto: BoolProperty(name='Auto', default=True, update=_upd,
@@ -231,16 +231,16 @@ class MixxerCamGroup(bpy.types.PropertyGroup):
 
 
 class MixxerShotBlock(bpy.types.PropertyGroup):
-    """A camera on the Studio's Camera track: a Machine Shot (or Drum Cam, or Mixxer's own camera with beat lights)
+    """A camera on the Studio's Camera track: a Machine Shot (or Drum Cam, or ChimeraMX's own camera with beat lights)
     from bar line b0 to bar line b1, free of the arrangement (moving or splitting a section doesn't move it). Where
-    there is no block the song has Mixxer's orbit camera."""
+    there is no block the song has ChimeraMX's orbit camera."""
     uid: IntProperty(options={'HIDDEN'})
     b0: FloatProperty(name='Start', options={'HIDDEN'},
                       description='Where the camera starts, in bars (0 = bar 1; a pickup before bar 1 is negative)')
     b1: FloatProperty(name='End', options={'HIDDEN'},
                       description='Where it ends, in bars (the bar line after its last bar)')
     shot: StringProperty(name='Shot', default='', update=_upd,
-                         description='The Machine Shot (empty: Mixxer\'s own camera)')
+                         description='The Machine Shot (empty: ChimeraMX\'s own camera)')
     lap_auto: BoolProperty(name='Auto', default=True, update=_upd,
                            description='Bars per lap: as many as keep the shot nearest the speed it was made at')
     lap: FloatProperty(name='Bars per Lap', default=1.0, min=0.5, max=64.0, soft_max=16.0, step=50, precision=1,
@@ -362,7 +362,7 @@ class MixxerShots(bpy.types.PropertyGroup):
                                        'lens to keep the framing. Off: the shots exactly as reviewed')
     fly_inside: BoolProperty(name='Fly-Through Inside', default=True, update=_upd,
                              description='In a fly-through Look (the tunnels, the tile flight, the isoline land: '
-                                         'Mixxer\'s camera inside it, looking down it) every camera stays inside on '
+                                         'ChimeraMX\'s camera inside it, looking down it) every camera stays inside on '
                                          'its axis: a shot\'s turn round the subject becomes a roll round the tunnel, '
                                          'its height a look down, its lens and distance the lens - its cuts and moves '
                                          'still land where they did on the music. Off: the shots round the Look\'s '

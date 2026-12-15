@@ -278,7 +278,7 @@ def draw_library(layout, context, uid=None, columns=None, play=True):
         op = row.operator('mixxer.cam_empty', text='Empty Camera (no keys)', icon='OUTLINER_OB_CAMERA',
                           depress=it.empty)
         op.action, op.uid = 'MAKE', uid
-        row.operator('mixxer.shot_set', text='No Shot: Mixxer\'s Own Camera', icon='X').uid = uid
+        row.operator('mixxer.shot_set', text='No Shot: ChimeraMX\'s Own Camera', icon='X').uid = uid
 
 
 def _grid_cols(context, columns=None):
@@ -493,7 +493,7 @@ def draw_rows(layout, context, compact=False):
     row.operator('mixxer.cam_add', text='Empty Camera', icon='OUTLINER_OB_CAMERA').empty = True
     draw_new_bars(layout, st)
     if not len(st.blocks):
-        layout.label(text='No cameras yet: Mixxer\'s orbit camera all through (Auto Shots: your favourites by pace)',
+        layout.label(text='No cameras yet: ChimeraMX\'s orbit camera all through (Auto Shots: your favourites by pace)',
                      icon='INFO')
         return
     for i, it in enumerate(st.blocks):
@@ -934,7 +934,7 @@ class MIXXER_OT_bpm_shot(bpy.types.Operator):
         new = SCM.make_shot(sc, uid, self.code or None)
         SCM.select(sc, uid)
         SCM.apply(sc)
-        self.report({'INFO'}, shot_label(new) if shot_info(new) else 'Mixxer\'s own camera there')
+        self.report({'INFO'}, shot_label(new) if shot_info(new) else 'ChimeraMX\'s own camera there')
         _done(context, 'shot')
         return {'FINISHED'}
 
@@ -952,7 +952,7 @@ class MIXXER_OT_shot_set(bpy.types.Operator):
     @classmethod
     def description(cls, context, props):
         if not props.code:
-            return 'No shot: Mixxer\'s own camera (the orbit) here'
+            return 'No shot: ChimeraMX\'s own camera (the orbit) here'
         s = shot_info(props.code)
         if not s:
             return 'Put this shot on the camera'
@@ -999,7 +999,7 @@ class MIXXER_OT_shot_set(bpy.types.Operator):
         SCM.apply(sc)                     # keys the camera (records the shot first if it is new for this subject)
         sc['mx_sel_focus'] = 'camera'
         self.report({'INFO'}, ('%s on %s' % (shot_label(self.code), SCM.block_label(sc, it))) if self.code else
-                    'Mixxer\'s own camera there')
+                    'ChimeraMX\'s own camera there')
         _done(context, 'shot')
         return {'FINISHED'}
 
@@ -1119,7 +1119,7 @@ class MIXXER_OT_shots_auto(bpy.types.Operator):
 
 
 class MIXXER_OT_shots_clear(bpy.types.Operator):
-    """Take every camera and its beat lights away: Mixxer's own camera again, motion blur as it was"""
+    """Take every camera and its beat lights away: ChimeraMX's own camera again, motion blur as it was"""
     bl_idname = 'mixxer.shots_clear'
     bl_label = 'Clear the Cameras'
     bl_options = {'REGISTER', 'UNDO'}
@@ -1213,7 +1213,7 @@ class MIXXER_OT_drum_set(bpy.types.Operator):
     @classmethod
     def description(cls, context, props):
         if not props.preset:
-            return 'Drum Cam off: the camera\'s own shot (or Mixxer\'s camera) again'
+            return 'Drum Cam off: the camera\'s own shot (or ChimeraMX\'s camera) again'
         d = dict((k, v) for k, _l, v in DC.PRESETS).get(props.preset, '')
         return 'Drum Cam%s: %s. At most one cut every Change Every (1 bar ... the whole song; keyframe it to change ' \
                'it along the song)' % (' on every camera' if props.every else '', d)
@@ -1326,7 +1326,7 @@ class MIXXER_OT_cam_add(bpy.types.Operator):
 
 
 class MIXXER_OT_cam_remove(bpy.types.Operator):
-    """Remove this camera (the camera under it, or Mixxer's orbit camera, there); its line goes when that leaves it
+    """Remove this camera (the camera under it, or ChimeraMX's orbit camera, there); its line goes when that leaves it
     empty"""
     bl_idname = 'mixxer.cam_remove'
     bl_label = 'Remove Camera'
@@ -1910,7 +1910,7 @@ class MIXXER_MT_shot_section(bpy.types.Menu):
         if it.drum:
             L.menu('MIXXER_MT_drum_every', text='Change Every From Here', icon='KEYFRAME_HLT')
             back = BC.label(it.bpmcam) if BC.shot(it.bpmcam) is not None else shot_label(it.shot) if it.shot else \
-                'Mixxer\'s Camera'
+                'ChimeraMX\'s Camera'
             op = L.operator('mixxer.drum_set', text='Back to a Shot: %s' % back, icon='LOOP_BACK')
             op.uid, op.preset = uid, ''
         elif bpm:

@@ -116,7 +116,7 @@ def main(jp):
         hits = ((info.get('channels') or {}).get('bass_hit') or {}).get('hit_times') or None
         res = {'version': BN.VERSION, 'stem': fingerprint(stem), 'stem_name': os.path.basename(stem),
                'duration': dur, 'measured': time.strftime('%Y-%m-%d %H:%M'), 'sources': {}}
-        st.set('notes', 0.12, 'Bass notes: Mixxer\'s own tracker')
+        st.set('notes', 0.12, 'Bass notes: ChimeraMX\'s own tracker')
         t0 = time.time()
         own = BN.bass_line(BN.own_notes(x, sr, hits))
         res['sources']['own'] = {'notes': rows(own), 'summary': BN.summary(own, dur),
@@ -147,8 +147,8 @@ def main(jp):
         p = save(d, res)
         own_s = res['sources']['own']['summary']
         bp_s = (res['sources'].get('basic_pitch') or {}).get('summary')
-        msg = ('Bass notes: Basic Pitch %d, Mixxer\'s own %d' % (bp_s['count'], own_s['count']) if bp_s else
-               'Bass notes: %d (Mixxer\'s own%s)' % (own_s['count'], '; ' + why if why else ''))
+        msg = ('Bass notes: Basic Pitch %d, ChimeraMX\'s own %d' % (bp_s['count'], own_s['count']) if bp_s else
+               'Bass notes: %d (ChimeraMX\'s own%s)' % (own_s['count'], '; ' + why if why else ''))
         st.set('done', 1.0, msg, done=True, result={'notes': p})
     except Exception as e:
         traceback.print_exc()

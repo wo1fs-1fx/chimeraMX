@@ -171,7 +171,7 @@ def source_label(source):
 def source_choices(current=None):
     """[(id, label, description, icon)]: everything, the apps playing (or known players that are open), inputs."""
     out = [('SYSTEM', 'Everything this Mac plays', 'All the sound this Mac plays (Chrome, Safari, Spotify, Music ...),'
-            ' except Mixxer itself', 'WORLD')]
+            ' except ChimeraMX itself', 'WORLD')]
     d = _LIST.get('data') or {}
     apps = [a for a in (d.get('apps') or []) if not _hidden(a.get('bundle', ''))]
     apps = [a for a in apps if a.get('playing') or a.get('bundle') in APP_NAMES]
@@ -743,7 +743,7 @@ atexit.register(_kill)
 def _spawn(source):
     hp = helper_path()
     if hp is None:
-        return False, 'The live audio helper (mixxer-audiotap) is missing: rebuild Mixxer.app'
+        return False, 'The live audio helper (mixxer-audiotap) is missing: rebuild ChimeraMX.app'
     L.stop_evt = threading.Event()
     L.events = queue.Queue()
     L.ring = StreamRing()
@@ -768,9 +768,9 @@ def start(context, source=None):
     if rendering():
         return False, 'Wait for the render to finish'
     if jobs.busy(sc):
-        return False, 'Mixxer is still working on the last import'
+        return False, 'ChimeraMX is still working on the last import'
     if helper_path() is None:
-        return False, 'The live audio helper (mixxer-audiotap) is missing: rebuild Mixxer.app'
+        return False, 'The live audio helper (mixxer-audiotap) is missing: rebuild ChimeraMX.app'
     src = source or st.source or 'SYSTEM'
     if L.running:
         _kill()
@@ -879,7 +879,7 @@ def _events():
         elif e == 'permission':
             L.perm = ev.get('state', '')
             if L.perm == 'asking':
-                L.status = 'macOS is asking whether Mixxer may record this Mac\'s audio: click Allow'
+                L.status = 'macOS is asking whether ChimeraMX may record this Mac\'s audio: click Allow'
         elif e == 'error':
             L.error = ev.get('message') or 'The live audio helper failed'
             if ev.get('code') == 'denied':
@@ -1207,7 +1207,7 @@ def _redraw():
         pass
 
 
-EXIT_TEXT = {3: 'Mixxer isn\'t allowed to record this Mac\'s audio. Open the privacy settings below, turn Mixxer on, '
+EXIT_TEXT = {3: 'ChimeraMX isn\'t allowed to record this Mac\'s audio. Open the privacy settings below, turn ChimeraMX on, '
                 'then start again',
              4: 'That source isn\'t available', 5: 'Core Audio couldn\'t start the stream'}
 
@@ -1249,7 +1249,7 @@ def _watch():
             L.hint = 'Paused: press Play (Space) to see it move'
         elif L.silent_for > 4.0:
             if L.source.startswith(('APP:', 'SYSTEM')) or L.source == '':
-                L.hint = ('Silent: play something. If music is playing and this stays silent, Mixxer may not be '
+                L.hint = ('Silent: play something. If music is playing and this stays silent, ChimeraMX may not be '
                           'allowed to record system audio (privacy settings below)')
             else:
                 L.hint = 'Silent: nothing arrives from %s' % L.label
@@ -1530,7 +1530,7 @@ class MIXXER_OT_live_refresh(bpy.types.Operator):
 
 
 class MIXXER_OT_live_privacy(bpy.types.Operator):
-    """Open System Settings > Privacy & Security, where Mixxer can be allowed to record this Mac's audio
+    """Open System Settings > Privacy & Security, where ChimeraMX can be allowed to record this Mac's audio
     (Screen & System Audio Recording) or an input device (Microphone)"""
     bl_idname = 'mixxer.live_privacy'
     bl_label = 'Open Privacy Settings'

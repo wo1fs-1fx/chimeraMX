@@ -83,7 +83,7 @@ def _new_light_bars(sc):
     return LB.new_bars(sc)
 
 
-LEN_ON = (0.30, 0.52, 0.70, 1.0)
+LEN_ON = (0.263, 0.286, 0.314, 1.0)          # v57: the chosen pill (theme.PILL)
 
 
 # ====================================================================================== the previews
@@ -289,7 +289,7 @@ def _sections(G, area_key, sui, pad, y, register=True):
             LU.add(area_key, x0, y, x0 + w, y + h, 'lib_sec', key=key)
 
 
-def _chip_row(G, area_key, items, current, kind, pad, y, register=True, on_col=(0.30, 0.52, 0.70, 1.0)):
+def _chip_row(G, area_key, items, current, kind, pad, y, register=True, on_col=LEN_ON):
     """Chips that wrap, the first row from y up (items: [(key, label)]). -> the y of the last row."""
     from . import logicui as LU
     ui = G.ui
@@ -850,9 +850,9 @@ def _info(G, area_key, scene, pad, h, sec='CAMERAS'):
     from . import ui as UI
     nb = UI.newer_build()
     if nb:                                  # (the app was rebuilt while it was open: this first)
-        G.text_fit(pad, h - 14 * ui, 'Mixxer was updated (build %s)' % nb, 8.5, (1.0, 0.62, 0.35, 1.0),
+        G.text_fit(pad, h - 14 * ui, 'ChimeraMX was updated (build %s)' % nb, 8.5, (1.0, 0.62, 0.35, 1.0),
                    G.w - 2 * pad)
-        G.text_fit(pad, h - 27 * ui, 'Quit Mixxer and open it again to use the new version', 7.5,
+        G.text_fit(pad, h - 27 * ui, 'Quit ChimeraMX and open it again to use the new version', 7.5,
                    (1.0, 0.75, 0.55, 1.0), G.w - 2 * pad)
         return
     if pkey:                                # (v31: a Preset or a Look)

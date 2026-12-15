@@ -67,7 +67,9 @@ try:
 
     # ---------------------------------------------------------------- Mixxer is the app's own copy
     scripts = bpy.utils.system_resource('SCRIPTS')
-    tpl = os.path.join(scripts, 'startup', 'bl_app_templates_system', 'Mixxer')
+    tpl = os.path.join(scripts, 'startup', 'bl_app_templates_system', 'ChimeraMX')     # (Mixxer until v57)
+    if not os.path.isdir(tpl):
+        tpl = os.path.join(scripts, 'startup', 'bl_app_templates_system', 'Mixxer')
     src = os.path.join(tpl, 'src')
     app = scripts.split('/Contents/')[0]
     RES['notes']['app'] = app

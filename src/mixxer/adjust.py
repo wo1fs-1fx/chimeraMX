@@ -943,7 +943,7 @@ class MIXXER_OT_fxp_palette(bpy.types.Operator):
 
 
 class MIXXER_OT_fxp_sim_bake(bpy.types.Operator):
-    """Bake this simulation preset's shot again (it is kept in Mixxer's folder for every song; it starts again on
+    """Bake this simulation preset's shot again (it is kept in ChimeraMX's folder for every song; it starts again on
     the bar lines)"""
     bl_idname = 'mixxer.fxp_sim_bake'
     bl_label = 'Bake the Simulation Again'

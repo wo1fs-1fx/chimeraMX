@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>ChimeraMX</title>
+  <meta name="description" content="Drop a song in get a 3D audio visualizer. ChimeraMX splits a song into stems, finds its beat and builds a 3D visualizer that moves with it. Built on Blender 5.2, for the Mac, open source.">
+  <link rel="icon" href="about/icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="ChimeraMX, to the top"><svg viewBox="0 0 18 14" aria-hidden="true" focusable="false"><defs><linearGradient id="mx-lit" gradientUnits="userSpaceOnUse" x1="2.823" y1="3.481" x2="13.149" y2="16.217"><stop offset="0" stop-color="#e6e8eb"/><stop offset=".25" stop-color="#d4d6d9"/><stop offset=".5" stop-color="#bfc2c5"/><stop offset=".75" stop-color="#a7abaf"/><stop offset="1" stop-color="#898e93"/></linearGradient></defs><g fill="url(#mx-lit)"><circle cx="6.5" cy="0.5" r=".39"/><circle cx="7.5" cy="0.5" r=".39"/><circle cx="8.5" cy="0.5" r=".39"/><circle cx="9.5" cy="0.5" r=".39"/><circle cx="10.5" cy="0.5" r=".39"/><circle cx="11.5" cy="0.5" r=".39"/><circle cx="5.5" cy="1.5" r=".39"/><circle cx="6.5" cy="1.5" r=".39"/><circle cx="7.5" cy="1.5" r=".39"/><circle cx="8.5" cy="1.5" r=".39"/><circle cx="9.5" cy="1.5" r=".39"/><circle cx="10.5" cy="1.5" r=".39"/><circle cx="11.5" cy="1.5" r=".39"/><circle cx="12.5" cy="1.5" r=".39"/><circle cx="5.5" cy="2.5" r=".39"/><circle cx="6.5" cy="2.5" r=".39"/><circle cx="7.5" cy="2.5" r=".39"/><circle cx="8.5" cy="2.5" r=".39"/><circle cx="9.5" cy="2.5" r=".39"/><circle cx="10.5" cy="2.5" r=".39"/><circle cx="11.5" cy="2.5" r=".39"/><circle cx="12.5" cy="2.5" r=".39"/><circle cx="6.5" cy="3.5" r=".39"/><circle cx="7.5" cy="3.5" r=".39"/><circle cx="8.5" cy="3.5" r=".39"/><circle cx="9.5" cy="3.5" r=".39"/><circle cx="10.5" cy="3.5" r=".39"/><circle cx="11.5" cy="3.5" r=".39"/><circle cx="6.5" cy="4.5" r=".39"/><circle cx="7.5" cy="4.5" r=".39"/><circle cx="8.5" cy="4.5" r=".39"/><circle cx="9.5" cy="4.5" r=".39"/><circle cx="10.5" cy="4.5" r=".39"/><circle cx="11.5" cy="4.5" r=".39"/><circle cx="7.5" cy="5.5" r=".39"/><circle cx="8.5" cy="5.5" r=".39"/><circle cx="9.5" cy="5.5" r=".39"/><circle cx="10.5" cy="5.5" r=".39"/><circle cx="1.5" cy="6.5" r=".39"/><circle cx="2.5" cy="6.5" r=".39"/><circle cx="8.5" cy="6.5" r=".39"/><circle cx="9.5" cy="6.5" r=".39"/><circle cx="15.5" cy="6.5" r=".39"/><circle cx="16.5" cy="6.5" r=".39"/><circle cx="0.5" cy="7.5" r=".39"/><circle cx="1.5" cy="7.5" r=".39"/><circle cx="2.5" cy="7.5" r=".39"/><circle cx="3.5" cy="7.5" r=".39"/><circle cx="4.5" cy="7.5" r=".39"/><circle cx="13.5" cy="7.5" r=".39"/><circle cx="14.5" cy="7.5" r=".39"/><circle cx="15.5" cy="7.5" r=".39"/><circle cx="16.5" cy="7.5" r=".39"/><circle cx="17.5" cy="7.5" r=".39"/><circle cx="0.5" cy="8.5" r=".39"/><circle cx="1.5" cy="8.5" r=".39"/><circle cx="2.5" cy="8.5" r=".39"/><circle cx="3.5" cy="8.5" r=".39"/><circle cx="4.5" cy="8.5" r=".39"/><circle cx="5.5" cy="8.5" r=".39"/><circle cx="12.5" cy="8.5" r=".39"/><circle cx="13.5" cy="8.5" r=".39"/><circle cx="14.5" cy="8.5" r=".39"/><circle cx="15.5" cy="8.5" r=".39"/><circle cx="16.5" cy="8.5" r=".39"/><circle cx="17.5" cy="8.5" r=".39"/><circle cx="0.5" cy="9.5" r=".39"/><circle cx="1.5" cy="9.5" r=".39"/><circle cx="2.5" cy="9.5" r=".39"/><circle cx="3.5" cy="9.5" r=".39"/><circle cx="4.5" cy="9.5" r=".39"/><circle cx="5.5" cy="9.5" r=".39"/><circle cx="6.5" cy="9.5" r=".39"/><circle cx="11.5" cy="9.5" r=".39"/><circle cx="12.5" cy="9.5" r=".39"/><circle cx="13.5" cy="9.5" r=".39"/><circle cx="14.5" cy="9.5" r=".39"/><circle cx="15.5" cy="9.5" r=".39"/><circle cx="16.5" cy="9.5" r=".39"/><circle cx="17.5" cy="9.5" r=".39"/><circle cx="0.5" cy="10.5" r=".39"/><circle cx="1.5" cy="10.5" r=".39"/><circle cx="2.5" cy="10.5" r=".39"/><circle cx="3.5" cy="10.5" r=".39"/><circle cx="4.5" cy="10.5" r=".39"/><circle cx="5.5" cy="10.5" r=".39"/><circle cx="6.5" cy="10.5" r=".39"/><circle cx="11.5" cy="10.5" r=".39"/><circle cx="12.5" cy="10.5" r=".39"/><circle cx="13.5" cy="10.5" r=".39"/><circle cx="14.5" cy="10.5" r=".39"/><circle cx="15.5" cy="10.5" r=".39"/><circle cx="16.5" cy="10.5" r=".39"/><circle cx="17.5" cy="10.5" r=".39"/><circle cx="0.5" cy="11.5" r=".39"/><circle cx="1.5" cy="11.5" r=".39"/><circle cx="2.5" cy="11.5" r=".39"/><circle cx="3.5" cy="11.5" r=".39"/><circle cx="4.5" cy="11.5" r=".39"/><circle cx="5.5" cy="11.5" r=".39"/><circle cx="12.5" cy="11.5" r=".39"/><circle cx="13.5" cy="11.5" r=".39"/><circle cx="14.5" cy="11.5" r=".39"/><circle cx="15.5" cy="11.5" r=".39"/><circle cx="16.5" cy="11.5" r=".39"/><circle cx="17.5" cy="11.5" r=".39"/><circle cx="0.5" cy="12.5" r=".39"/><circle cx="1.5" cy="12.5" r=".39"/><circle cx="2.5" cy="12.5" r=".39"/><circle cx="3.5" cy="12.5" r=".39"/><circle cx="4.5" cy="12.5" r=".39"/><circle cx="13.5" cy="12.5" r=".39"/><circle cx="14.5" cy="12.5" r=".39"/><circle cx="15.5" cy="12.5" r=".39"/><circle cx="16.5" cy="12.5" r=".39"/><circle cx="17.5" cy="12.5" r=".39"/><circle cx="1.5" cy="13.5" r=".39"/><circle cx="2.5" cy="13.5" r=".39"/><circle cx="15.5" cy="13.5" r=".39"/><circle cx="16.5" cy="13.5" r=".39"/></g><g fill="#fc4646"><circle cx="8.5" cy="8.5" r=".39"/><circle cx="9.5" cy="8.5" r=".39"/><circle cx="8.5" cy="9.5" r=".39"/><circle cx="9.5" cy="9.5" r=".39"/></g></svg><span class="brand-name">Chimera<b>MX</b></span></a>
+      <nav class="nav" aria-label="On this page">
+        <a href="#how">How it works</a><a href="#presets">Presets</a><a href="#screens">Screenshots</a><a href="#get">Get it</a><a href="https://github.com/wo1fs-1fx/chimeraMX">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="ChimeraMX">
+      <canvas id="panel" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <div class="hero-text">
+          <p class="eyebrow"><span class="dot"></span>Chimera<span class="mx">MX</span> &middot; a 3D audio visualizer</p>
+          <h1>Drop a song in get a 3D audio visualizer.</h1>
+          <p class="lede">It splits the song into stems, finds its beat, bars and sections, and builds a 3D visualizer that
+            moves with it. Blender 5.2, rebuilt for one job.</p>
+          <div class="actions">
+            <a class="btn primary" href="https://github.com/wo1fs-1fx/chimeraMX"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>Get it on GitHub</a>
+            <a class="btn" href="#presets">See the presets</a>
+          </div>
+          <ul class="facts">
+            <li>Mac only for now (Apple Metal)</li>
+            <li>Open source, GPL-3.0</li>
+            <li>Part of the <a href="https://chimera.engineering">Chimera</a> family</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="how">
+      <div class="wrap">
+        <h2>How it works</h2>
+        <p class="intro">Drop a song in. In one go, ChimeraMX:</p>
+        <div class="steps">
+          <div class="card"><div class="step-n">01 &middot; SPLIT</div><h3>Splits it into stems</h3>
+            <p>Drums, bass, vocals and more, each on its own track.</p></div>
+          <div class="card"><div class="step-n">02 &middot; SYNC</div><h3>Finds the BPM, bars and sections</h3>
+            <p>And syncs camera spins or movements to the bpm (180 rotations every bar).</p></div>
+          <div class="card"><div class="step-n">03 &middot; BUILD</div><h3>Builds a 3D visualizer</h3>
+            <p>It reacts to the audio: kick, snare, hats, bass and vocals can each drive motion, light and effects.</p></div>
+        </div>
+        <div class="then"><span class="chip">then</span>
+          <p>Try any of <strong>hundreds of presets</strong>, each a whole scene in one click. Fine-tuning and editing are
+            easy in the <strong>Studio</strong>: your stems as tracks, a mixer, and camera cuts laid out on the bars.</p></div>
+      </div>
+    </section>
+
+    <section class="block" id="presets">
+      <div class="wrap">
+        <h2>Preset examples</h2>
+        <p class="intro">Two-second loops from the app's own preset gallery. The name under each is the artist the preset
+          comes from, linked to their YouTube channel; Modular is ChimeraMX's own set.</p>
+        <div class="loops">
+        <figure class="loop"><img src="about/loops/cable-throat.gif" alt="Cable Throat, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Cable Throat</span><span class="who"><a rel="noopener" href="https://www.youtube.com/@TheDucky3D">Ducky 3D</a></span></figcaption></figure>
+        <figure class="loop"><img src="about/loops/contour-city.gif" alt="Contour City, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Contour City</span><span class="who"><a rel="noopener" href="https://www.youtube.com/@TheDucky3D">Ducky 3D</a></span></figcaption></figure>
+        <figure class="loop"><img src="about/loops/flash-flight-crt.gif" alt="Flash Flight CRT, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Flash Flight CRT</span><span class="who"><a rel="noopener" href="https://www.youtube.com/@mtranimation">MTR Animation</a></span></figcaption></figure>
+        <figure class="loop"><img src="about/loops/fractal-field.gif" alt="Fractal Field, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Fractal Field</span><span class="who"><a rel="noopener" href="https://www.youtube.com/@BadNormals">Bad Normals</a></span></figcaption></figure>
+        <figure class="loop"><img src="about/loops/hologram-loop.gif" alt="Hologram Loop, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Hologram Loop</span><span class="who"><a rel="noopener" href="https://www.youtube.com/@BadNormals">Bad Normals</a></span></figcaption></figure>
+        <figure class="loop"><img src="about/loops/glitch-grid.gif" alt="Glitch Grid, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Glitch Grid</span><span class="who"><a rel="noopener" href="https://www.youtube.com/@TheDucky3D">Ducky 3D</a></span></figcaption></figure>
+        <figure class="loop"><img src="about/loops/static-panels.gif" alt="Static Panels, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Static Panels</span><span class="who">Modular</span></figcaption></figure>
+        <figure class="loop"><img src="about/loops/isoline-canyon.gif" alt="Isoline Canyon, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Isoline Canyon</span><span class="who"><a rel="noopener" href="https://www.youtube.com/@TheDucky3D">Ducky 3D</a></span></figcaption></figure>
+        <figure class="loop"><img src="about/loops/core-bloom-dither.gif" alt="Core Bloom Dither, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Core Bloom Dither</span><span class="who"><a rel="noopener" href="https://www.youtube.com/@TheDucky3D">Ducky 3D</a></span></figcaption></figure>
+        <figure class="loop"><img src="about/loops/corona-kaleido.gif" alt="Corona Kaleido, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Corona Kaleido</span><span class="who"><a rel="noopener" href="https://www.youtube.com/@IagoMotaVFX">Iago Mota</a></span></figcaption></figure>
+        <figure class="loop"><img src="about/loops/music-rings.gif" alt="Music Rings, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Music Rings</span><span class="who"><a rel="noopener" href="https://www.youtube.com/@mtranimation">MTR Animation</a></span></figcaption></figure>
+        <figure class="loop"><img src="about/loops/pixel-sort-hand.gif" alt="Pixel Sort Hand, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Pixel Sort Hand</span><span class="who"><a rel="noopener" href="https://www.youtube.com/@BadNormals">Bad Normals</a></span></figcaption></figure>
+        <figure class="loop"><img src="about/loops/phase-rings.gif" alt="Phase Rings, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Phase Rings</span><span class="who">Modular</span></figcaption></figure>
+        <figure class="loop"><img src="about/loops/overcast-clouds.gif" alt="Overcast Clouds, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Overcast Clouds</span><span class="who"><a rel="noopener" href="https://www.youtube.com/@mtranimation">MTR Animation</a></span></figcaption></figure>
+        <figure class="loop"><img src="about/loops/eye-diagram.gif" alt="Eye Diagram, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Eye Diagram</span><span class="who">Modular</span></figcaption></figure>
+        <figure class="loop"><img src="about/loops/strip-chart.gif" alt="Strip Chart, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Strip Chart</span><span class="who">Modular</span></figcaption></figure>
+        <figure class="loop"><img src="about/loops/rule-30.gif" alt="Rule 30, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Rule 30</span><span class="who">Modular</span></figcaption></figure>
+        <figure class="loop"><img src="about/loops/nixie-spectrum.gif" alt="Nixie Spectrum, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Nixie Spectrum</span><span class="who">FX Playlist*</span></figcaption></figure>
+        <figure class="loop"><img src="about/loops/gyroid.gif" alt="Gyroid, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Gyroid</span><span class="who">FX Playlist*</span></figcaption></figure>
+        <figure class="loop"><img src="about/loops/veil.gif" alt="Veil, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Veil</span><span class="who">FX Playlist*</span></figcaption></figure>
+        <figure class="loop"><img src="about/loops/sierpinski.gif" alt="Sierpinski, a two-second loop" loading="lazy" width="320" height="180"><figcaption><span class="name">Sierpinski</span><span class="who">FX Playlist*</span></figcaption></figure>
+        </div>
+        <p class="note">* Nixie Spectrum, Gyroid, Veil and Sierpinski come with the FX Playlist pack, which isn't part of
+          the repository, so a copy built from GitHub doesn't include them.</p>
+      </div>
+    </section>
+
+    <section class="block" id="screens">
+      <div class="wrap">
+        <h2>Screenshots</h2>
+        <div class="shots">
+          <figure class="shot"><img src="about/main-view.jpg" alt="ChimeraMX's main view: a red cable tunnel, with the song buttons and the preset gallery on the right" loading="lazy">
+            <figcaption><b>The main view.</b> The visualizer, with the preset gallery beside it.</figcaption></figure>
+          <figure class="shot"><img src="about/studio.jpg" alt="The Studio: tempo and key at the top, camera and stem tracks, the mixer, a monitor and the camera library" loading="lazy">
+            <figcaption><b>The Studio.</b> Stems as tracks, the mixer, and cameras on the bars.</figcaption></figure>
+          <figure class="shot small"><img src="about/preset-settings.jpg" alt="Preset Settings: hue, saturation and glow sliders, accent colours and effect controls" loading="lazy">
+            <figcaption><b>Preset Settings.</b> Colours, effects and motion, with speeds set in beats and bars.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="get">
+      <div class="wrap">
+        <h2>Get it</h2>
+        <p class="intro">ChimeraMX is built from its code on your Mac. It takes a few minutes.</p>
+        <div class="get">
+          <div class="card">
+            <ol>
+              <li>Download the code from <a href="https://github.com/wo1fs-1fx/chimeraMX">GitHub</a>
+                (<b>Code &rsaquo; Download ZIP</b>, then unzip it) or clone it.</li>
+              <li>In Terminal, in its folder:
+                <code>python3 build/build_app.py --blender /Applications/Blender.app</code> (the path of your Blender 5.2.2).
+                It makes <b>ChimeraMX.app</b>.</li>
+              <li>Open ChimeraMX.app and drop a song on it. The first time, it installs the stem splitter and the beat
+                tracker with one click (about 430 MB).</li>
+            </ol>
+          </div>
+          <div class="card">
+            <ul class="needs">
+              <li><b>A Mac with Apple silicon</b> (it renders with Metal)</li>
+              <li><b><a href="https://www.blender.org/download/">Blender 5.2.2</a></b>, which it is built on</li>
+              <li><b>About 2 GB free</b>: the app is a copy of Blender (about 1 GB), and the splitter and the beat
+                tracker are a 430 MB download that takes about 1 GB</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="blender"><img src="about/blender/blender_logo_no_socket_white.png" alt="Blender logo">
+        <p>Built on Blender. <strong>ChimeraMX is not an official Blender project</strong> and is not affiliated with or
+          endorsed by the Blender Foundation. Blender is a registered trademark of the Blender Foundation.</p></div>
+      <p>ChimeraMX is part of the Chimera family of apps, <a href="https://chimera.engineering">Chimera</a>. Its code is free
+        software under the <a href="https://github.com/wo1fs-1fx/chimeraMX/blob/main/LICENSE">GNU General Public License,
+        version 3 or later</a>; stems are split with <a href="https://github.com/facebookresearch/demucs">Demucs</a> and beats
+        checked with <a href="https://github.com/CPJKU/beat_this">Beat This!</a>. The typeface is
+        <a href="https://github.com/Omnibus-Type/Archivo">Archivo</a> (SIL Open Font License).</p>
+      <p class="fine">It was called Mixxer until version 57.</p>
+    </div>
+  </footer>
+  <script src="site.js"></script>
+</body>
+</html>

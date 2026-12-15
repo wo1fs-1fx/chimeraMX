@@ -162,7 +162,7 @@ try:
     check('the Track panel\'s confidence lines: which run won, how sure, how well the runs and Mixxer\'s own '
           'tracker agree', len(lines) >= 3 and lines[0][0].startswith('Tempo from Beat This!') and
           'confidence' in lines[0][0] and 'mix and drums runs agree' in lines[1][0] and
-          lines[2][0].startswith("Mixxer's own tracker"), [x[0] for x in lines])
+          lines[2][0].startswith("ChimeraMX's own tracker"), [x[0] for x in lines])     # (v57: Mixxer is ChimeraMX)
 
     # ------------------------------------------------------------------ cameras on the bars
     st = sc.mixxer_shots

@@ -30,7 +30,7 @@ smoke on this Mac) and is never saved: every setting below is applied in memory 
     --percent P        the size as a percentage of the project's (50 = half each way: a quick proof)
     --size WxH         another size altogether (1920x1080, 3840x2160 ...)
     --samples S        render samples (default: the project's)
-    --app PATH         Mixxer.app (default: the one beside this folder, then /Applications/Mixxer.app)
+    --app PATH         ChimeraMX.app (default: the one beside this folder, then /Applications; Mixxer.app also)
     --min-free-gb 10   stop when the disk of --out has less than this free
     --retries 1        times a chunk that failed is tried again before giving up
     --stall-minutes 60 stop a chunk that has written no frame for this long (0: wait for ever)
@@ -42,6 +42,7 @@ smoke on this Mac) and is never saved: every setting below is applied in memory 
 It prints RENDER lines as it goes and keeps `<out>/<name>_render.json` (what was asked, every chunk and its time)
 and `<out>/<name>_render.log` (what the background Mixxers said). Exit 0 when the video is there (or the frames,
 with --frames-only); 1 otherwise: run it again to carry on. Ctrl-C stops it cleanly (exit 130)."""
+import glob
 import json
 import os
 import shutil
@@ -223,10 +224,21 @@ def _inner():
 
 
 # ================================================================================================ the driver
+def app_template(app):
+    """The app's template: ChimeraMX since v57, Mixxer in an app built before."""
+    for name in ('ChimeraMX', 'Mixxer'):
+        if glob.glob(os.path.join(app, 'Contents', 'Resources', '*', 'scripts', 'startup', 'bl_app_templates_system',
+                                  name)):
+            return name
+    return 'ChimeraMX'
+
+
 def find_app(given=None):
     here = os.path.dirname(os.path.abspath(__file__))
-    for c in (given, os.path.join(os.path.dirname(here), 'Mixxer.app'), '/Applications/Mixxer.app',
-              os.path.expanduser('~/Applications/Mixxer.app'), os.path.expanduser('~/Desktop/Mixxer/Mixxer.app')):
+    names = ('ChimeraMX.app', 'Mixxer.app')                        # (ChimeraMX: Mixxer until v56)
+    for c in [given] + [p for n in names for p in (os.path.join(os.path.dirname(here), n), '/Applications/' + n,
+                                                 os.path.expanduser('~/Applications/' + n),
+                                                 os.path.expanduser('~/Desktop/Mixxer/' + n))]:
         if c and os.path.isfile(os.path.join(c, 'Contents', 'MacOS', 'Mixxer')):
             return c
     return None
@@ -303,8 +315,8 @@ def run_mixxer(app, blend, mode, job, work, log, template=False, watch=None, sta
         json.dump(job, fh)
     env = {k: v for k, v in os.environ.items() if k != 'OCIO' and not k.startswith('BLENDER_USER_')}
     cmd = [os.path.join(app, 'Contents', 'MacOS', 'Mixxer')]
-    if template:
-        cmd += ['--app-template', 'Mixxer']         # (Mixxer's add-on as in the app: the launcher skips it with -b)
+    if template:                                # (the add-on as in the app: the launcher skips it with -b)
+        cmd += ['--app-template', app_template(app)]
     cmd.append('-b')
     if blend:
         cmd.append(blend)

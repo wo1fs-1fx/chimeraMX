@@ -57,12 +57,13 @@ DRUM_LANES = ('kick', 'snare', 'toms', 'hats', 'cymbals', 'drumrest')   # Split 
 SECTION_COLORS = {'Drop': (0.86, 0.12, 0.08), 'Main': (0.70, 0.22, 0.14), 'Build': (0.85, 0.50, 0.12),
                   'Intro': (0.30, 0.32, 0.36), 'Outro': (0.30, 0.32, 0.36), 'Break': (0.26, 0.36, 0.50),
                   'Verse': (0.36, 0.42, 0.56), 'Groove': (0.40, 0.40, 0.46)}
-BG = (0.085, 0.088, 0.095, 1.0)
-PANEL = (0.13, 0.135, 0.145, 1.0)
-LANE_A = (0.115, 0.12, 0.13, 1.0)
-LANE_B = (0.125, 0.13, 0.14, 1.0)
-TEXT = (0.86, 0.87, 0.88, 1.0)
-DIM = (0.52, 0.54, 0.57, 1.0)
+# v57: ChimeraMX's greys (theme.py, chimeraFX's palette): the well, a raised panel, two lanes, silver and pewter
+BG = (0.082, 0.094, 0.102, 1.0)          # #15181a
+PANEL = (0.133, 0.149, 0.165, 1.0)       # #22262a
+LANE_A = (0.106, 0.118, 0.129, 1.0)      # #1b1e21
+LANE_B = (0.122, 0.133, 0.149, 1.0)      # #1f2226
+TEXT = (0.855, 0.867, 0.878, 1.0)        # #dadde0
+DIM = (0.561, 0.588, 0.616, 1.0)         # #8f969d
 
 
 def _source_items(self, context):
@@ -120,7 +121,7 @@ class MixxerScopeTree(bpy.types.NodeTree):
     mx_follow: BoolProperty(name='Catch', default=True, update=_catch_update,
                             description='Catch Playhead (Logic): the view follows the playhead while it plays. '
                                         'Scrolling while it plays turns Catch off; click it to catch up again')
-    mx_hits: BoolProperty(name='Hits', default=True, update=_tag, description='Show the hits Mixxer detected')
+    mx_hits: BoolProperty(name='Hits', default=True, update=_tag, description='Show the hits ChimeraMX detected')
     mx_curves: BoolProperty(name='Curves', default=False, update=_tag,
                             description='Overlay the channel curves the visuals read (level / gate)')
     mx_overlay: BoolProperty(name='Stems', default=True, update=_tag, description='Overlay the stems on the mix')
@@ -1002,7 +1003,7 @@ def draw_callback():
         D = song_data(ctx.scene)
         if D is None and not (tree is not None and tree.mx_mode == 'SHOTS'):
             G.rect(0, 0, G.w, G.h, BG)
-            G.text(G.w / 2, G.h / 2, 'Drop a song on Mixxer to see it here', 13, DIM, align='CENTER', vcenter=True)
+            G.text(G.w / 2, G.h / 2, 'Drop a song on ChimeraMX to see it here', 13, DIM, align='CENTER', vcenter=True)
             return
         mode = tree.mx_mode if tree is not None else 'TRACKS'
         view_fn(mode)(G, D, tree, ctx.scene, ctx.area.as_pointer())
@@ -1215,7 +1216,7 @@ class MIXXER_OT_scope_click(bpy.types.Operator):
             except Exception as e:
                 import traceback
                 traceback.print_exc()
-                self.report({'WARNING'}, 'Mixxer: %s' % e)
+                self.report({'WARNING'}, 'ChimeraMX: %s' % e)
                 return {'CANCELLED'}
             if self.state is None:
                 self.state = {'kind': 'hold'}     # swallow the drag so the node editor doesn't box-select
@@ -1247,7 +1248,7 @@ class MIXXER_OT_scope_click(bpy.types.Operator):
                 except Exception as e:
                     import traceback
                     traceback.print_exc()
-                    self.report({'WARNING'}, 'Mixxer: %s' % e)
+                    self.report({'WARNING'}, 'ChimeraMX: %s' % e)
                 return {'FINISHED'}
             if k not in ('hold', 'seek_plain'):
                 try:
@@ -1255,7 +1256,7 @@ class MIXXER_OT_scope_click(bpy.types.Operator):
                 except Exception as e:
                     import traceback
                     traceback.print_exc()
-                    self.report({'WARNING'}, 'Mixxer: %s' % e)
+                    self.report({'WARNING'}, 'ChimeraMX: %s' % e)
                 if k in logicui.LT_DRAGS:           # the light tracks: hover where the mouse is now, not where it began
                     try:
                         x, y = event.mouse_region_x, event.mouse_region_y
@@ -1294,7 +1295,7 @@ class MIXXER_OT_scope_double(bpy.types.Operator):
         except Exception as e:
             import traceback
             traceback.print_exc()
-            self.report({'WARNING'}, 'Mixxer: %s' % e)
+            self.report({'WARNING'}, 'ChimeraMX: %s' % e)
             return {'CANCELLED'}
         return {'PASS_THROUGH'}       # Blender then sends it again as a plain click
 

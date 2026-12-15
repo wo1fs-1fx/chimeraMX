@@ -201,7 +201,7 @@ def vote_lines(b, nr, vote):
             'its beats kept: the same tempo'
     else:
         tail = 'a cross-check'
-    out.append(("Mixxer's own tracker: %d %% of beats, %d %% of bars agree  ·  %s" % (
+    out.append(("ChimeraMX's own tracker: %d %% of beats, %d %% of bars agree  ·  %s" % (
         round(100 * float(nr.get('beats_agree', 0))), round(100 * float(nr.get('bars_agree', 0))), tail),
         'BLANK1', False))
     if b.get('map_source') == 'midi':
@@ -224,7 +224,7 @@ def span_text(sp, nr=None):
     parts = ['%s %s' % ({'drums': 'drums', 'mix': 'mix'}.get(k, k), ('%g' % v) if v is not None else '?')
              for k, v in bpm.items() if k != 'own']
     own = bpm.get('own')
-    parts.append("Mixxer's own %s" % ('%g' % own if own else 'unsure'))
+    parts.append("ChimeraMX's own %s" % ('%g' % own if own else 'unsure'))
     return '%s - %s  ·  %s BPM' % (transport.fmt_time(sp['t0']), transport.fmt_time(sp['t1']), ', '.join(parts))
 
 
@@ -232,7 +232,7 @@ def span_note(sp):
     """Which run is used there: 'using the drums (Mixxer's own agrees)' or 'unsure: using the mix, check it by
     ear'."""
     win = {'drums': 'drums', 'mix': 'mix'}.get(sp.get('winner'), sp.get('winner'))
-    return ('using the %s (Mixxer\'s own agrees)' % win) if sp.get('resolved') else \
+    return ('using the %s (ChimeraMX\'s own agrees)' % win) if sp.get('resolved') else \
         ('unsure: using the %s, check it by ear' % win)
 
 

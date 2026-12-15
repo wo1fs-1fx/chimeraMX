@@ -138,7 +138,7 @@ def bake_ctrl(scene, info, arrays, start, keep=()):
         lim = max(1.0, float(v.max()) if len(v) else 1.0)
         try:
             ctrl.id_properties_ui(nm).update(min=0.0 if v.min() >= 0 else float(v.min()), soft_min=0.0, max=lim,
-                                             soft_max=lim, description='Mixxer / StemSync audio channel (baked)')
+                                             soft_max=lim, description='ChimeraMX / StemSync audio channel (baked)')
         except Exception:
             pass
         _key_channel(fcs, '["%s"]' % nm, frames, v)

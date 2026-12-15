@@ -1,16 +1,20 @@
-"""Build Mixxer.app from the installed Blender (macOS). Run with any Python 3 (Blender's own works):
+"""Build ChimeraMX.app (Mixxer until v56) from the installed Blender (macOS). Any Python 3 runs it (Blender's too):
 
-    python3 build/build_app.py [--blender /Applications/Blender.app] [--out ~/Desktop/Mixxer/Mixxer.app] [--test]
+    python3 build/build_app.py [--blender /Applications/Blender.app] [--out ~/Desktop/Mixxer/ChimeraMX.app] [--test]
 
-(--test: "Mixxer Test" in _work/test_app, its own bundle id, not registered and no preferences set up: for GUI tests
-of unfinished work, so Mixxer.app stays as it is.)
+(--test: "ChimeraMX Test", in _work/test_app/Mixxer Test.app, its own bundle id, not registered and no preferences
+set up: for GUI tests of unfinished work, so ChimeraMX.app stays as it is.)
 
-1. copies Blender.app (ditto) -> Mixxer.app
-2. Info.plist: name/id/icon Mixxer, no .blend file claims (your Blender stays the .blend app)
-3. Contents/MacOS/Mixxer: the launcher (own settings folder + --app-template Mixxer), compiled with clang;
+Inside, the app keeps some of the names it had as Mixxer: the launcher Contents/MacOS/Mixxer, the package mixxer,
+its settings folder ~/Library/Application Support/Mixxer, so the tools, tests and settings made for it go on working.
+The app template is ChimeraMX (Mixxer until v57: Blender shows a template's name in File > New).
+
+1. copies Blender.app (ditto) -> ChimeraMX.app
+2. Info.plist: name/id/icon ChimeraMX, no .blend file claims (your Blender stays the .blend app)
+3. Contents/MacOS/Mixxer: the launcher (own settings folder + --app-template ChimeraMX), compiled with clang;
    Contents/MacOS/mixxer-audiotap: the live audio helper (Stream Audio from This Mac)
-4. the Mixxer app template (+ the mixxer package and startup.blend) into the bundled scripts; other templates out
-5. icon (iconutil) and splash
+4. the ChimeraMX app template (+ the mixxer package and startup.blend) into the bundled scripts; other templates out
+5. icon (iconutil, from branding/ChimeraMX.iconset: every size drawn at its size) and splash
 6. packs the stem splitter and the beat tracker: your runtime's site, site_beats and torch_home (about 1.3 GB) into
    Contents/Resources/mixxer_runtime, so the app splits stems and tracks beats on any Mac with nothing to install
    (paths.py looks there when your own runtime lacks them; --no-runtime leaves them out); and Mixxer's own default
@@ -33,6 +37,10 @@ import time
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 TESTED_BLENDER = '5.2.2'                  # the code's workarounds are for this series: a newer one needs testing
+NAME = 'ChimeraMX'                        # what the app is called (v57; Mixxer before)
+APP = NAME + '.app'
+BUNDLE_ID = 'engineering.chimera.mx'      # the Chimera family's ids (ChimeraLink: engineering.chimera.link)
+TEMPLATE = NAME                           # the app template (Blender lists it by name; Mixxer until v57)
 RUNTIME = os.path.expanduser('~/Library/Application Support/Mixxer/runtime')
 PACK = (('site', ('torch', 'demucs')), ('site_beats', ('beat_this',)), ('torch_home', ('hub/checkpoints',)))
 
@@ -126,23 +134,24 @@ def default_prefs(blender_app, dst, work):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--blender', default='/Applications/Blender.app')
-    ap.add_argument('--out', default=os.path.join(ROOT, 'Mixxer.app'))
-    ap.add_argument('--startup', default=os.path.join(ROOT, 'app_template', 'Mixxer', 'startup.blend'))
+    ap.add_argument('--out', default=os.path.join(ROOT, APP))
+    ap.add_argument('--startup', default=os.path.join(ROOT, 'app_template', TEMPLATE, 'startup.blend'))
     ap.add_argument('--test', action='store_true',
-                    help='a test build, "Mixxer Test" (its own bundle id, in _work/test_app unless --out says '
+                    help='a test build, "ChimeraMX Test" (its own bundle id, in _work/test_app unless --out says '
                          'otherwise): not registered with Launch Services and no preferences set up, so GUI tests of '
-                         'unfinished work leave Mixxer.app as it is')
+                         'unfinished work leave ChimeraMX.app as it is')
     ap.add_argument('--runtime', default=RUNTIME,
                     help='the runtime folder to pack (site, site_beats, torch_home); default: yours')
     ap.add_argument('--no-runtime', action='store_true', help='leave the stem splitter and beat tracker out')
     ap.add_argument('--any-blender', action='store_true', help='build on another Blender series anyway (untested)')
     a = ap.parse_args()
     t0 = time.time()
-    if a.test and a.out == os.path.join(ROOT, 'Mixxer.app'):
+    if a.test and a.out == os.path.join(ROOT, APP):
         a.out = os.path.join(ROOT, '_work', 'test_app', 'Mixxer Test.app')
     src_app, out = a.blender, os.path.abspath(os.path.expanduser(a.out))
-    if a.test and os.path.abspath(out) == os.path.abspath(os.path.join(ROOT, 'Mixxer.app')):
-        sys.exit('--test never replaces Mixxer.app')
+    if a.test and os.path.abspath(out) in (os.path.abspath(os.path.join(ROOT, APP)),
+                                           os.path.abspath(os.path.join(ROOT, 'Mixxer.app'))):
+        sys.exit('--test never replaces %s or Mixxer.app' % APP)
     plist = os.path.join(src_app, 'Contents', 'Info.plist')
     if not os.path.isfile(plist):
         sys.exit('No Blender at %s. Install Blender %s, or point --blender at it.' % (src_app, TESTED_BLENDER))
@@ -156,7 +165,7 @@ def main():
     work = os.path.join(ROOT, '_work', 'build_app')
     os.makedirs(work, exist_ok=True)
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    stage = os.path.join(work, 'Mixxer Test.app' if a.test else 'Mixxer.app')
+    stage = os.path.join(work, 'Mixxer Test.app' if a.test else APP)
     if os.path.exists(stage):
         shutil.rmtree(stage)
     # 1 copy
@@ -169,24 +178,25 @@ def main():
     pl = os.path.join(C, 'Info.plist')
     d = plistlib.load(open(pl, 'rb'))
     bver = d.get('CFBundleShortVersionString', ver)
-    d.update({'CFBundleName': 'Mixxer', 'CFBundleDisplayName': 'Mixxer', 'CFBundleExecutable': 'Mixxer',
-              'CFBundleIdentifier': 'com.mixxer.app', 'CFBundleIconFile': 'Mixxer.icns',
+    d.update({'CFBundleName': NAME, 'CFBundleDisplayName': NAME, 'CFBundleExecutable': 'Mixxer',
+              'CFBundleIdentifier': BUNDLE_ID, 'CFBundleIconFile': NAME + '.icns',
               'CFBundleShortVersionString': '1.0', 'CFBundleVersion': '1.0.0',
-              'CFBundleGetInfoString': 'Mixxer 1.0 (Blender %s)' % bver,
-              'NSHumanReadableCopyright': 'Mixxer, built on Blender %s (GPL). Not an official Blender project.' % bver,
-              'NSMicrophoneUsageDescription': 'Mixxer listens to an input device (a microphone, an audio '
-                                              'interface, BlackHole or Loopback) when you stream it into the '
-                                              'visualizers. Nothing is recorded.',
-              'NSAudioCaptureUsageDescription': 'Mixxer listens to what this Mac is playing (SoundCloud, YouTube, '
-                                                'Spotify ...) when you stream it into the visualizers. Nothing is '
-                                                'recorded.',
+              'CFBundleGetInfoString': '%s 1.0 (Blender %s)' % (NAME, bver),
+              'NSHumanReadableCopyright': '%s, built on Blender %s (GPL). Not an official Blender project.'
+                                          % (NAME, bver),
+              'NSMicrophoneUsageDescription': NAME + ' listens to an input device (a microphone, an audio '
+                                                     'interface, BlackHole or Loopback) when you stream it into the '
+                                                     'visualizers. Nothing is recorded.',
+              'NSAudioCaptureUsageDescription': NAME + ' listens to what this Mac is playing (SoundCloud, YouTube, '
+                                                       'Spotify ...) when you stream it into the visualizers. '
+                                                       'Nothing is recorded.',
               'LSApplicationCategoryType': 'public.app-category.music'})
     for k in ('CFBundleIconName', 'CFBundleDocumentTypes', 'UTExportedTypeDeclarations', 'UTImportedTypeDeclarations'):
         d.pop(k, None)
     if a.test:
-        d.update({'CFBundleName': 'Mixxer Test', 'CFBundleDisplayName': 'Mixxer Test',
-                  'CFBundleIdentifier': 'com.mixxer.app.test',
-                  'CFBundleGetInfoString': 'Mixxer Test build (Blender %s)' % bver})
+        d.update({'CFBundleName': NAME + ' Test', 'CFBundleDisplayName': NAME + ' Test',
+                  'CFBundleIdentifier': BUNDLE_ID + '.test',
+                  'CFBundleGetInfoString': '%s Test build (Blender %s)' % (NAME, bver)})
     plistlib.dump(d, open(pl, 'wb'))
     # no second Quick Look thumbnailer for .blend files
     shutil.rmtree(os.path.join(C, 'PlugIns'), ignore_errors=True)
@@ -201,8 +211,8 @@ def main():
     tpl_root = os.path.join(R, 'scripts', 'startup', 'bl_app_templates_system')
     for t in os.listdir(tpl_root):
         shutil.rmtree(os.path.join(tpl_root, t), ignore_errors=True)
-    tpl = os.path.join(tpl_root, 'Mixxer')
-    shutil.copytree(os.path.join(ROOT, 'app_template', 'Mixxer'), tpl,
+    tpl = os.path.join(tpl_root, TEMPLATE)
+    shutil.copytree(os.path.join(ROOT, 'app_template', TEMPLATE), tpl,
                     ignore=shutil.ignore_patterns('__pycache__', '*.pyc', '.DS_Store', 'startup.blend1'))
     shutil.copytree(os.path.join(ROOT, 'src', 'mixxer'), os.path.join(tpl, 'src', 'mixxer'),
                     ignore=shutil.ignore_patterns('__pycache__', '*.pyc', '.DS_Store'))
@@ -210,8 +220,11 @@ def main():
         shutil.copy2(a.startup, os.path.join(tpl, 'startup.blend'))
     # 5 icon + splash
     br = os.path.join(ROOT, 'branding')
-    if os.path.exists(os.path.join(br, 'Mixxer_1024.png')):
-        make_icns(os.path.join(br, 'Mixxer_1024.png'), os.path.join(C, 'Resources', 'Mixxer.icns'), work)
+    if os.path.isdir(os.path.join(br, NAME + '.iconset')):
+        sh('iconutil', '-c', 'icns', os.path.join(br, NAME + '.iconset'),
+           '-o', os.path.join(C, 'Resources', NAME + '.icns'))
+    elif os.path.exists(os.path.join(br, NAME + '_1024.png')):
+        make_icns(os.path.join(br, NAME + '_1024.png'), os.path.join(C, 'Resources', NAME + '.icns'), work)
     for f in ('splash.png', 'splash_2x.png'):
         if os.path.exists(os.path.join(br, f)):
             shutil.copy2(os.path.join(br, f), os.path.join(tpl, f))

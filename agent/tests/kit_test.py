@@ -16,8 +16,10 @@ import bpy
 
 argv = sys.argv[sys.argv.index('--') + 1:]
 SONG0, OUT = argv[0], os.path.abspath(argv[1])
-SRC = argv[argv.index('--src') + 1] if '--src' in argv else os.path.join(
-    bpy.utils.resource_path('LOCAL'), 'scripts', 'startup', 'bl_app_templates_system', 'Mixxer', 'src')
+_TPL = os.path.join(bpy.utils.resource_path('LOCAL'), 'scripts', 'startup', 'bl_app_templates_system')
+SRC = argv[argv.index('--src') + 1] if '--src' in argv else next(
+    (os.path.join(_TPL, t, 'src') for t in ('ChimeraMX', 'Mixxer') if os.path.isdir(os.path.join(_TPL, t))),
+    os.path.join(_TPL, 'ChimeraMX', 'src'))                       # (the template is ChimeraMX since v57)
 HERE = os.path.dirname(os.path.abspath(__file__))
 os.makedirs(OUT, exist_ok=True)
 RES = {'checks': [], 'src': SRC}

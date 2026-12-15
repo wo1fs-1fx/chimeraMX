@@ -586,7 +586,7 @@ class MIXXER_OT_kin_fx(bpy.types.Operator):
 
 
 class KIN_PT_mx_music(bpy.types.Panel):
-    """Kinetic's effects on the song: Mixxer's channels drive them"""
+    """Kinetic's effects on the song: ChimeraMX's channels drive them"""
     bl_space_type = 'VIEW_3D'
     bl_region_type = 'UI'
     bl_category = 'Kinetic'

@@ -461,7 +461,7 @@ def draw_box(layout, context):
 
 
 class MIXXER_OT_ss_connect(bpy.types.Operator):
-    """Open this StemSync scene in the Studio: Mixxer analyses its audio and its AUDIO_CTRL channels become the
+    """Open this StemSync scene in the Studio: ChimeraMX analyses its audio and its AUDIO_CTRL channels become the
     Mixer's sends (gains), with mute / solo, Audio FX and Visual FX acting on them. Its channels, objects, camera,
     frame range and render settings stay as they are"""
     bl_idname = 'mixxer.ss_connect'

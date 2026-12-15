@@ -104,7 +104,7 @@ def draw(layout, context, compact=False):
     busy = running()
     col = layout.column(align=True)
     if not compact:
-        col.label(text="Every song in your song folder: Beat This! (mix and drums), Mixxer's", icon='INFO')
+        col.label(text="Every song in your song folder: Beat This! (mix and drums), ChimeraMX's", icon='INFO')
         col.label(text='own tracker and the tempo in its file name, against the tempo in use', icon='BLANK1')
     row = col.row(align=True)
     row.scale_y = 1.2
@@ -133,16 +133,16 @@ def _done(scene, job, st):
 
 
 class MIXXER_OT_tempo_check(bpy.types.Operator):
-    """Check the tempo of every song in your song folder: Beat This! on the mix and on the drums stem, Mixxer's own
-    tracker and the tempo in the file name, against the tempo Mixxer uses. Runs in the background and only reads
-    the songs (a report goes into Mixxer's Application Support folder)"""
+    """Check the tempo of every song in your song folder: Beat This! on the mix and on the drums stem, ChimeraMX's own
+    tracker and the tempo in the file name, against the tempo ChimeraMX uses. Runs in the background and only reads
+    the songs (a report goes into ChimeraMX's Application Support folder)"""
     bl_idname = 'mixxer.tempo_check'
     bl_label = 'Tempo Check'
 
     def execute(self, context):
         sc = context.scene
         if jobs.busy(sc) or running():
-            self.report({'WARNING'}, 'Mixxer is still working: try again when it is done')
+            self.report({'WARNING'}, 'ChimeraMX is still working: try again when it is done')
             return {'CANCELLED'}
         root = song_root(sc)
         if not os.path.isdir(root):
@@ -172,7 +172,7 @@ class MIXXER_OT_tempo_check_show(bpy.types.Operator):
         L = self.layout
         L.label(text='Tempo Check of %s  ·  %s  ·  %s' % (rep.get('root', '?'), rep.get('when', ''), summary(rep)),
                 icon='VIEWZOOM')
-        L.label(text="Tempos in BPM. Name: the tempo in the file name. Own: Mixxer's own tracker. Mix, Drums: "
+        L.label(text="Tempos in BPM. Name: the tempo in the file name. Own: ChimeraMX's own tracker. Mix, Drums: "
                      "Beat This! on each. Project: the tempo in use", icon='INFO')
         widths = (11.0, 2.6, 2.6, 2.6, 2.6, 4.6, 5.0)
         heads = ('Song', 'Name', 'Own', 'Mix', 'Drums', 'Project', '')

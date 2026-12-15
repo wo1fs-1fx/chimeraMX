@@ -16,7 +16,7 @@ from .sep import extras
 
 
 class MIXXER_OT_install_extra(bpy.types.Operator):
-    """Install an optional analysis model into Mixxer's own runtime folder (asks first: its license and size)"""
+    """Install an optional analysis model into ChimeraMX's own runtime folder (asks first: its license and size)"""
     bl_idname = 'mixxer.install_extra'
     bl_label = 'Install Optional Model'
     key: StringProperty(default='basic_pitch')
@@ -38,14 +38,14 @@ class MIXXER_OT_install_extra(bpy.types.Operator):
         col.label(text='License: %s' % m.get('license', '?'), icon='COPY_ID')
         col.label(text='About %d MB into %s' % (m.get('mb', 0), os.path.join('runtime', m.get('site', ''))),
                   icon='FILE_FOLDER')
-        col.label(text='Runs in the background (Cancel stops it); Mixxer works on without it', icon='BLANK1')
+        col.label(text='Runs in the background (Cancel stops it); ChimeraMX works on without it', icon='BLANK1')
 
     def execute(self, context):
         m = extras.info(self.key)
         if m is None:
             return {'CANCELLED'}
         if jobs.busy(context.scene):
-            self.report({'WARNING'}, 'Mixxer is busy: try again when it is done')
+            self.report({'WARNING'}, 'ChimeraMX is busy: try again when it is done')
             return {'CANCELLED'}
         if self.key == 'clap' and not paths.splitter_installed():
             self.report({'WARNING'}, 'CLAP runs on the stem splitter\'s PyTorch: install the stem splitter first')

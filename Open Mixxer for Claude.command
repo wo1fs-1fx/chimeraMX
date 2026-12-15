@@ -6,11 +6,13 @@ D="$(cd "$(dirname "$0")" && pwd)"
 PORT="${MIXXER_MCP_PORT:-9877}"
 ON="$D/agent/mcp/mixxer_mcp.py"
 APP=""
-for A in "$D/Mixxer.app" "/Applications/Mixxer.app" "$HOME/Applications/Mixxer.app" "$HOME/Desktop/Mixxer/Mixxer.app"; do
+for A in "$D/ChimeraMX.app" "/Applications/ChimeraMX.app" "$HOME/Applications/ChimeraMX.app" \
+         "$HOME/Desktop/Mixxer/ChimeraMX.app" "$D/Mixxer.app" "/Applications/Mixxer.app" \
+         "$HOME/Applications/Mixxer.app" "$HOME/Desktop/Mixxer/Mixxer.app"; do   # (ChimeraMX: Mixxer until v56)
   if [ -x "$A/Contents/MacOS/Mixxer" ]; then APP="$A"; break; fi
 done
 if [ -z "$APP" ]; then
-  echo "Mixxer.app is not next to this file, nor in Applications. Put this file's folder beside Mixxer.app."; exit 1
+  echo "ChimeraMX.app is not next to this file, nor in Applications. Put this file's folder beside ChimeraMX.app."; exit 1
 fi
 if [ ! -f "$ON" ]; then
   echo "agent/mcp/mixxer_mcp.py is not next to this file ($ON): keep this file inside the Mixxer folder."; exit 1

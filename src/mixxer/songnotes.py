@@ -28,7 +28,7 @@ STATE = 'mixxer_notes'
 KEY = 'basic_pitch'
 CHANNELS = ('bass_note', 'bass_pitch')
 SOURCES = [('basic_pitch', 'Basic Pitch', 'The notes Spotify\'s Basic Pitch model found'),
-           ('own', 'Mixxer\'s own', 'The notes Mixxer\'s own tracker found (no model)')]
+           ('own', 'ChimeraMX\'s own', 'The notes ChimeraMX\'s own tracker found (no model)')]
 LABEL = {k: lab for k, lab, _ in SOURCES}
 DESC = {'bass_note': 'A hit on every new bass note (its loudness), fading after a quarter of a second',
         'bass_pitch': 'Where the bass note sits in the song\'s bass range: 0 lowest .. 1 highest'}
@@ -341,14 +341,14 @@ def _poll_song(cls, context):
         cls.poll_message_set('This song has no bass stem (it came as one mix): split it first (Track > Stems)')
         return False
     if jobs.busy(sc):
-        cls.poll_message_set('Mixxer is busy')
+        cls.poll_message_set('ChimeraMX is busy')
         return False
     return True
 
 
 class MIXXER_OT_bass_notes_find(bpy.types.Operator):
     """Find the notes the bass stem plays and make the bass_note and bass_pitch channels (Basic Pitch when it's
-    installed, and Mixxer's own tracker)"""
+    installed, and ChimeraMX's own tracker)"""
     bl_idname = 'mixxer.bass_notes_find'
     bl_label = 'Find Bass Notes'
 
@@ -458,7 +458,7 @@ def _draw_panel(layout, context):
     row.operator('mixxer.bass_notes_find', text='Find Again' if srcs else 'Find Bass Notes', icon='VIEWZOOM')
     if not installed():
         box = layout.box()
-        box.label(text='Basic Pitch isn\'t installed: Mixxer\'s own tracker finds the notes', icon='INFO')
+        box.label(text='Basic Pitch isn\'t installed: ChimeraMX\'s own tracker finds the notes', icon='INFO')
         op = box.operator('mixxer.install_extra', text='Install Basic Pitch (about 22 MB, Apache-2.0)',
                           icon='IMPORT')
         op.key = KEY

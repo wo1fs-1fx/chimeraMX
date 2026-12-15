@@ -33,7 +33,7 @@ STATE = 'mixxer_feel'
 META = {'intensity': {'name': 'intensity', 'kind': 'FEEL', 'source': 'feel'},
         'feel': {'name': 'feel', 'kind': 'FEEL', 'source': 'feel'},
         'feel_bar': {'name': 'feel_bar', 'kind': 'FEEL', 'source': 'feel'}}
-FACTOR_ITEMS = [('0', 'Auto', 'Mixxer decides from the drums and the tempo'),
+FACTOR_ITEMS = [('0', 'Auto', 'ChimeraMX decides from the drums and the tempo'),
                 ('1', 'As tracked', 'Feels like the tracked tempo'),
                 ('0.5', 'Half time', 'Feels half as fast as the tracked tempo'),
                 ('2', 'Double time', 'Feels twice as fast as the tracked tempo')]
@@ -616,7 +616,7 @@ def _sel_index(context, index):
 
 
 class MIXXER_OT_feel_set(bpy.types.Operator):
-    """How fast this section feels: Mixxer's choice (Auto), as tracked, half time or double time"""
+    """How fast this section feels: ChimeraMX's choice (Auto), as tracked, half time or double time"""
     bl_idname = 'mixxer.feel_set'
     bl_label = 'Section Feel'
     bl_options = {'REGISTER', 'UNDO'}
@@ -646,14 +646,14 @@ class MIXXER_OT_feel_mark(bpy.types.Operator):
 
 
 class MIXXER_OT_feel_weights(bpy.types.Operator):
-    """The intensity's weights: use the ones the comparison suggests, go back to Mixxer's own, or make this song's
+    """The intensity's weights: use the ones the comparison suggests, go back to ChimeraMX's own, or make this song's
     the default for new songs"""
     bl_idname = 'mixxer.feel_weights'
     bl_label = 'Intensity Weights'
     bl_options = {'REGISTER', 'UNDO'}
     action: EnumProperty(items=[('USE_FIT', 'Use the Suggested Weights', ''),
                                 ('USE_FIT_ALL', 'Use the Weights Fitted on All Marked Songs', ''),
-                                ('RESET', 'Mixxer\'s Own Weights', ''),
+                                ('RESET', 'ChimeraMX\'s Own Weights', ''),
                                 ('DEFAULT', 'Make Default for New Songs', '')])
 
     def execute(self, context):
@@ -835,7 +835,7 @@ def _draw_panel(layout, context):
     box.label(text='Compare with your ears', icon='OUTLINER_OB_SPEAKER')
     if not rep.get('marked'):
         box.label(text='Mark sections S / M / F (Slow, Medium, Fast) here or in the Studio\'s', icon='BLANK1')
-        box.label(text='Feel track: Mixxer tells you how well the intensity matches', icon='BLANK1')
+        box.label(text='Feel track: ChimeraMX tells you how well the intensity matches', icon='BLANK1')
     else:
         rho = rep.get('rho')
         box.label(text='%d marked: %d agree, %d within one step%s' % (

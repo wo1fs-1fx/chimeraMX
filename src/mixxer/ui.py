@@ -11,7 +11,7 @@ from . import (bake, extras_ui, gallery, jobs, logicui, paths, presets, shots_ui
                studio, tempo_ui, transport)
 from .viz import envs, layers, materials, modulate, scene as stage
 
-CAT = 'Mixxer'
+CAT = 'ChimeraMX'
 
 
 def _song(scene):
@@ -63,7 +63,7 @@ def _fmt_build(t):
 def build_label():
     """'Mixxer build Oct 13 05:40': when the newest source file of the running Mixxer was written (the app copies
     them as they are), so it is easy to tell which build is running."""
-    return 'Mixxer build ' + _fmt_build(_RUNNING)
+    return 'ChimeraMX build ' + _fmt_build(_RUNNING)
 
 
 def newer_build():
@@ -78,7 +78,7 @@ def newer_build():
     return _fmt_build(d) if _RUNNING and d > _RUNNING + 2.0 else None
 
 
-UPDATE_TEXT = 'Mixxer was updated: quit Mixxer and open it again to use the new version'
+UPDATE_TEXT = 'ChimeraMX was updated: quit ChimeraMX and open it again to use the new version'
 
 
 def draw_update_note(layout):
@@ -88,17 +88,17 @@ def draw_update_note(layout):
         return
     box = layout.box()
     box.alert = True
-    box.label(text='Mixxer was updated (build %s)' % nb, icon='ERROR')
-    box.label(text='Quit Mixxer and open it again to use it', icon='BLANK1')
+    box.label(text='ChimeraMX was updated (build %s)' % nb, icon='ERROR')
+    box.label(text='Quit ChimeraMX and open it again to use it', icon='BLANK1')
 
 
-SECTIONS = [('SONG', 'Song', 'Import, play and what Mixxer found in the song', 'SOUND'),
+SECTIONS = [('SONG', 'Song', 'Import, play and what ChimeraMX found in the song', 'SOUND'),
             ('LOOK', 'Look', 'Looks, accent colour and environment', 'SHADING_RENDERED'),
             ('LAYERS', 'Visualizers', 'The visualizer layers, their sliders and what drives them', 'GEOMETRY_NODES'),
             ('LIGHT', 'Light & Post', 'Fog, floor, lights and the post grade', 'LIGHT'),
             ('CAMERA', 'Camera', 'The beat camera', 'CAMERA_DATA'),
             ('STUDIO', 'Studio', 'Stems, hit detection, tempo and sections', 'NLA'),
-            ('ALL', 'All', 'Every Mixxer panel', 'COLLAPSEMENU')]
+            ('ALL', 'All', 'Every ChimeraMX panel', 'COLLAPSEMENU')]
 
 
 def _redraw_sidebars(self, context):
@@ -224,7 +224,7 @@ def draw_views(self, context):
     row = L.row(align=True)
     row.scale_y = 1.3
     if _in_studio(context):
-        row.operator('mixxer.open_studio', text='Back to Mixxer', icon='LOOP_BACK').back = True
+        row.operator('mixxer.open_studio', text='Back to ChimeraMX', icon='LOOP_BACK').back = True
     else:
         row.operator('mixxer.open_studio', text='Open Studio', icon='NLA')
     col = L.column(align=True)
@@ -442,7 +442,7 @@ def draw_library(self, context):
     elif tab == 'SETS':
         from . import ssbridge
         if ssbridge.connected(sc):
-            _wrap(L, 'A StemSync scene keeps its own set, lights and camera: the sets are for Mixxer\'s own stage.',
+            _wrap(L, 'A StemSync scene keeps its own set, lights and camera: the sets are for ChimeraMX\'s own stage.',
                   icon='INFO')
         _env_grid(L, context)
         c = envs.ctrl()
@@ -943,7 +943,7 @@ def _has_settings(context):
 
 
 SPECS = [
-    Spec('song', 'Mixxer', 'SONG', draw_song, icon='SOUND', sidebar_all=True, props_all=True),
+    Spec('song', 'ChimeraMX', 'SONG', draw_song, icon='SOUND', sidebar_all=True, props_all=True),
     Spec('song_options', 'Import Options', 'SONG', draw_song_options, parent='song', closed=True),
     Spec('song_models', 'Optional Models', 'SONG', _wrap_draw(lambda L, c: extras_ui.draw(L, c)), parent='song',
          closed=True),
@@ -1074,9 +1074,9 @@ _WORDMARK = {'levels': None, 'tried': False}
 
 
 def _wordmark_levels():
-    """The Mixxer logo (assets/wordmark.npz: v26's chrome logo from branding/Mixxer_logo.png, premultiplied RGBA rows
-    bottom-up; build/make_logo_npz.py) as GPU textures: full size plus halved copies, so a small viewport draws a small
-    texture instead of aliasing a big one. Loaded once."""
+    """The logo (assets/wordmark.npz: v57's ChimeraMX mark and name, branding/ChimeraMX_logo.png, premultiplied RGBA
+    rows bottom-up; build/make_chimera_brand.py --wordmark) as GPU textures: full size plus halved copies, so a small
+    viewport draws a small texture instead of aliasing a big one. Loaded once."""
     if not _WORDMARK['tried']:
         _WORDMARK['tried'] = True
         try:
@@ -1133,8 +1133,41 @@ def _draw_wordmark(cx, y_bottom, width):
     return dh
 
 
+def _round_rect(x0, y0, x1, y1, r, n=8):
+    """Points round a rounded rectangle (r: the corners' radius), counter-clockwise, the first not repeated."""
+    import math
+    r = max(0.0, min(r, (x1 - x0) / 2, (y1 - y0) / 2))
+    pts = []
+    for ccx, ccy, a0 in ((x1 - r, y0 + r, -90), (x1 - r, y1 - r, 0), (x0 + r, y1 - r, 90), (x0 + r, y0 + r, 180)):
+        for i in range(n + 1):
+            a = math.radians(a0 + 90.0 * i / n)
+            pts.append((ccx + r * math.cos(a), ccy + r * math.sin(a)))
+    return pts
+
+
+def _dashes(path, dash, gap):
+    """A dashed line along a closed path -> the dashes' end points, in pairs (for a LINES batch)."""
+    import math
+    out, on, left = [], True, dash
+    for (ax, ay), (bx, by) in zip(path, path[1:] + path[:1]):
+        seg = math.hypot(bx - ax, by - ay)
+        t = 0.0
+        while seg - t > 1e-6:
+            step = min(left, seg - t)
+            if on:
+                out += [(ax + (bx - ax) * t / seg, ay + (by - ay) * t / seg),
+                        (ax + (bx - ax) * (t + step) / seg, ay + (by - ay) * (t + step) / seg)]
+            t += step
+            left -= step
+            if left <= 1e-6:
+                on = not on
+                left = dash if on else gap
+    return out
+
+
 def _draw_overlay():
-    """The welcome / drop zone while no song is loaded (wordmark + 'DROP AUDIO HERE'), and progress while working."""
+    """The welcome / drop zone while no song is loaded (the logo over 'Drop a song here'), and progress while working.
+    v57: drawn as chimeraFX draws a drop hint, a rounded box on the well with a dashed edge, in sentence case."""
     import blf
     import gpu
     from gpu_extras.batch import batch_for_shader
@@ -1160,17 +1193,17 @@ def _draw_overlay():
         title = (st.status or 'Working...')[:80]
         sub = '%d%%' % int(100 * st.progress)
     elif ss:                     # a StemSync scene: a small note at the bottom, the scene stays in view
-        title = 'STEMSYNC SCENE'
-        sub = 'Mixxer menu > Open StemSync Scene in the Studio (or drop its song / stems here)'
+        title = 'StemSync scene'
+        sub = 'ChimeraMX menu > Open StemSync Scene in the Studio (or drop its song / stems here)'
         cy = 90 * ui
     else:
-        title = 'DROP AUDIO HERE'
-        sub = 'a song, or its stems (Logic exports work)'
+        title = 'Drop a song here'
+        sub = 'or its stems (Logic exports work)'
     bw, bh = min(w - 40, (640 if ss else 560) * ui), (90 if ss else 120) * ui
     x0, y0 = cx - bw / 2, cy - bh / 2
     if not has_song and not ss and h > 360 * ui:
-        # the Mixxer logo above the box (v26: the chrome logo, about as tall as wide): as big as the space above the
-        # box allows, at most 300 points tall
+        # the logo above the box (v57: ChimeraMX's mark and name, about five times as wide as tall; v26 to v56 the
+        # Mixxer logos): as big as the space above the box allows, at most half the view wide and 300 points tall
         lv = _wordmark_levels()
         if lv:
             aspect = lv[0][0] / float(lv[0][1])
@@ -1180,31 +1213,35 @@ def _draw_overlay():
                 _draw_wordmark(cx, y0 + bh + 14 * ui, lh * aspect)
     sh = gpu.shader.from_builtin('UNIFORM_COLOR')
     gpu.state.blend_set('ALPHA')
-    verts = _quad(x0, y0, x0 + bw, y0 + bh)
-    b = batch_for_shader(sh, 'TRIS', {'pos': verts}, indices=[(0, 1, 2), (0, 2, 3)])
+    pts = _round_rect(x0, y0, x0 + bw, y0 + bh, 12 * ui)
+    fan = [(cx, y0 + bh / 2)] + pts
+    b = batch_for_shader(sh, 'TRIS', {'pos': fan},
+                         indices=[(0, i, i + 1) for i in range(1, len(pts))] + [(0, len(pts), 1)])
     sh.bind()
-    sh.uniform_float('color', (0.02, 0.02, 0.025, 0.72))
+    sh.uniform_float('color', (0.082, 0.094, 0.102, 0.82))      # the well (theme.WELL)
     b.draw(sh)
-    line = batch_for_shader(sh, 'LINE_STRIP', {'pos': verts + [verts[0]]})
-    sh.uniform_float('color', (0.78, 0.8, 0.84, 0.85))          # silver, like the chrome logo
-    line.draw(sh)
+    segs = _dashes(pts, 7 * ui, 5 * ui)
+    if segs:
+        line = batch_for_shader(sh, 'LINES', {'pos': segs})
+        sh.uniform_float('color', (0.855, 0.867, 0.878, 0.45))  # silver (theme.SILVER), dashed: a drop hint
+        line.draw(sh)
     if busy:
         pw = (bw - 40 * ui) * max(0.0, min(1.0, st.progress))
         py = y0 + 22 * ui
         pb = batch_for_shader(sh, 'TRIS', {'pos': _quad(x0 + 20 * ui, py, x0 + 20 * ui + pw, py + 6 * ui)},
                               indices=[(0, 1, 2), (0, 2, 3)])
-        sh.uniform_float('color', (1.0, 0.16, 0.04, 0.95))
+        sh.uniform_float('color', (1.0, 0.314, 0.314, 0.95))     # ChimeraMX's red (theme.RED)
         pb.draw(sh)
     gpu.state.blend_set('NONE')
     blf.size(font, 22 * ui if not busy else 15 * ui)
     tw, th = blf.dimensions(font, title)
     blf.position(font, cx - tw / 2, cy + 8 * ui, 0)
-    blf.color(font, 0.95, 0.93, 0.9, 1.0)
+    blf.color(font, 0.855, 0.867, 0.878, 1.0)                    # silver
     blf.draw(font, title)
     blf.size(font, 12 * ui)
     tw, th = blf.dimensions(font, sub)
     blf.position(font, cx - tw / 2, cy - 22 * ui, 0)
-    blf.color(font, 0.75, 0.72, 0.7, 1.0)
+    blf.color(font, 0.561, 0.588, 0.616, 1.0)                    # pewter
     blf.draw(font, sub)
 
 

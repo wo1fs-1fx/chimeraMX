@@ -12,7 +12,7 @@ _MENU_ADDED = False
 
 
 class MIXXER_MT_menu(bpy.types.Menu):
-    bl_label = 'Mixxer'
+    bl_label = 'ChimeraMX'
     bl_idname = 'MIXXER_MT_menu'
 
     def draw(self, context):
@@ -38,7 +38,7 @@ class MIXXER_MT_menu(bpy.types.Menu):
         L.menu('MIXXER_MT_views', icon='IPO_SINE')
         L.separator()
         if paths.splitter_bundled():
-            L.label(text='Stem splitter: packed into Mixxer', icon='CHECKMARK')
+            L.label(text='Stem splitter: packed into ChimeraMX', icon='CHECKMARK')
         else:
             L.operator('mixxer.install_splitter', icon='IMPORT')
         if context.scene.get('mixxer_inputs'):
@@ -48,7 +48,7 @@ class MIXXER_MT_menu(bpy.types.Menu):
             L.operator('mixxer.reanalyze', text='Drums in One Stem' if split else 'Split Drums (DrumSep)',
                        icon='MOD_EXPLODE').action = 'DRUMS_OFF' if split else 'DRUMS_ON'
         if paths.beats_bundled() and paths.beat_this_installed():
-            L.label(text='Beat This! (neural beats): packed into Mixxer', icon='CHECKMARK')
+            L.label(text='Beat This! (neural beats): packed into ChimeraMX', icon='CHECKMARK')
         else:
             L.operator('mixxer.install_beats', text='Install Beat This! (neural beats)' if not
                        paths.beat_this_installed() else 'Reinstall Beat This!', icon='IMPORT')
@@ -109,6 +109,11 @@ def _on_load(_dummy):
         legacy.clean()
     except Exception as e:
         print('Mixxer legacy clean-up:', e)
+    try:                                   # (v57: Mixxer is ChimeraMX - the main workspace's name)
+        from . import workspace
+        workspace.rename_legacy()
+    except Exception as e:
+        print('ChimeraMX load_post: names:', e)
     try:
         if layers.layer_objects():
             groups.ensure_all()

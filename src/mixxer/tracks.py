@@ -626,7 +626,7 @@ class MIXXER_OT_drop_sounds(bpy.types.Operator):
 
 class MIXXER_FH_tracks(bpy.types.FileHandler):
     bl_idname = 'MIXXER_FH_tracks'
-    bl_label = 'Mixxer: add as audio tracks'
+    bl_label = 'ChimeraMX: add as audio tracks'
     bl_import_operator = 'mixxer.drop_sounds'
     bl_file_extensions = ';'.join(EXTS)
 

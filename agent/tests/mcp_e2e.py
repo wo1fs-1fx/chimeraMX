@@ -4,7 +4,7 @@
 Mixxer has to be up with its MCP add-on awake on the port: the app opened with
 'Open Mixxer for Claude', or headless:
 
-    "<...>/Mixxer.app/Contents/MacOS/Mixxer" --app-template Mixxer -b --online-mode \
+    "<...>/ChimeraMX.app/Contents/MacOS/Mixxer" --app-template ChimeraMX -b --online-mode \
         --python agent/mcp/mixxer_mcp.py --command blender_mcp --port 9877
 
 Then, with any Python 3:
@@ -73,7 +73,7 @@ try:
     ok, ans = c.code(WHO)
     who = ans.get('result', {}) if isinstance(ans, dict) else {}
     check('it is Mixxer on the other end: its own Blender, its add-on loaded', ok and who.get('mixxer') and
-          'Mixxer' in str(who.get('binary')), ans)
+          any(n in str(who.get('binary')) for n in ('ChimeraMX', 'Mixxer')), ans)
     check('the window is there' if GUI else 'a headless Mixxer', ok and who.get('background') is (not GUI), who)
     ok, st = kit(c, 'mk.status()')
     check('the kit loads in it: status()', ok and st and st.get('kit') and 'Mixxer' in st['app']['settings'], st)

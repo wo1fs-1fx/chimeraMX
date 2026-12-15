@@ -200,7 +200,7 @@ def _import(path):
         if not hasattr(bpy.ops.import_scene, 'gltf'):
             addon_utils.enable('io_scene_gltf2', default_set=False)
         return bpy.ops.import_scene.gltf(filepath=path)
-    raise ValueError('Not a 3D file Mixxer reads: %s' % ext)
+    raise ValueError('Not a 3D file ChimeraMX reads: %s' % ext)
 
 
 def load_model(path, context=None):
@@ -368,7 +368,7 @@ class MIXXER_OT_load_picture(Operator):
 
 class MIXXER_FH_model(FileHandler):
     bl_idname = 'MIXXER_FH_model'
-    bl_label = 'Mixxer: use in the Look'
+    bl_label = 'ChimeraMX: use in the Look'
     bl_import_operator = 'mixxer.load_model'
     bl_file_extensions = ';'.join(MODEL_EXTS)
 

@@ -106,7 +106,7 @@ def start_import(context, file_paths, hint_bpm=None, downbeat_time=None, force_m
     st = sc.mixxer
     if jobs.busy(sc):
         if report:
-            report({'WARNING'}, 'Mixxer is still working on the last drop')
+            report({'WARNING'}, 'ChimeraMX is still working on the last drop')
         return {'CANCELLED'}
     try:                                    # a song replaces live mode (which puts the scene back first)
         from . import live
@@ -320,7 +320,7 @@ def _active_layer(context):
 
 # ------------------------------------------------------------------------------------ import / drop
 class MIXXER_OT_import_audio(Operator):
-    """Load a song (or stems) into Mixxer: split, analyse and build the visualizers"""
+    """Load a song (or stems) into ChimeraMX: split, analyse and build the visualizers"""
     bl_idname = 'mixxer.import_audio'
     bl_label = 'Import Audio'
     bl_options = {'REGISTER'}
@@ -348,7 +348,7 @@ class MIXXER_OT_import_audio(Operator):
 
 
 class MIXXER_OT_import_song(Operator):
-    """Import a song (one file, the full mix): Mixxer splits it into stems on the Apple GPU and analyses it"""
+    """Import a song (one file, the full mix): ChimeraMX splits it into stems on the Apple GPU and analyses it"""
     bl_idname = 'mixxer.import_song'
     bl_label = 'Import Song'
     bl_options = {'REGISTER'}
@@ -464,7 +464,7 @@ class MIXXER_OT_stem_roles(Operator):
 
 class MIXXER_FH_audio(bpy.types.FileHandler):
     bl_idname = 'MIXXER_FH_audio'
-    bl_label = 'Mixxer: song or stems'
+    bl_label = 'ChimeraMX: song or stems'
     bl_import_operator = 'mixxer.import_audio'
     bl_file_extensions = ';'.join(AUDIO_EXTS)
 
@@ -542,7 +542,7 @@ class MIXXER_OT_reanalyze(Operator):
                     '(lower = closer; not a quality score)' % r)
         return {'SET_BPM': 'Type an exact tempo: a steady grid at exactly that BPM',
                 'ROUND': 'Snap the tempo to the nearest whole BPM (e.g. 81.88 -> 82)',
-                'RESET': "Back to Mixxer's own tempo, bar 1 and 4/4 (and the detected tempo map)"}.get(
+                'RESET': "Back to ChimeraMX's own tempo, bar 1 and 4/4 (and the detected tempo map)"}.get(
                     props.action, '') or \
             next((i.description for i in props.bl_rna.properties['action'].enum_items
                   if i.identifier == props.action), '')
@@ -744,7 +744,7 @@ class MIXXER_OT_import_tempo_map(Operator):
 
 
 class MIXXER_OT_install_beats(Operator):
-    """Download Beat This! (the neural beat and downbeat tracker, about 80 MB) into Mixxer's own folder: a
+    """Download Beat This! (the neural beat and downbeat tracker, about 80 MB) into ChimeraMX's own folder: a
     cross-check of the beat grid and bar 1, and the tempo map's downbeats and time signatures"""
     bl_idname = 'mixxer.install_beats'
     bl_label = 'Install Beat This!'
@@ -758,7 +758,7 @@ class MIXXER_OT_install_beats(Operator):
 
 
 class MIXXER_OT_cancel(Operator):
-    """Stop the running Mixxer job"""
+    """Stop the running ChimeraMX job"""
     bl_idname = 'mixxer.cancel'
     bl_label = 'Cancel'
 
@@ -773,7 +773,7 @@ class MIXXER_OT_cancel(Operator):
 
 
 class MIXXER_OT_install_splitter(Operator):
-    """Download PyTorch, Demucs and Beat This! (about 430 MB) into Mixxer's own folder, so it can split songs into
+    """Download PyTorch, Demucs and Beat This! (about 430 MB) into ChimeraMX's own folder, so it can split songs into
     stems and find their beats"""
     bl_idname = 'mixxer.install_splitter'
     bl_label = 'Install Stem Splitter'

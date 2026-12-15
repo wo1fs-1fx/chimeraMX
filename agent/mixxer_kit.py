@@ -1174,7 +1174,7 @@ def long_render(out=None, name=None, start=None, end=None, percent=None, size=No
     if not blend:
         return {'started': False, 'why': 'the project is not saved yet: save_project(path) first'}
     if app is None or not os.path.isfile(tool):
-        return {'started': False, 'why': 'needs Mixxer.app and agent/render_song.py (%r, %r)' % (app, tool)}
+        return {'started': False, 'why': 'needs ChimeraMX.app and agent/render_song.py (%r, %r)' % (app, tool)}
     cmd = [sys.executable, '-B', tool, blend, '--app', app, '--out', out, '--name', name, '--chunk',
            str(int(chunk))]               # (-B: this Python is the app's own; it writes nothing into the app)
     for flag, v in (('--start', start), ('--end', end), ('--percent', percent), ('--size', size),

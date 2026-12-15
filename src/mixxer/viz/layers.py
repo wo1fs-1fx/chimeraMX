@@ -672,7 +672,7 @@ CAM_BAND.update({'HOLO_STACK': (-10, 60), 'COMETS': (5, 75), 'ASCII': (-5, 35), 
                  'PHOSPHOR': (-10, 40)})
 CAM_FRONT.update({'ASCII': 50, 'SIGIL': 60, 'THORN_HALO': 70, 'PHOSPHOR': 60})
 # the Looks panel's sections
-LOOK_GROUPS = [('Mixxer', [k for k in LOOKS if k not in ('HOLO_STACK', 'COMETS', 'ASCII', 'NUMBERS', 'SIGIL',
+LOOK_GROUPS = [('ChimeraMX', [k for k in LOOKS if k not in ('HOLO_STACK', 'COMETS', 'ASCII', 'NUMBERS', 'SIGIL',
                                                         'THORN_HALO', 'CANDLES', 'STIPPLE', 'PHOSPHOR')]),
                ('Max Hay', ['HOLO_STACK']), ('Ducky 3D', ['COMETS']), ('CGMatter', ['ASCII', 'NUMBERS']),
                ('Y2K', ['SIGIL', 'THORN_HALO']), ('XVNI', ['CANDLES']), ('wo1fs', ['STIPPLE', 'PHOSPHOR'])]

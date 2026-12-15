@@ -93,8 +93,8 @@ def _render_progress(j):
 # v31: a job that builds into the scene ends in an undo step of its own. The scene is built in a timer, which
 # pushes none: without it the first Command-Z after a song came in (a preset clicked, say) went back past the whole
 # import, to the empty drop zone.
-UNDO_KINDS = {'analysis': 'Mixxer: the song', 'channels': 'Mixxer: the song\'s channels',
-              'notes': 'Mixxer: bass notes'}
+UNDO_KINDS = {'analysis': 'ChimeraMX: the song', 'channels': 'ChimeraMX: the song\'s channels',
+              'notes': 'ChimeraMX: bass notes'}
 
 
 def _undo_push(msg):

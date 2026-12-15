@@ -129,7 +129,7 @@ def split_model(job, st, out, mix, model, lo, hi):
         st.set('split', hi, 'Using the stems split earlier (%s)' % m['label'])
         return lst['stems'], dict(lst['info'], reused=True)
     if not separate.available(job.get('sep_site')):
-        raise RuntimeError('The stem splitter is not installed yet (Mixxer > Stems > Install).')
+        raise RuntimeError('The stem splitter is not installed yet (ChimeraMX > Stems > Install).')
     if m['family'] != 'demucs' and not models.weights_present(_runtime(job), model):
         _ensure_weights(job, st, model, lo, lo + (hi - lo) * 0.3)
         lo = lo + (hi - lo) * 0.3
@@ -234,7 +234,7 @@ def split_drums(job, st, out, items, base):
         st.set('split', base + 0.05, 'Using the drum pieces split earlier')
         return lst['stems'], dict(lst['info'], reused=True)
     if not separate.available(job.get('sep_site')):
-        raise RuntimeError('The stem splitter is not installed yet (Mixxer > Stems > Install).')
+        raise RuntimeError('The stem splitter is not installed yet (ChimeraMX > Stems > Install).')
     lo, hi = base, base + 0.06
     if not models.weights_present(_runtime(job), models.DRUMSEP):
         _ensure_weights(job, st, models.DRUMSEP, lo, lo + 0.02)

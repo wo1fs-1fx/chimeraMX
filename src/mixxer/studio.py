@@ -570,7 +570,7 @@ class MIXXER_OT_redetect(bpy.types.Operator):
             self.report({'ERROR'}, "This song's analysis folder is missing: drop the song again")
             return {'CANCELLED'}
         if jobs.busy(sc):
-            self.report({'WARNING'}, 'Mixxer is busy')
+            self.report({'WARNING'}, 'ChimeraMX is busy')
             return {'CANCELLED'}
         meta = song(sc).get('channels', {}).get(st.channel)
         if not meta:
@@ -600,7 +600,7 @@ class MIXXER_OT_redetect(bpy.types.Operator):
 
 
 class MIXXER_OT_detect_reset(bpy.types.Operator):
-    """Put this channel back to Mixxer's own detection"""
+    """Put this channel back to ChimeraMX's own detection"""
     bl_idname = 'mixxer.detect_reset'
     bl_label = 'Reset Channel'
 

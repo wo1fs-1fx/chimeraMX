@@ -7,7 +7,7 @@
  *   config/userpref.blend  = Contents/Resources/mixxer_userpref.blend the first time (a Mac Mixxer never ran on:
  *                            Mixxer's own defaults, no splash or Quick Setup screen; never replaces preferences)
  *   BLENDER_CUSTOM_SPLASH  = Contents/Resources/mixxer_splash.png
- *   exec Contents/MacOS/Blender --app-template Mixxer [your arguments]
+ *   exec Contents/MacOS/Blender --app-template ChimeraMX [your arguments]   (the template was Mixxer until v57)
  *
  * exec keeps the same process inside Mixxer.app, so the Dock shows Mixxer. */
 #include <errno.h>
@@ -121,7 +121,7 @@ int main(int argc, char **argv) {
   nargv[n++] = blender;
   if (!background) {
     nargv[n++] = "--app-template";
-    nargv[n++] = "Mixxer";
+    nargv[n++] = "ChimeraMX";
   }
   for (int i = 1; i < argc; i++) {
     if (strncmp(argv[i], "-psn_", 5) == 0) continue; /* old Finder process serial number */

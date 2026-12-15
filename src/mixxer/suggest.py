@@ -127,7 +127,7 @@ class MIXXER_OT_suggest_look(bpy.types.Operator):
             cls.poll_message_set('Install CLAP first (Optional Models)')
             return False
         if jobs.busy(context.scene):
-            cls.poll_message_set('Mixxer is busy')
+            cls.poll_message_set('ChimeraMX is busy')
             return False
         return True
 

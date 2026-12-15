@@ -20,7 +20,9 @@ BLENDER_MCP_PORT="${MIXXER_MCP_PORT:-9877}"
 BLENDER_MCP_HOST="${MIXXER_MCP_HOST:-localhost}"
 export BLENDER_MCP_PORT BLENDER_MCP_HOST
 APP=""
-for A in "$D/../../Mixxer.app" "/Applications/Mixxer.app" "$HOME/Applications/Mixxer.app" "$HOME/Desktop/Mixxer/Mixxer.app"; do
+for A in "$D/../../ChimeraMX.app" "/Applications/ChimeraMX.app" "$HOME/Applications/ChimeraMX.app" \
+         "$HOME/Desktop/Mixxer/ChimeraMX.app" "$D/../../Mixxer.app" "/Applications/Mixxer.app" \
+         "$HOME/Applications/Mixxer.app" "$HOME/Desktop/Mixxer/Mixxer.app"; do   # (ChimeraMX: Mixxer until v56)
   if [ -x "$A/Contents/MacOS/Blender" ]; then APP="$(cd "$A" && pwd)"; break; fi
 done
 if [ -z "$BLENDER_PATH" ] && [ -n "$APP" ]; then

@@ -1631,7 +1631,7 @@ def resolve(dsp, neural=None, opts=None):
                     beats = halves[k]
                     base_downs = regular_downbeats(len(beats), max(0, (b0_g - k) // 2), max(1, bpb_g // 2))
                 out['bpm'] = out['bpm_min'] = out['bpm_max'] = float(dsp['bpm']) * octave
-                warning = ('Beat This! hears the beat at %s Mixxer\'s tempo: a steady %.2f BPM'
+                warning = ('Beat This! hears the beat at %s ChimeraMX\'s tempo: a steady %.2f BPM'
                            % ('twice' if octave == 2.0 else 'half', float(dsp['bpm']) * octave))
             same = True
         elif force != 'STEADY' and (not steady_g or not same) and regularity(bt_n, dn_t) >= 0.5:
@@ -1660,12 +1660,12 @@ def resolve(dsp, neural=None, opts=None):
             summ['vote'] = neural['vote']
         if from_n and not same:
             warning = ('Beat This! hears %s (%d %% of beats agree): using its beats and bar lines'
-                       % ({'double': 'a beat twice as fast as Mixxer', 'half': 'a beat half as fast as Mixxer'}.get(
-                           rel, 'other beats than Mixxer'), round(100 * fb)))
+                       % ({'double': 'a beat twice as fast as ChimeraMX', 'half': 'a beat half as fast as ChimeraMX'}.get(
+                           rel, 'other beats than ChimeraMX'), round(100 * fb)))
         elif warning:
             pass
         elif conf == 'low' and neural_downs is not None:
-            warning = ('Beat This! puts the bar lines elsewhere (%d %% of bars agree with Mixxer\'s bar 1): using '
+            warning = ('Beat This! puts the bar lines elsewhere (%d %% of bars agree with ChimeraMX\'s bar 1): using '
                        'its downbeats' % round(100 * fd))
     # ------------------------------------------------------------ MIDI: the whole grid from the file
     if o.get('midi'):

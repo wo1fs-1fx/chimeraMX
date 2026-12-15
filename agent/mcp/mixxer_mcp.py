@@ -4,11 +4,11 @@
 
 Run it as Mixxer starts (the launcher 'Open Mixxer for Claude.command' does exactly this):
 
-    "<...>/Mixxer.app/Contents/MacOS/Mixxer" --online-mode --python "<...>/agent/mcp/mixxer_mcp.py"
+    "<...>/ChimeraMX.app/Contents/MacOS/Mixxer" --online-mode --python "<...>/agent/mcp/mixxer_mcp.py"
 
 or for a Mixxer with no window, serving until it is stopped (Ctrl-C):
 
-    "<...>/Mixxer.app/Contents/MacOS/Mixxer" --app-template Mixxer -b --online-mode \
+    "<...>/ChimeraMX.app/Contents/MacOS/Mixxer" --app-template ChimeraMX -b --online-mode \
         --python "<...>/agent/mcp/mixxer_mcp.py" --command blender_mcp --port 9877
 
 What it does, in that session only:

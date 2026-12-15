@@ -363,12 +363,12 @@ class MIXXER_OT_apply_preset(bpy.types.Operator):
         if fxp and cams:
             sc.mixxer.status += ' - Song Scenes off: it frames itself'
         elif fxp and not sc.get('mx_fxp'):
-            sc.mixxer.status = 'The FX Playlist package is not in this Mixxer (assets/fxp)'
+            sc.mixxer.status = 'The FX Playlist package is not in this ChimeraMX (assets/fxp)'
         return {'FINISHED'}
 
 
 class MIXXER_OT_house_stage(bpy.types.Operator):
-    """Take the preset's own light away (its artist's lights, world, haze, ground and grade) and bring Mixxer's house
+    """Take the preset's own light away (its artist's lights, world, haze, ground and grade) and bring ChimeraMX's house
     stage back: its lights, wet floor, fog and grade. The set and the visualizers stay"""
     bl_idname = 'mixxer.house_stage'
     bl_label = 'House Stage Back'

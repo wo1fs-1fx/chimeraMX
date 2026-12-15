@@ -90,7 +90,7 @@ class MixxerLightGroup(bpy.types.PropertyGroup):
 
 
 class MixxerLightBlock(bpy.types.PropertyGroup):
-    """Beat Lights from bar line b0 to bar line b1: a template (L1-L23), a kit (K1-K3) or one of Mixxer's presets,
+    """Beat Lights from bar line b0 to bar line b1: a template (L1-L23), a kit (K1-K3) or one of ChimeraMX's presets,
     at a pace, on a trigger, with its energy, colour and power."""
     uid: IntProperty(options={'HIDDEN'})
     b0: FloatProperty(name='Start', options={'HIDDEN'}, description='Where it starts, in bars (0 = bar 1)')

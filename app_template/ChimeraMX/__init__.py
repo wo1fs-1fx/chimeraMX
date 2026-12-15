@@ -1,8 +1,10 @@
-"""Mixxer app template: turns Blender into Mixxer.
+"""ChimeraMX app template (Mixxer's until v57; Blender lists templates by this folder's name): turns Blender into
+ChimeraMX.
 
-Loads the bundled `mixxer` package (src/mixxer next to this file), opens the sidebar on the Mixxer tab, keeps
+Loads the bundled `mixxer` package (src/mixxer next to this file), opens the sidebar on the ChimeraMX tab, keeps
 the viewport in the camera view with the rendered look and skips the splash (the viewport's welcome overlay is the
-drop zone). Used with `Blender --app-template Mixxer` (the Mixxer.app launcher passes it).
+drop zone), and dresses Blender in the Chimera family's look (mixxer/theme.py). Used with
+`Blender --app-template ChimeraMX` (the ChimeraMX.app launcher passes it).
 """
 import os
 import sys
@@ -15,6 +17,11 @@ SRC = os.path.join(HERE, 'src')
 
 def _ui_setup():
     """After the window exists: camera view with the rendered look, Mixxer tab in the sidebar."""
+    try:
+        from mixxer import workspace
+        workspace.rename_legacy()          # v57: the startup file's Mixxer workspace and scene are ChimeraMX's
+    except Exception as e:
+        print('ChimeraMX names:', e)
     try:
         from mixxer.ui import view_setup
         view_setup(rendered=True, frame_all=False)
@@ -62,11 +69,24 @@ def register():
         sys.path.insert(0, SRC)
     import mixxer
     mixxer.register()
+    # ChimeraMX's theme and typeface, the same guard: only in the app's own settings folder
+    try:
+        cfg = bpy.utils.user_resource('CONFIG')
+        if 'Mixxer' in cfg and os.path.isdir(cfg):
+            from mixxer import theme
+            theme.apply()
+    except Exception as e:
+        print('ChimeraMX theme:', e)
     bpy.app.timers.register(_ui_setup, first_interval=0.5)
     bpy.app.timers.register(_gpu_setup, first_interval=1.0)
 
 
 def unregister():
+    try:
+        from mixxer import theme
+        theme.unbrand_topbar()
+    except Exception as e:
+        print('ChimeraMX template unregister (top bar):', e)
     try:
         import mixxer
         mixxer.unregister()

@@ -1,6 +1,7 @@
 # What goes to GitHub is the project. The folder on the Mac holds more; what is left out is listed here.
 
-# The built app (build/build_app.py makes it from src/)
+# The built app (build/build_app.py makes it from src/), and the one it was called until v56
+/ChimeraMX.app/
 /Mixxer.app/
 
 # Scratch, test material, job logs, the packing list

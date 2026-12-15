@@ -232,7 +232,7 @@ def _song_info(sc):
 
 # ------------------------------------------------------------------------------------ operators
 class MIXXER_OT_download_model(bpy.types.Operator):
-    """Download this model's weights into Mixxer's runtime now (in the background, with progress)"""
+    """Download this model's weights into ChimeraMX's runtime now (in the background, with progress)"""
     bl_idname = 'mixxer.download_model'
     bl_label = 'Download Model'
     model: StringProperty()
@@ -250,7 +250,7 @@ class MIXXER_OT_download_model(bpy.types.Operator):
         if m is None or m['family'] == 'demucs':
             return {'CANCELLED'}
         if jobs.busy(context.scene):
-            self.report({'WARNING'}, 'Mixxer is busy: try again when it is done')
+            self.report({'WARNING'}, 'ChimeraMX is busy: try again when it is done')
             return {'CANCELLED'}
 
         def done(scene, job, status):

@@ -22,7 +22,8 @@ def touch(p, data=b'x'):
     mk(os.path.dirname(p)); open(p, 'wb').write(data)
 def bundle(appname):
     app = os.path.join(t, appname, 'Contents')
-    pkg = os.path.join(app, 'Resources', '5.2', 'scripts', 'startup', 'bl_app_templates_system', 'Mixxer', 'src', 'mixxer')
+    pkg = os.path.join(app, 'Resources', '5.2', 'scripts', 'startup', 'bl_app_templates_system', 'ChimeraMX', 'src',
+                       'mixxer')
     mk(pkg); shutil.copy(os.path.join(SRC, 'mixxer', 'paths.py'), pkg)
     rt = os.path.join(app, 'Resources', 'mixxer_runtime')
     for d in ('site/torch', 'site/demucs', 'site_beats/beat_this'):

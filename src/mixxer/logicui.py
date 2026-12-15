@@ -24,15 +24,17 @@ import numpy as np
 from . import audioview as av
 from . import bake, transport
 
+# v57: ChimeraMX's greys (theme.py, chimeraFX's palette); a send that is on is the chosen pill, a muted channel slate
+# (the stems sit muted under the mix most of the time: no accent for that); solo, cycle and play as Logic has them
 TH = {
-    'bg': (0.165, 0.165, 0.172, 1.0), 'lane': (0.188, 0.188, 0.196, 1.0), 'lane_alt': (0.172, 0.172, 0.18, 1.0),
-    'head': (0.232, 0.232, 0.24, 1.0), 'head_sel': (0.31, 0.31, 0.325, 1.0), 'strip': (0.205, 0.205, 0.212, 1.0),
-    'strip_sel': (0.255, 0.255, 0.265, 1.0), 'slot': (0.29, 0.29, 0.30, 1.0), 'slot_on': (0.27, 0.58, 0.30, 1.0),
-    'send': (0.20, 0.40, 0.70, 1.0), 'mute': (0.27, 0.55, 0.97, 1.0), 'solo': (0.97, 0.78, 0.16, 1.0),
-    'btn': (0.31, 0.31, 0.32, 1.0), 'btn_hi': (0.40, 0.40, 0.42, 1.0), 'text': (0.88, 0.88, 0.89, 1.0),
-    'dim': (0.58, 0.58, 0.60, 1.0), 'dark': (0.10, 0.10, 0.105, 1.0), 'lcd_bg': (0.10, 0.10, 0.105, 1.0),
-    'lcd': (0.92, 0.92, 0.92, 1.0), 'cycle': (0.96, 0.78, 0.16, 1.0), 'ruler': (0.215, 0.215, 0.222, 1.0),
-    'play': (0.33, 0.80, 0.40, 1.0), 'line': (0.0, 0.0, 0.0, 0.55), 'knob': (0.34, 0.34, 0.35, 1.0),
+    'bg': (0.106, 0.118, 0.129, 1.0), 'lane': (0.133, 0.149, 0.165, 1.0), 'lane_alt': (0.122, 0.133, 0.149, 1.0),
+    'head': (0.165, 0.184, 0.204, 1.0), 'head_sel': (0.22, 0.243, 0.271, 1.0), 'strip': (0.133, 0.149, 0.165, 1.0),
+    'strip_sel': (0.165, 0.184, 0.204, 1.0), 'slot': (0.188, 0.208, 0.227, 1.0), 'slot_on': (0.27, 0.58, 0.30, 1.0),
+    'send': (0.263, 0.286, 0.314, 1.0), 'mute': (0.337, 0.404, 0.478, 1.0), 'solo': (0.97, 0.78, 0.16, 1.0),
+    'btn': (0.165, 0.184, 0.204, 1.0), 'btn_hi': (0.192, 0.216, 0.239, 1.0), 'text': (0.855, 0.867, 0.878, 1.0),
+    'dim': (0.561, 0.588, 0.616, 1.0), 'dark': (0.082, 0.094, 0.102, 1.0), 'lcd_bg': (0.082, 0.094, 0.102, 1.0),
+    'lcd': (0.92, 0.92, 0.92, 1.0), 'cycle': (0.96, 0.78, 0.16, 1.0), 'ruler': (0.114, 0.125, 0.141, 1.0),
+    'play': (0.33, 0.80, 0.40, 1.0), 'line': (0.0, 0.0, 0.0, 0.55), 'knob': (0.22, 0.243, 0.271, 1.0),
 }
 STEM_ORDER = ['mix', 'drums', 'bass', 'vocals', 'guitar', 'keys', 'piano', 'synth', 'other', 'fx']
 SONG_CHANNELS = ['beat_pulse', 'bar_pulse', 'drop', 'build', 'energy', 'bright', 'width', 'intensity', 'feel']
@@ -451,7 +453,7 @@ HINTS = {
     'tx_solo': 'Lit while a track is soloed: click to un-solo everything',
     'tx_auto': 'Automation Write: moving a send, React or a fader records keyframes at the playhead '
                '(while playing: as you move it). Off: automation plays back (Read)',
-    'tx_back': 'Back to the 3D view (Mixxer workspace)',
+    'tx_back': 'Back to the 3D view (ChimeraMX workspace)',
     'tx_help': 'Quick Help: describe what is under the mouse',
     'folder_toggle': 'Open / close the song\'s folder (Track Stack)  ·  double-click the folder too',
     'drums_toggle': 'Show / hide the drum pieces (Split Drums): kick, snare, toms, hi-hat, cymbals and the rest',
@@ -2074,7 +2076,7 @@ def _redraw(context):
 
 def _undo(msg):
     try:
-        bpy.ops.ed.undo_push(message='Mixxer: ' + msg)
+        bpy.ops.ed.undo_push(message='ChimeraMX: ' + msg)
     except Exception:
         pass
 
@@ -3203,7 +3205,7 @@ class MIXXER_MT_scope_fx(bpy.types.Menu):
         if z is None or 'layer' not in z.d:
             return
         L = self.layout
-        for act, lab, icon in (('SELECT', 'Edit (Mixxer tab)', 'PROPERTIES'), ('TOGGLE', 'Show / Hide', 'HIDE_OFF'),
+        for act, lab, icon in (('SELECT', 'Edit (ChimeraMX tab)', 'PROPERTIES'), ('TOGGLE', 'Show / Hide', 'HIDE_OFF'),
                                ('REMOVE', 'Remove', 'X')):
             op = L.operator('mixxer.scope_layer', text=lab, icon=icon)
             op.index, op.action = z.d['layer'], act

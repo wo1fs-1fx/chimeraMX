@@ -1,9 +1,9 @@
 # Third-party notices
 
-Mixxer's own code is GPL-3.0-or-later (see `LICENSE`). It includes the work of others, listed here under their
-own licenses.
+ChimeraMX's own code (Mixxer's until v57) is GPL-3.0-or-later (see `LICENSE`). It includes the work of others, listed
+here under their own licenses.
 
-## Code adapted into Mixxer
+## Code adapted into ChimeraMX
 
 ### `src/mixxer/sep/nets.py` (stem splitter networks): MIT
 
@@ -41,7 +41,7 @@ SOFTWARE.
 ### `src/mixxer/engine/bassnotes.py` (bass note detection): Apache-2.0
 
 Parts follow [Basic Pitch](https://github.com/spotify/basic-pitch) by Spotify (`inference.py`, `note_creation.py`),
-under the Apache License 2.0 (full text in `licenses/Apache-2.0.txt`). Changed for Mixxer: ported to plain numpy,
+under the Apache License 2.0 (full text in `licenses/Apache-2.0.txt`). Changed for ChimeraMX: ported to plain numpy,
 without SciPy or librosa. Basic Pitch's NOTICE file, as published:
 
 ```
@@ -85,4 +85,5 @@ https://zenodo.org/record/5578807#.YnRm5vPMKDU
 | Python packages for the agent tools | `agent/mcp/server/site/` | Each package's own, in its `*.dist-info` folder |
 | Blender Lab's MCP server and add-on | `agent/mcp/server/blmcp/`, `agent/mcp/blender_mcp_addon-1.0.3.zip` | GPL-3.0-or-later |
 | The Blender Manual | `agent/mcp/server/blmcp/data/manual/` | CC BY-SA 4.0 or later (see its `copyright.rst`) |
-| The Blender logo, unaltered, from Blender's logo kit | `.github/about/blender/` | A registered trademark of the Blender Foundation. Not covered by Mixxer's license |
+| The Blender logo, unaltered, from Blender's logo kit | `docs/about/blender/` | A registered trademark of the Blender Foundation. Not covered by ChimeraMX's license |
+| Archivo, the typeface of the app's interface, its splash and its web page (Copyright 2020 The Archivo Project Authors, https://github.com/Omnibus-Type/Archivo); as TrueType, unpacked from the WOFF the user's chimeraFX serves | `src/mixxer/assets/fonts/Archivo-Variable.ttf`, `docs/fonts/archivo-var.woff` | SIL Open Font License 1.1 (`src/mixxer/assets/fonts/OFL.txt`, `docs/fonts/OFL.txt`) |

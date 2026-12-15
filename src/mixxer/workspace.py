@@ -22,7 +22,25 @@ import os
 import bpy
 
 STUDIO = 'Studio'
-MAIN = 'Mixxer'
+MAIN = 'ChimeraMX'
+LEGACY_MAIN = 'Mixxer'          # the main workspace's name before v57 (the startup file, files saved by Mixxer)
+TEMPLATES = ('ChimeraMX', 'Mixxer')    # the app template's folder: ChimeraMX since v57, Mixxer before
+
+
+def rename_legacy():
+    """v57, Mixxer is ChimeraMX: a file's main workspace called Mixxer takes the new name, and so does the startup
+    file's scene (only in a new file: a saved song keeps its scene's name, which its settings may point to)."""
+    try:
+        d = bpy.data.workspaces
+        old = d.get(LEGACY_MAIN)
+        if old is not None and d.get(MAIN) is None:
+            old.name = MAIN
+        if not bpy.data.filepath:
+            sc = bpy.data.scenes.get(LEGACY_MAIN)
+            if sc is not None and bpy.data.scenes.get(MAIN) is None and not sc.get('mixxer_song'):
+                sc.name = MAIN
+    except Exception as e:
+        print('ChimeraMX names:', e)
 
 
 # ------------------------------------------------------------------------------------ layout
@@ -513,12 +531,14 @@ def _assign_later(win_ptr, tries=60):
 
 
 def template_startup():
-    """The Mixxer template's startup.blend (bundled app or the source checkout)."""
+    """The app template's startup.blend (bundled app or the source checkout; the template is ChimeraMX since v57,
+    Mixxer before)."""
     here = os.path.dirname(os.path.abspath(__file__))
-    cands = [os.path.join(os.path.dirname(os.path.dirname(here)), 'startup.blend'),               # template/src/mixxer
-             os.path.join(os.path.dirname(os.path.dirname(here)), 'app_template', 'Mixxer', 'startup.blend')]
+    root = os.path.dirname(os.path.dirname(here))
+    cands = [os.path.join(root, 'startup.blend')]                                                # template/src/mixxer
+    cands += [os.path.join(root, 'app_template', t, 'startup.blend') for t in TEMPLATES]
     try:
-        cands += [os.path.join(p, 'Mixxer', 'startup.blend') for p in bpy.utils.app_template_paths()]
+        cands += [os.path.join(p, t, 'startup.blend') for p in bpy.utils.app_template_paths() for t in TEMPLATES]
     except Exception:
         pass
     return next((c for c in cands if os.path.isfile(c)), None)
@@ -533,12 +553,12 @@ class MIXXER_OT_open_studio(bpy.types.Operator):
     bl_idname = 'mixxer.open_studio'
     bl_label = 'Open Studio'
 
-    back: bpy.props.BoolProperty(name='Back to Mixxer', default=False, options={'SKIP_SAVE'})
+    back: bpy.props.BoolProperty(name='Back to ChimeraMX', default=False, options={'SKIP_SAVE'})
 
     @classmethod
     def description(cls, context, props):
         if props.back:
-            return 'Back to the Mixxer workspace (the 3D view)'
+            return 'Back to the ChimeraMX workspace (the 3D view)'
         return cls.__doc__
 
     def execute(self, context):
@@ -547,8 +567,8 @@ class MIXXER_OT_open_studio(bpy.types.Operator):
             return {'CANCELLED'}
         if self.back:   # Mixxer's own workspace; in a file of another kind, the one you came from (or Layout)
             d = bpy.data.workspaces
-            ws = d.get(MAIN) or d.get(_CAME_FROM.get(win.as_pointer(), '')) or d.get('Layout') or \
-                next((w for w in d if not w.name.startswith(STUDIO)), None)
+            ws = d.get(MAIN) or d.get(LEGACY_MAIN) or d.get(_CAME_FROM.get(win.as_pointer(), '')) or \
+                d.get('Layout') or next((w for w in d if not w.name.startswith(STUDIO)), None)
             if ws is not None:
                 win.workspace = ws
             return {'FINISHED'}

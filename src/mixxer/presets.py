@@ -590,7 +590,7 @@ class MIXXER_OT_preset_import(bpy.types.Operator):
             d = json.load(open(self.filepath))
             assert isinstance(d, dict) and 'layers' in d
         except Exception:
-            self.report({'ERROR'}, 'Not a Mixxer look file')
+            self.report({'ERROR'}, 'Not a ChimeraMX look file')
             return {'CANCELLED'}
         os.makedirs(PRESET_DIR, exist_ok=True)
         name = d.get('name') or os.path.splitext(os.path.basename(self.filepath))[0]
